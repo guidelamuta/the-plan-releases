@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.15 — 2026-12-15
+
+- Build Plan… (Plan menu, or the button on the stripboard) drafts a shooting plan on a new stripboard: days packed by your priorities, then a search for the best plan by what you weigh (location changes, cast waiting days, night work followed by day work, script order), with alternatives and the trade in numbers, and each day saying why.
+  - *Montar Plano… (menu Plano, ou o botão no quadro) faz um rascunho do plano de filmagem num quadro novo: diárias montadas pelas suas prioridades, depois a busca do melhor plano pelo que você pesar (trocas de locação, dias de espera do elenco, noite seguida de dia, ordem do roteiro), com alternativas e a troca em números, e cada diária dizendo por quê.*
+  - *Armar Plan… (menú Plan, o el botón del tablero) hace un borrador del plan de rodaje en un tablero nuevo: jornadas armadas por sus prioridades, luego la búsqueda del mejor plan según lo que usted pese (cambios de locación, días de espera del reparto, noche seguida de día, orden del guion), con alternativas y el cambio en números, y cada jornada diciendo por qué.*
+- Lock strips and days on the stripboard to keep them where they are; red flags and fixed location dates are hard rules the draft never breaks; profiles for feature film, series, commercial and documentary.
+  - *Fixe tiras e diárias no quadro para mantê-las onde estão; alertas e datas fixas de locação são regras rígidas que o rascunho nunca quebra; perfis para longa, série, publicidade e documentário.*
+  - *Fije tiras y jornadas en el tablero para dejarlas donde están; las alertas y las fechas fijas de locación son reglas estrictas que el borrador nunca rompe; perfiles para largometraje, serie, publicidad y documental.*
+- The Call Sheet has its own place in the sidebar, under Output, with a count of issued days changed since and a bar saying what changed.
+  - *A Ordem do Dia ganhou lugar próprio na barra lateral, em Saídas, com a contagem das diárias emitidas que mudaram desde então e uma faixa dizendo o que mudou.*
+  - *La Orden del Día tiene su lugar en la barra lateral, en Salidas, con el número de jornadas emitidas que cambiaron desde entonces y una franja que dice qué cambió.*
+- Saving is all or nothing: a save cut short never leaves a half-written project.
+  - *Salvar é tudo ou nada: uma gravação interrompida nunca deixa o projeto pela metade.*
+  - *Guardar es todo o nada: un guardado interrumpido nunca deja el proyecto a medias.*
+- Faster stripboard on big plans; plurals and terms checked in every language; smaller fixes.
+  - *Quadro de tiras mais rápido em planos grandes; plurais e termos conferidos em todos os idiomas; pequenas correções.*
+  - *Tablero de tiras más rápido en planes grandes; plurales y términos revisados en todos los idiomas; pequeñas correcciones.*
+
 ## 2026.12.10-2 — 2026-12-10
 
 - One Import Script or Breakdown… button takes a Final Draft script, a PDF script (scanned too) or a breakdown; the welcome screen imports scripts in .fdx or PDF.

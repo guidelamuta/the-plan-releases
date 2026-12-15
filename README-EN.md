@@ -26,13 +26,13 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **New drafts without redoing the work:** import a script revision and see, scene by scene, what was added, cut or changed before applying it.
 - **Locations and maps:** addresses, driving times from the base and the nearest emergency rooms for each location.
 - **Weather and daylight:** sunrise and sunset for every shooting day, worked out on your Mac, and the forecast with rain warnings on the calendar.
-- **Versions you can trust:** compare two versions in colour, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
+- **Versions you can trust:** compare two versions in color, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
 - **Several windows:** any screen in its own window, for two displays, all showing the same plan.
-- **Made for paper and for screens:** reports in a light look for printing or a dark look for reading on a phone, with strip colours that follow the light of the scene.
+- **Made for paper and for screens:** reports in a light look for printing or a dark look for reading on a phone, with strip colors that follow the light of the scene.
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
 
-**Download:** [version 2026.12.10-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.10-2/the-plan-2026.12.10-2.dmg) · source code beside it, on the
+**Download:** [version 2026.12.15 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.15/the-plan-2026.12.15.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
