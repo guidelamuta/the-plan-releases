@@ -1,5 +1,14 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.16-2 — 2026-12-16
+
+- Publish also writes the version as Web pages for the crew (the Site folder): the shooting days with filters by day, cast member and location, the Day Out of Days, what changed and the PDFs, in the look of The Plan, light or dark.
+  - *Publicar também grava a versão como Páginas para a equipe (a pasta Site): as diárias com filtros por dia, pessoa do elenco e locação, o Mapa de Diárias, o que mudou e os PDFs, com a cara do O Plano, no claro ou no escuro.*
+  - *Publicar también graba la versión como Páginas para el equipo (la carpeta Site): las jornadas con filtros por día, persona del reparto y locación, el Plan de Jornadas, lo que cambió y los PDF, con el aspecto de El Plan, en claro u oscuro.*
+- On a phone the pages offer to install themselves (Add to Home Screen on an iPhone, Install on Android) and keep the last version for reading without a signal.
+  - *No celular, as páginas oferecem a instalação (Adicionar à Tela de Início no iPhone, Instalar no Android) e guardam a última versão para ler sem sinal.*
+  - *En el móvil, las páginas ofrecen instalarse (Añadir a pantalla de inicio en el iPhone, Instalar en Android) y guardan la última versión para leer sin señal.*
+
 ## 2026.12.16 — 2026-12-16
 
 - Build Plan… weighs the days each cast member is paid without shooting: days held between their first and last work day and the days off in that run (a drop and pickup, as the Day Out of Days gives it, isn't paid). It shows the paid days of each cast member, now and in the draft, and every day of the draft with its reason.

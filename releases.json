@@ -1,13 +1,13 @@
 [
   {
     "name": "The Plan",
-    "version": "2026.12.16",
-    "short": "2026.12.16",
+    "version": "2026.12.16.2",
+    "short": "2026.12.16-2",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.16/the-plan-2026.12.16.dmg",
-    "length": 18504992,
-    "signature": "cQlweA+IzQqRn0AKITDLDhmgoqUjeUswRiGY+6Dsn+qh5ty50f9Mg0IdBAIT7gSDvzCw8dYydVlQvm9n77xrDg==",
-    "notes": "<p>English:</p>\n<ul>\n<li>Build Plan… weighs the days each cast member is paid without shooting: days held between their first and last work day and the days off in that run (a drop and pickup, as the Day Out of Days gives it, isn&#x27;t paid). It shows the paid days of each cast member, now and in the draft, and every day of the draft with its reason.</li>\n<li>Fix: a plan whose sheets have neither pages nor times is again filled by number of scenes per day.</li>\n<li>Clearer names: the Elements column Locked ID; Spanish labels written like the Portuguese ones.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Montar Plano… pesa os dias que cada pessoa do elenco recebe sem filmar: os dias de espera entre a primeira e a última diária de trabalho e as folgas nesse período (uma saída e retorno, como o Mapa de Diárias dá, não é paga). Mostra os dias pagos de cada pessoa do elenco, agora e no rascunho, e todas as diárias do rascunho com o porquê.</li>\n<li>Correção: um plano cujas folhas não têm páginas nem tempos volta a ser dividido por número de cenas por diária.</li>\n<li>Nomes mais claros: a coluna ID travado em Elementos; rótulos em espanhol escritos como os em português.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Armar Plan… pesa los días que cada persona del reparto cobra sin rodar: los días de espera entre la primera y la última jornada de trabajo y los días libres en ese periodo (una salida y regreso, como la da el Plan de Jornadas, no se paga). Muestra los días pagados de cada persona del reparto, ahora y en el borrador, y todas las jornadas del borrador con el porqué.</li>\n<li>Corrección: un plan cuyas hojas no tienen páginas ni tiempos vuelve a dividirse por número de escenas por jornada.</li>\n<li>Nombres más claros: la columna ID bloqueado en Elementos; rótulos en español escritos como los del portugués.</li>\n</ul>",
-    "date": "Wed, 16 Dec 2026 20:07:28 +0000"
+    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.16-2/the-plan-2026.12.16-2.dmg",
+    "length": 18552405,
+    "signature": "XXZnbXkdnTFDO7X6vVD6WQDv5QLDgBOCpzOvn7FttNgsBCIiURxOT6YScTn2AIVA6cd+30zn9u9aP1r3NXgFCw==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Publish also writes the version as Web pages for the crew (the Site folder): the shooting days with filters by day, cast member and location, the Day Out of Days, what changed and the PDFs, in the look of The Plan, light or dark.</li>\n<li>On a phone the pages offer to install themselves (Add to Home Screen on an iPhone, Install on Android) and keep the last version for reading without a signal.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Publicar também grava a versão como Páginas para a equipe (a pasta Site): as diárias com filtros por dia, pessoa do elenco e locação, o Mapa de Diárias, o que mudou e os PDFs, com a cara do O Plano, no claro ou no escuro.</li>\n<li>No celular, as páginas oferecem a instalação (Adicionar à Tela de Início no iPhone, Instalar no Android) e guardam a última versão para ler sem sinal.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Publicar también graba la versión como Páginas para el equipo (la carpeta Site): las jornadas con filtros por día, persona del reparto y locación, el Plan de Jornadas, lo que cambió y los PDF, con el aspecto de El Plan, en claro u oscuro.</li>\n<li>En el móvil, las páginas ofrecen instalarse (Añadir a pantalla de inicio en el iPhone, Instalar en Android) y guardan la última versión para leer sin señal.</li>\n</ul>",
+    "date": "Wed, 16 Dec 2026 21:00:03 +0000"
   }
 ]
