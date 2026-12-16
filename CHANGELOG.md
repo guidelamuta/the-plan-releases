@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.16 — 2026-12-16
+
+- Build Plan… weighs the days each cast member is paid without shooting: days held between their first and last work day and the days off in that run (a drop and pickup, as the Day Out of Days gives it, isn't paid). It shows the paid days of each cast member, now and in the draft, and every day of the draft with its reason.
+  - *Montar Plano… pesa os dias que cada pessoa do elenco recebe sem filmar: os dias de espera entre a primeira e a última diária de trabalho e as folgas nesse período (uma saída e retorno, como o Mapa de Diárias dá, não é paga). Mostra os dias pagos de cada pessoa do elenco, agora e no rascunho, e todas as diárias do rascunho com o porquê.*
+  - *Armar Plan… pesa los días que cada persona del reparto cobra sin rodar: los días de espera entre la primera y la última jornada de trabajo y los días libres en ese periodo (una salida y regreso, como la da el Plan de Jornadas, no se paga). Muestra los días pagados de cada persona del reparto, ahora y en el borrador, y todas las jornadas del borrador con el porqué.*
+- Fix: a plan whose sheets have neither pages nor times is again filled by number of scenes per day.
+  - *Correção: um plano cujas folhas não têm páginas nem tempos volta a ser dividido por número de cenas por diária.*
+  - *Corrección: un plan cuyas hojas no tienen páginas ni tiempos vuelve a dividirse por número de escenas por jornada.*
+- Clearer names: the Elements column Locked ID; Spanish labels written like the Portuguese ones.
+  - *Nomes mais claros: a coluna ID travado em Elementos; rótulos em espanhol escritos como os em português.*
+  - *Nombres más claros: la columna ID bloqueado en Elementos; rótulos en español escritos como los del portugués.*
+
 ## 2026.12.15 — 2026-12-15
 
 - Build Plan… (Plan menu, or the button on the stripboard) drafts a shooting plan on a new stripboard: days packed by your priorities, then a search for the best plan by what you weigh (location changes, cast waiting days, night work followed by day work, script order), with alternatives and the trade in numbers, and each day saying why.
