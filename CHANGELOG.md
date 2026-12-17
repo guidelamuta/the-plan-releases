@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-7 — 2026-12-17
+
+- Connect to Cloudflare really keeps the new key: before, when the key was replaced, the updated app could go on using the old one.
+  - *Conectar ao Cloudflare guarda de fato a chave nova: antes, ao trocar a chave, a versão nova do app podia continuar usando a antiga.*
+  - *Conectar a Cloudflare guarda de verdad la clave nueva: antes, al cambiar la clave, la versión nueva de la app podía seguir usando la anterior.*
+- Print Preview: in a narrow window the buttons go to two rows instead of being cut off.
+  - *Visualizar Impressão: numa janela estreita, os botões vão para duas linhas em vez de ficarem cortados.*
+  - *Vista Previa de Impresión: en una ventana estrecha, los botones pasan a dos filas en lugar de quedar cortados.*
+- Publish: on a short screen the columns scroll and the Close and Publish buttons stay in view.
+  - *Publicar: numa tela baixa, as colunas rolam e os botões Fechar e Publicar ficam sempre à vista.*
+  - *Publicar: en una pantalla baja, las columnas se desplazan y los botones Cerrar y Publicar quedan siempre a la vista.*
+
 ## 2026.12.17-6 — 2026-12-17
 
 - Watermark:, in The Plan ▸ Settings… ▸ General, puts a mark on every PDF printed, made or published: a line at the foot of each page (the word, the production, the version and the date), the word large and faint across the page, or both. It starts off; the word can be changed.

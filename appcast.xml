@@ -4,25 +4,31 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.17-6</title>
-      <pubDate>Thu, 17 Dec 2026 13:15:54 +0000</pubDate>
-      <sparkle:version>2026.12.17.6</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-6</sparkle:shortVersionString>
+      <title>The Plan 2026.12.17-7</title>
+      <pubDate>Thu, 17 Dec 2026 14:18:31 +0000</pubDate>
+      <sparkle:version>2026.12.17.7</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17-7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Watermark:, in The Plan ▸ Settings… ▸ General, puts a mark on every PDF printed, made or published: a line at the foot of each page (the word, the production, the version and the date), the word large and faint across the page, or both. It starts off; the word can be changed.</li>
+<li>Connect to Cloudflare really keeps the new key: before, when the key was replaced, the updated app could go on using the old one.</li>
+<li>Print Preview: in a narrow window the buttons go to two rows instead of being cut off.</li>
+<li>Publish: on a short screen the columns scroll and the Close and Publish buttons stay in view.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Marca d&#x27;água:, em O Plano ▸ Ajustes… ▸ Geral, põe uma marca em todo PDF impresso, gerado ou publicado: uma linha no pé de cada página (a palavra, a produção, a versão e a data), a palavra grande e clarinha atravessando a página, ou as duas. Vem desligada; a palavra pode ser trocada.</li>
+<li>Conectar ao Cloudflare guarda de fato a chave nova: antes, ao trocar a chave, a versão nova do app podia continuar usando a antiga.</li>
+<li>Visualizar Impressão: numa janela estreita, os botões vão para duas linhas em vez de ficarem cortados.</li>
+<li>Publicar: numa tela baixa, as colunas rolam e os botões Fechar e Publicar ficam sempre à vista.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Marca de agua:, en El Plan ▸ Ajustes… ▸ General, pone una marca en todo PDF impreso, generado o publicado: una línea al pie de cada página (la palabra, la producción, la versión y la fecha), la palabra grande y tenue cruzando la página, o las dos. Viene apagada; la palabra se puede cambiar.</li>
+<li>Conectar a Cloudflare guarda de verdad la clave nueva: antes, al cambiar la clave, la versión nueva de la app podía seguir usando la anterior.</li>
+<li>Vista Previa de Impresión: en una ventana estrecha, los botones pasan a dos filas en lugar de quedar cortados.</li>
+<li>Publicar: en una pantalla baja, las columnas se desplazan y los botones Cerrar y Publicar quedan siempre a la vista.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-6/the-plan-2026.12.17-6.dmg" length="18835336" type="application/octet-stream"
-                 sparkle:edSignature="BvGUXuwIF9yKKIitbYv7fxrEaqXGoPZAnPgMRo3WHiU4HBapLCXXQMfZNv9wNh2dWcDV0BNrZeuaoSVC8UGVDQ=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-7/the-plan-2026.12.17-7.dmg" length="18843721" type="application/octet-stream"
+                 sparkle:edSignature="sz63M9XcXixDq5jYgC58yb75oQJCf3NnxYIhs3kzN8mqUvaRPDwUldfRwmnQ0cA6BuqS7GBDgKvQunihZu5tDQ=="/>
     </item>
   </channel>
 </rss>

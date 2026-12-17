@@ -32,7 +32,7 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
 - **Privado por princípio:** sem conta, sem nuvem. O plano fica numa pasta no seu Mac.
 
-**Baixar:** [versão 2026.12.17-6 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-6/the-plan-2026.12.17-6.dmg) · o código-fonte fica ao lado, na
+**Baixar:** [versão 2026.12.17-7 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-7/the-plan-2026.12.17-7.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra o `.dmg` e
