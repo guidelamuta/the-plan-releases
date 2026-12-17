@@ -1,13 +1,13 @@
 [
   {
     "name": "The Plan",
-    "version": "2026.12.17.5",
-    "short": "2026.12.17-5",
+    "version": "2026.12.17.6",
+    "short": "2026.12.17-6",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-5/the-plan-2026.12.17-5.dmg",
-    "length": 18820206,
-    "signature": "QnNCxoyP1W4QRlMea0Y9y/oylJAiNMZHm8aUUXTa8zfMNnqxNNxgtBPOzqvUI1nSwU29Q8FjuYoRRk0LmF0qCg==",
-    "notes": "<p>English:</p>\n<ul>\n<li>The team site has a Documents tab: the call sheets and the PDFs chosen, each on a card with an icon, the printout&#x27;s name and what it holds. The next call sheet stands out.</li>\n<li>The site&#x27;s tabs have icons; on a phone they spread across the screen and are easy to tap.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>O site da equipe ganhou a aba Documentos: as Ordens do Dia e os PDFs escolhidos, cada um num cartão com ícone, o nome do relatório e o que ele traz. A próxima Ordem do Dia fica em destaque.</li>\n<li>As abas do site têm ícones; no celular, ocupam a largura da tela e ficam fáceis de tocar.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>El sitio del equipo tiene la pestaña Documentos: las Órdenes del Día y los PDF elegidos, cada uno en una tarjeta con icono, el nombre del informe y lo que trae. La próxima Orden del Día se destaca.</li>\n<li>Las pestañas del sitio tienen iconos; en el móvil ocupan el ancho de la pantalla y se tocan con facilidad.</li>\n</ul>",
-    "date": "Thu, 17 Dec 2026 12:07:51 +0000"
+    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-6/the-plan-2026.12.17-6.dmg",
+    "length": 18835336,
+    "signature": "BvGUXuwIF9yKKIitbYv7fxrEaqXGoPZAnPgMRo3WHiU4HBapLCXXQMfZNv9wNh2dWcDV0BNrZeuaoSVC8UGVDQ==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Watermark:, in The Plan ▸ Settings… ▸ General, puts a mark on every PDF printed, made or published: a line at the foot of each page (the word, the production, the version and the date), the word large and faint across the page, or both. It starts off; the word can be changed.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Marca d&#x27;água:, em O Plano ▸ Ajustes… ▸ Geral, põe uma marca em todo PDF impresso, gerado ou publicado: uma linha no pé de cada página (a palavra, a produção, a versão e a data), a palavra grande e clarinha atravessando a página, ou as duas. Vem desligada; a palavra pode ser trocada.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Marca de agua:, en El Plan ▸ Ajustes… ▸ General, pone una marca en todo PDF impreso, generado o publicado: una línea al pie de cada página (la palabra, la producción, la versión y la fecha), la palabra grande y tenue cruzando la página, o las dos. Viene apagada; la palabra se puede cambiar.</li>\n</ul>",
+    "date": "Thu, 17 Dec 2026 13:15:54 +0000"
   }
 ]

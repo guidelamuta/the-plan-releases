@@ -1,5 +1,11 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-6 — 2026-12-17
+
+- Watermark:, in The Plan ▸ Settings… ▸ General, puts a mark on every PDF printed, made or published: a line at the foot of each page (the word, the production, the version and the date), the word large and faint across the page, or both. It starts off; the word can be changed.
+  - *Marca d'água:, em O Plano ▸ Ajustes… ▸ Geral, põe uma marca em todo PDF impresso, gerado ou publicado: uma linha no pé de cada página (a palavra, a produção, a versão e a data), a palavra grande e clarinha atravessando a página, ou as duas. Vem desligada; a palavra pode ser trocada.*
+  - *Marca de agua:, en El Plan ▸ Ajustes… ▸ General, pone una marca en todo PDF impreso, generado o publicado: una línea al pie de cada página (la palabra, la producción, la versión y la fecha), la palabra grande y tenue cruzando la página, o las dos. Viene apagada; la palabra se puede cambiar.*
+
 ## 2026.12.17-5 — 2026-12-17
 
 - The team site has a Documents tab: the call sheets and the PDFs chosen, each on a card with an icon, the printout's name and what it holds. The next call sheet stands out.
