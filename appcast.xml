@@ -4,28 +4,31 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.16-2</title>
-      <pubDate>Wed, 16 Dec 2026 21:00:03 +0000</pubDate>
-      <sparkle:version>2026.12.16.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.16-2</sparkle:shortVersionString>
+      <title>The Plan 2026.12.17</title>
+      <pubDate>Thu, 17 Dec 2026 04:19:10 +0000</pubDate>
+      <sparkle:version>2026.12.17</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Publish also writes the version as Web pages for the crew (the Site folder): the shooting days with filters by day, cast member and location, the Day Out of Days, what changed and the PDFs, in the look of The Plan, light or dark.</li>
-<li>On a phone the pages offer to install themselves (Add to Home Screen on an iPhone, Install on Android) and keep the last version for reading without a signal.</li>
+<li>Several plans open at once, each in its own window: the menus follow the window in front, Close Plan and Quit ask about each plan, and the plans that were open come back when The Plan opens.</li>
+<li>The crew&#x27;s site online: in Publish…, Connect to Cloudflare… guides you in five steps through making a free Cloudflare account of your own. After that, each publication sends the pages to a site with a random address and a login by e-mail code: only the people you tick get in (up to 50 on the free plan). After each send The Plan checks that nothing opens without the login. Take the Site Down… deletes the site at the end of the production.</li>
+<li>The site carries only what the whole crew uses: the call sheets issued, the shooting days, the stripboard and the plans. The Day Out of Days and the other lists stay in the published folder.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Publicar também grava a versão como Páginas para a equipe (a pasta Site): as diárias com filtros por dia, pessoa do elenco e locação, o Mapa de Diárias, o que mudou e os PDFs, com a cara do O Plano, no claro ou no escuro.</li>
-<li>No celular, as páginas oferecem a instalação (Adicionar à Tela de Início no iPhone, Instalar no Android) e guardam a última versão para ler sem sinal.</li>
+<li>Vários planos abertos ao mesmo tempo, cada um na sua janela: os menus seguem a janela da frente, Fechar Plano e Encerrar perguntam por plano, e os planos que estavam abertos voltam quando o O Plano abre.</li>
+<li>O site da equipe na internet: em Publicar…, Conectar ao Cloudflare… guia em cinco passos a criação de uma conta grátis do Cloudflare, que é sua. Depois, cada publicação envia as páginas a um site de endereço aleatório, com login por código no e-mail: só entra quem você marcar (até 50 pessoas no plano grátis). A cada envio, o O Plano confere que nada abre sem login. Tirar o Site do Ar… apaga o site no fim da produção.</li>
+<li>O site leva só o que a equipe toda usa: as Ordens do Dia emitidas, as diárias, o quadro de tiras e os planos. O Mapa de Diárias e as outras listas ficam só na pasta publicada.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Publicar también graba la versión como Páginas para el equipo (la carpeta Site): las jornadas con filtros por día, persona del reparto y locación, el Plan de Jornadas, lo que cambió y los PDF, con el aspecto de El Plan, en claro u oscuro.</li>
-<li>En el móvil, las páginas ofrecen instalarse (Añadir a pantalla de inicio en el iPhone, Instalar en Android) y guardan la última versión para leer sin señal.</li>
+<li>Varios planes abiertos a la vez, cada uno en su ventana: los menús siguen a la ventana del frente, Cerrar Plan y Salir preguntan por cada plan, y los planes que estaban abiertos vuelven cuando El Plan se abre.</li>
+<li>El sitio del equipo en internet: en Publicar…, Conectar a Cloudflare… guía en cinco pasos la creación de una cuenta gratuita de Cloudflare, que es suya. Después, cada publicación envía las páginas a un sitio de dirección aleatoria, con acceso por código en el correo: solo entra quien usted marque (hasta 50 personas en el plan gratuito). En cada envío, El Plan comprueba que nada se abre sin iniciar sesión. Retirar el Sitio… elimina el sitio al final de la producción.</li>
+<li>El sitio lleva solo lo que usa todo el equipo: las Órdenes del Día emitidas, las jornadas, el tablero de tiras y los planes. El Plan de Jornadas y las otras listas quedan solo en la carpeta publicada.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.16-2/the-plan-2026.12.16-2.dmg" length="18552405" type="application/octet-stream"
-                 sparkle:edSignature="XXZnbXkdnTFDO7X6vVD6WQDv5QLDgBOCpzOvn7FttNgsBCIiURxOT6YScTn2AIVA6cd+30zn9u9aP1r3NXgFCw=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17/the-plan-2026.12.17.dmg" length="18732810" type="application/octet-stream"
+                 sparkle:edSignature="gNKT/YPVaXwVDf7S/n5LzVjaUD1rGsCvyQ2WrWEIsYlNQPnAOGsjZkPIGA5tNZSr8LTaHp037v1e5TyOpwu0DQ=="/>
     </item>
   </channel>
 </rss>

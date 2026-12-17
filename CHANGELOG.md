@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17 — 2026-12-17
+
+- Several plans open at once, each in its own window: the menus follow the window in front, Close Plan and Quit ask about each plan, and the plans that were open come back when The Plan opens.
+  - *Vários planos abertos ao mesmo tempo, cada um na sua janela: os menus seguem a janela da frente, Fechar Plano e Encerrar perguntam por plano, e os planos que estavam abertos voltam quando o O Plano abre.*
+  - *Varios planes abiertos a la vez, cada uno en su ventana: los menús siguen a la ventana del frente, Cerrar Plan y Salir preguntan por cada plan, y los planes que estaban abiertos vuelven cuando El Plan se abre.*
+- The crew's site online: in Publish…, Connect to Cloudflare… guides you in five steps through making a free Cloudflare account of your own. After that, each publication sends the pages to a site with a random address and a login by e-mail code: only the people you tick get in (up to 50 on the free plan). After each send The Plan checks that nothing opens without the login. Take the Site Down… deletes the site at the end of the production.
+  - *O site da equipe na internet: em Publicar…, Conectar ao Cloudflare… guia em cinco passos a criação de uma conta grátis do Cloudflare, que é sua. Depois, cada publicação envia as páginas a um site de endereço aleatório, com login por código no e-mail: só entra quem você marcar (até 50 pessoas no plano grátis). A cada envio, o O Plano confere que nada abre sem login. Tirar o Site do Ar… apaga o site no fim da produção.*
+  - *El sitio del equipo en internet: en Publicar…, Conectar a Cloudflare… guía en cinco pasos la creación de una cuenta gratuita de Cloudflare, que es suya. Después, cada publicación envía las páginas a un sitio de dirección aleatoria, con acceso por código en el correo: solo entra quien usted marque (hasta 50 personas en el plan gratuito). En cada envío, El Plan comprueba que nada se abre sin iniciar sesión. Retirar el Sitio… elimina el sitio al final de la producción.*
+- The site carries only what the whole crew uses: the call sheets issued, the shooting days, the stripboard and the plans. The Day Out of Days and the other lists stay in the published folder.
+  - *O site leva só o que a equipe toda usa: as Ordens do Dia emitidas, as diárias, o quadro de tiras e os planos. O Mapa de Diárias e as outras listas ficam só na pasta publicada.*
+  - *El sitio lleva solo lo que usa todo el equipo: las Órdenes del Día emitidas, las jornadas, el tablero de tiras y los planes. El Plan de Jornadas y las otras listas quedan solo en la carpeta publicada.*
+
 ## 2026.12.16-2 — 2026-12-16
 
 - Publish also writes the version as Web pages for the crew (the Site folder): the shooting days with filters by day, cast member and location, the Day Out of Days, what changed and the PDFs, in the look of The Plan, light or dark.
