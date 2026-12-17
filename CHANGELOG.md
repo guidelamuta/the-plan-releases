@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-2 — 2026-12-17
+
+- After sending to the crew's site, E-mail the Team… opens a ready message in Mail to the team list (in Bcc), with the link, the note and what changed. You read it and send it.
+  - *Depois de enviar ao site da equipe, Avisar a Equipe por E-mail… abre no Mail uma mensagem pronta para a lista da equipe (em Cco), com o link, a nota e o que mudou. Você lê e envia.*
+  - *Después de enviar al sitio del equipo, Avisar al Equipo por Correo… abre en Mail un mensaje listo para la lista del equipo (en Cco), con el enlace, la nota y lo que cambió. Usted lo lee y lo envía.*
+- The Publish… window warns from a month before the Cloudflare key ends, and Make a New Key… opens the step-by-step.
+  - *A janela Publicar… avisa a partir de um mês antes de a chave do Cloudflare vencer, e Criar uma Chave Nova… abre o passo a passo.*
+  - *La ventana Publicar… avisa desde un mes antes de que venza la clave de Cloudflare, y Crear una Clave Nueva… abre el paso a paso.*
+- The CSV spreadsheets come out with the column headings in The Plan's language and the accents right in Excel. The breakdown CSV import reads spreadsheets saved by Excel, which used to come in as a single line.
+  - *As planilhas em CSV saem com os títulos das colunas no idioma do O Plano e os acentos certos no Excel. A importação de decupagem em CSV lê planilhas salvas pelo Excel, que antes chegavam numa linha só.*
+  - *Las hojas de cálculo en CSV salen con los títulos de las columnas en el idioma de El Plan y los acentos correctos en Excel. La importación de desglose en CSV lee hojas guardadas por Excel, que antes llegaban en una sola línea.*
+
 ## 2026.12.17 — 2026-12-17
 
 - Several plans open at once, each in its own window: the menus follow the window in front, Close Plan and Quit ask about each plan, and the plans that were open come back when The Plan opens.

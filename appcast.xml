@@ -4,31 +4,31 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.17</title>
-      <pubDate>Thu, 17 Dec 2026 04:19:10 +0000</pubDate>
-      <sparkle:version>2026.12.17</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
+      <title>The Plan 2026.12.17-2</title>
+      <pubDate>Thu, 17 Dec 2026 04:58:49 +0000</pubDate>
+      <sparkle:version>2026.12.17.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Several plans open at once, each in its own window: the menus follow the window in front, Close Plan and Quit ask about each plan, and the plans that were open come back when The Plan opens.</li>
-<li>The crew&#x27;s site online: in Publish…, Connect to Cloudflare… guides you in five steps through making a free Cloudflare account of your own. After that, each publication sends the pages to a site with a random address and a login by e-mail code: only the people you tick get in (up to 50 on the free plan). After each send The Plan checks that nothing opens without the login. Take the Site Down… deletes the site at the end of the production.</li>
-<li>The site carries only what the whole crew uses: the call sheets issued, the shooting days, the stripboard and the plans. The Day Out of Days and the other lists stay in the published folder.</li>
+<li>After sending to the crew&#x27;s site, E-mail the Team… opens a ready message in Mail to the team list (in Bcc), with the link, the note and what changed. You read it and send it.</li>
+<li>The Publish… window warns from a month before the Cloudflare key ends, and Make a New Key… opens the step-by-step.</li>
+<li>The CSV spreadsheets come out with the column headings in The Plan&#x27;s language and the accents right in Excel. The breakdown CSV import reads spreadsheets saved by Excel, which used to come in as a single line.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Vários planos abertos ao mesmo tempo, cada um na sua janela: os menus seguem a janela da frente, Fechar Plano e Encerrar perguntam por plano, e os planos que estavam abertos voltam quando o O Plano abre.</li>
-<li>O site da equipe na internet: em Publicar…, Conectar ao Cloudflare… guia em cinco passos a criação de uma conta grátis do Cloudflare, que é sua. Depois, cada publicação envia as páginas a um site de endereço aleatório, com login por código no e-mail: só entra quem você marcar (até 50 pessoas no plano grátis). A cada envio, o O Plano confere que nada abre sem login. Tirar o Site do Ar… apaga o site no fim da produção.</li>
-<li>O site leva só o que a equipe toda usa: as Ordens do Dia emitidas, as diárias, o quadro de tiras e os planos. O Mapa de Diárias e as outras listas ficam só na pasta publicada.</li>
+<li>Depois de enviar ao site da equipe, Avisar a Equipe por E-mail… abre no Mail uma mensagem pronta para a lista da equipe (em Cco), com o link, a nota e o que mudou. Você lê e envia.</li>
+<li>A janela Publicar… avisa a partir de um mês antes de a chave do Cloudflare vencer, e Criar uma Chave Nova… abre o passo a passo.</li>
+<li>As planilhas em CSV saem com os títulos das colunas no idioma do O Plano e os acentos certos no Excel. A importação de decupagem em CSV lê planilhas salvas pelo Excel, que antes chegavam numa linha só.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Varios planes abiertos a la vez, cada uno en su ventana: los menús siguen a la ventana del frente, Cerrar Plan y Salir preguntan por cada plan, y los planes que estaban abiertos vuelven cuando El Plan se abre.</li>
-<li>El sitio del equipo en internet: en Publicar…, Conectar a Cloudflare… guía en cinco pasos la creación de una cuenta gratuita de Cloudflare, que es suya. Después, cada publicación envía las páginas a un sitio de dirección aleatoria, con acceso por código en el correo: solo entra quien usted marque (hasta 50 personas en el plan gratuito). En cada envío, El Plan comprueba que nada se abre sin iniciar sesión. Retirar el Sitio… elimina el sitio al final de la producción.</li>
-<li>El sitio lleva solo lo que usa todo el equipo: las Órdenes del Día emitidas, las jornadas, el tablero de tiras y los planes. El Plan de Jornadas y las otras listas quedan solo en la carpeta publicada.</li>
+<li>Después de enviar al sitio del equipo, Avisar al Equipo por Correo… abre en Mail un mensaje listo para la lista del equipo (en Cco), con el enlace, la nota y lo que cambió. Usted lo lee y lo envía.</li>
+<li>La ventana Publicar… avisa desde un mes antes de que venza la clave de Cloudflare, y Crear una Clave Nueva… abre el paso a paso.</li>
+<li>Las hojas de cálculo en CSV salen con los títulos de las columnas en el idioma de El Plan y los acentos correctos en Excel. La importación de desglose en CSV lee hojas guardadas por Excel, que antes llegaban en una sola línea.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17/the-plan-2026.12.17.dmg" length="18732810" type="application/octet-stream"
-                 sparkle:edSignature="gNKT/YPVaXwVDf7S/n5LzVjaUD1rGsCvyQ2WrWEIsYlNQPnAOGsjZkPIGA5tNZSr8LTaHp037v1e5TyOpwu0DQ=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-2/the-plan-2026.12.17-2.dmg" length="18766669" type="application/octet-stream"
+                 sparkle:edSignature="HniCAHyck4+XH1SL/BXxmDHzyovq/H3wdx/wwyI3c2WBhwg1QS69ZEBJXuJZ8rQASYVCCWmP58v8WroeMvdxAg=="/>
     </item>
   </channel>
 </rss>
