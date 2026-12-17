@@ -1,5 +1,14 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-5 — 2026-12-17
+
+- The team site has a Documents tab: the call sheets and the PDFs chosen, each on a card with an icon, the printout's name and what it holds. The next call sheet stands out.
+  - *O site da equipe ganhou a aba Documentos: as Ordens do Dia e os PDFs escolhidos, cada um num cartão com ícone, o nome do relatório e o que ele traz. A próxima Ordem do Dia fica em destaque.*
+  - *El sitio del equipo tiene la pestaña Documentos: las Órdenes del Día y los PDF elegidos, cada uno en una tarjeta con icono, el nombre del informe y lo que trae. La próxima Orden del Día se destaca.*
+- The site's tabs have icons; on a phone they spread across the screen and are easy to tap.
+  - *As abas do site têm ícones; no celular, ocupam a largura da tela e ficam fáceis de tocar.*
+  - *Las pestañas del sitio tienen iconos; en el móvil ocupan el ancho de la pantalla y se tocan con facilidad.*
+
 ## 2026.12.17-4 — 2026-12-17
 
 - The team site now opens with the production's password instead of a code by e-mail: whoever gets the link types the password once on each phone or computer. Nobody needs an account, and there is no limit on people. The pages and PDFs go sealed, and at each send The Plan checks that nothing can be read without the password.

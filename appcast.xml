@@ -4,37 +4,28 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.17-4</title>
-      <pubDate>Thu, 17 Dec 2026 11:42:42 +0000</pubDate>
-      <sparkle:version>2026.12.17.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-4</sparkle:shortVersionString>
+      <title>The Plan 2026.12.17-5</title>
+      <pubDate>Thu, 17 Dec 2026 12:07:51 +0000</pubDate>
+      <sparkle:version>2026.12.17.5</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17-5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>The team site now opens with the production&#x27;s password instead of a code by e-mail: whoever gets the link types the password once on each phone or computer. Nobody needs an account, and there is no limit on people. The pages and PDFs go sealed, and at each send The Plan checks that nothing can be read without the password.</li>
-<li>The password shows in the Publish… window, with Copy and Change Password…, and goes in the message from E-mail the Team….</li>
-<li>Connecting to Cloudflare takes three steps instead of five, and the key needs only one permission.</li>
-<li>The site&#x27;s address carries the production&#x27;s name, e.g. a-luz-do-porto-k3x9.pages.dev.</li>
-<li>In What to publish, each printout has a tick for the folder and one for the site: you choose which PDFs go to the crew, and whether the call sheets do. The Publish… window is laid out anew, with the team site in one box.</li>
+<li>The team site has a Documents tab: the call sheets and the PDFs chosen, each on a card with an icon, the printout&#x27;s name and what it holds. The next call sheet stands out.</li>
+<li>The site&#x27;s tabs have icons; on a phone they spread across the screen and are easy to tap.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>O site da equipe agora abre com a senha da produção, no lugar do código por e-mail: quem recebe o link digita a senha uma vez em cada celular ou computador. Ninguém precisa de conta e não há limite de pessoas. As páginas e os PDFs vão cifrados, e a cada envio o O Plano confere que nada se lê sem a senha.</li>
-<li>A senha aparece na janela Publicar…, com Copiar e Trocar a Senha…, e vai junto na mensagem de Avisar a Equipe por E-mail….</li>
-<li>Conectar ao Cloudflare tem três passos em vez de cinco, e a chave precisa de uma permissão só.</li>
-<li>O endereço do site leva o nome da produção, por exemplo a-luz-do-porto-k3x9.pages.dev.</li>
-<li>Em O que publicar, cada impresso tem uma marca para a pasta e outra para o site: você escolhe quais PDFs vão para a equipe, e se as Ordens do Dia vão. A janela Publicar… ficou reorganizada, com o site da equipe num quadro só.</li>
+<li>O site da equipe ganhou a aba Documentos: as Ordens do Dia e os PDFs escolhidos, cada um num cartão com ícone, o nome do relatório e o que ele traz. A próxima Ordem do Dia fica em destaque.</li>
+<li>As abas do site têm ícones; no celular, ocupam a largura da tela e ficam fáceis de tocar.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>El sitio del equipo ahora se abre con la contraseña de la producción, en lugar del código por correo: quien recibe el enlace escribe la contraseña una vez en cada móvil u ordenador. Nadie necesita cuenta y no hay límite de personas. Las páginas y los PDF van cifrados, y en cada envío El Plan comprueba que nada se lee sin la contraseña.</li>
-<li>La contraseña aparece en la ventana Publicar…, con Copiar y Cambiar la Contraseña…, y va en el mensaje de Avisar al Equipo por Correo….</li>
-<li>Conectar a Cloudflare lleva tres pasos en vez de cinco, y la clave necesita un solo permiso.</li>
-<li>La dirección del sitio lleva el nombre de la producción, por ejemplo a-luz-do-porto-k3x9.pages.dev.</li>
-<li>En Qué publicar, cada impreso tiene una marca para la carpeta y otra para el sitio: usted elige qué PDF van al equipo, y si van las Órdenes del Día. La ventana Publicar… quedó reorganizada, con el sitio del equipo en un solo cuadro.</li>
+<li>El sitio del equipo tiene la pestaña Documentos: las Órdenes del Día y los PDF elegidos, cada uno en una tarjeta con icono, el nombre del informe y lo que trae. La próxima Orden del Día se destaca.</li>
+<li>Las pestañas del sitio tienen iconos; en el móvil ocupan el ancho de la pantalla y se tocan con facilidad.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-4/the-plan-2026.12.17-4.dmg" length="18806607" type="application/octet-stream"
-                 sparkle:edSignature="a6mXJ+BeVLDt6za5YDVi2xEpfo5TTEbW9JC/jafAPgAtZmcDSpoyh8/jbprKq1igHQm3wcXU1kyEuS/beXPZAg=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-5/the-plan-2026.12.17-5.dmg" length="18820206" type="application/octet-stream"
+                 sparkle:edSignature="QnNCxoyP1W4QRlMea0Y9y/oylJAiNMZHm8aUUXTa8zfMNnqxNNxgtBPOzqvUI1nSwU29Q8FjuYoRRk0LmF0qCg=="/>
     </item>
   </channel>
 </rss>
