@@ -1,13 +1,13 @@
 [
   {
     "name": "The Plan",
-    "version": "2026.12.17.2",
-    "short": "2026.12.17-2",
+    "version": "2026.12.17.3",
+    "short": "2026.12.17-3",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-2/the-plan-2026.12.17-2.dmg",
-    "length": 18766669,
-    "signature": "HniCAHyck4+XH1SL/BXxmDHzyovq/H3wdx/wwyI3c2WBhwg1QS69ZEBJXuJZ8rQASYVCCWmP58v8WroeMvdxAg==",
-    "notes": "<p>English:</p>\n<ul>\n<li>After sending to the crew&#x27;s site, E-mail the Team… opens a ready message in Mail to the team list (in Bcc), with the link, the note and what changed. You read it and send it.</li>\n<li>The Publish… window warns from a month before the Cloudflare key ends, and Make a New Key… opens the step-by-step.</li>\n<li>The CSV spreadsheets come out with the column headings in The Plan&#x27;s language and the accents right in Excel. The breakdown CSV import reads spreadsheets saved by Excel, which used to come in as a single line.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Depois de enviar ao site da equipe, Avisar a Equipe por E-mail… abre no Mail uma mensagem pronta para a lista da equipe (em Cco), com o link, a nota e o que mudou. Você lê e envia.</li>\n<li>A janela Publicar… avisa a partir de um mês antes de a chave do Cloudflare vencer, e Criar uma Chave Nova… abre o passo a passo.</li>\n<li>As planilhas em CSV saem com os títulos das colunas no idioma do O Plano e os acentos certos no Excel. A importação de decupagem em CSV lê planilhas salvas pelo Excel, que antes chegavam numa linha só.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Después de enviar al sitio del equipo, Avisar al Equipo por Correo… abre en Mail un mensaje listo para la lista del equipo (en Cco), con el enlace, la nota y lo que cambió. Usted lo lee y lo envía.</li>\n<li>La ventana Publicar… avisa desde un mes antes de que venza la clave de Cloudflare, y Crear una Clave Nueva… abre el paso a paso.</li>\n<li>Las hojas de cálculo en CSV salen con los títulos de las columnas en el idioma de El Plan y los acentos correctos en Excel. La importación de desglose en CSV lee hojas guardadas por Excel, que antes llegaban en una sola línea.</li>\n</ul>",
-    "date": "Thu, 17 Dec 2026 04:58:49 +0000"
+    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-3/the-plan-2026.12.17-3.dmg",
+    "length": 18779637,
+    "signature": "3VuUYnj7cFQIQ6IwkYpql26DjxqDQm1xpMxA7LM2aDM9gjdMe2aucmmMHl31N3pfoT6u7M07JLnZrAHqrLU6Dg==",
+    "notes": "<p>English:</p>\n<ul>\n<li>If a send to the team site stops halfway, the site already made is kept, so Take the Site Down… and later sends still reach it.</li>\n<li>Undo, or closing without saving, no longer forgets the team site or the publishing history.</li>\n<li>Ticking or unticking someone in the team changes who may enter the site at once; someone taken off can still enter for up to 7 days.</li>\n<li>Save As won&#x27;t write over a plan open in another window.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Se um envio ao site da equipe para no meio, o site já criado fica guardado: Tirar o Site do Ar… e os próximos envios continuam chegando a ele.</li>\n<li>Desfazer, ou fechar sem salvar, não faz mais o O Plano esquecer o site da equipe nem o histórico de publicações.</li>\n<li>Marcar ou desmarcar alguém da equipe muda na hora quem pode entrar no site; quem sai ainda consegue entrar por até 7 dias.</li>\n<li>Salvar Como não grava por cima de um plano aberto em outra janela.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Si un envío al sitio del equipo se corta a la mitad, el sitio ya creado queda guardado: Retirar el Sitio… y los envíos siguientes siguen llegando a él.</li>\n<li>Deshacer, o cerrar sin guardar, ya no hace que El Plan olvide el sitio del equipo ni el historial de publicaciones.</li>\n<li>Marcar o desmarcar a alguien del equipo cambia al momento quién puede entrar al sitio; quien sale aún puede entrar hasta 7 días.</li>\n<li>Guardar Como no escribe sobre un plan abierto en otra ventana.</li>\n</ul>",
+    "date": "Thu, 17 Dec 2026 09:40:14 +0000"
   }
 ]

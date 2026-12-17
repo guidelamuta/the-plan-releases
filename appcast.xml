@@ -4,31 +4,34 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.17-2</title>
-      <pubDate>Thu, 17 Dec 2026 04:58:49 +0000</pubDate>
-      <sparkle:version>2026.12.17.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-2</sparkle:shortVersionString>
+      <title>The Plan 2026.12.17-3</title>
+      <pubDate>Thu, 17 Dec 2026 09:40:14 +0000</pubDate>
+      <sparkle:version>2026.12.17.3</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17-3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>After sending to the crew&#x27;s site, E-mail the Team… opens a ready message in Mail to the team list (in Bcc), with the link, the note and what changed. You read it and send it.</li>
-<li>The Publish… window warns from a month before the Cloudflare key ends, and Make a New Key… opens the step-by-step.</li>
-<li>The CSV spreadsheets come out with the column headings in The Plan&#x27;s language and the accents right in Excel. The breakdown CSV import reads spreadsheets saved by Excel, which used to come in as a single line.</li>
+<li>If a send to the team site stops halfway, the site already made is kept, so Take the Site Down… and later sends still reach it.</li>
+<li>Undo, or closing without saving, no longer forgets the team site or the publishing history.</li>
+<li>Ticking or unticking someone in the team changes who may enter the site at once; someone taken off can still enter for up to 7 days.</li>
+<li>Save As won&#x27;t write over a plan open in another window.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Depois de enviar ao site da equipe, Avisar a Equipe por E-mail… abre no Mail uma mensagem pronta para a lista da equipe (em Cco), com o link, a nota e o que mudou. Você lê e envia.</li>
-<li>A janela Publicar… avisa a partir de um mês antes de a chave do Cloudflare vencer, e Criar uma Chave Nova… abre o passo a passo.</li>
-<li>As planilhas em CSV saem com os títulos das colunas no idioma do O Plano e os acentos certos no Excel. A importação de decupagem em CSV lê planilhas salvas pelo Excel, que antes chegavam numa linha só.</li>
+<li>Se um envio ao site da equipe para no meio, o site já criado fica guardado: Tirar o Site do Ar… e os próximos envios continuam chegando a ele.</li>
+<li>Desfazer, ou fechar sem salvar, não faz mais o O Plano esquecer o site da equipe nem o histórico de publicações.</li>
+<li>Marcar ou desmarcar alguém da equipe muda na hora quem pode entrar no site; quem sai ainda consegue entrar por até 7 dias.</li>
+<li>Salvar Como não grava por cima de um plano aberto em outra janela.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Después de enviar al sitio del equipo, Avisar al Equipo por Correo… abre en Mail un mensaje listo para la lista del equipo (en Cco), con el enlace, la nota y lo que cambió. Usted lo lee y lo envía.</li>
-<li>La ventana Publicar… avisa desde un mes antes de que venza la clave de Cloudflare, y Crear una Clave Nueva… abre el paso a paso.</li>
-<li>Las hojas de cálculo en CSV salen con los títulos de las columnas en el idioma de El Plan y los acentos correctos en Excel. La importación de desglose en CSV lee hojas guardadas por Excel, que antes llegaban en una sola línea.</li>
+<li>Si un envío al sitio del equipo se corta a la mitad, el sitio ya creado queda guardado: Retirar el Sitio… y los envíos siguientes siguen llegando a él.</li>
+<li>Deshacer, o cerrar sin guardar, ya no hace que El Plan olvide el sitio del equipo ni el historial de publicaciones.</li>
+<li>Marcar o desmarcar a alguien del equipo cambia al momento quién puede entrar al sitio; quien sale aún puede entrar hasta 7 días.</li>
+<li>Guardar Como no escribe sobre un plan abierto en otra ventana.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-2/the-plan-2026.12.17-2.dmg" length="18766669" type="application/octet-stream"
-                 sparkle:edSignature="HniCAHyck4+XH1SL/BXxmDHzyovq/H3wdx/wwyI3c2WBhwg1QS69ZEBJXuJZ8rQASYVCCWmP58v8WroeMvdxAg=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-3/the-plan-2026.12.17-3.dmg" length="18779637" type="application/octet-stream"
+                 sparkle:edSignature="3VuUYnj7cFQIQ6IwkYpql26DjxqDQm1xpMxA7LM2aDM9gjdMe2aucmmMHl31N3pfoT6u7M07JLnZrAHqrLU6Dg=="/>
     </item>
   </channel>
 </rss>

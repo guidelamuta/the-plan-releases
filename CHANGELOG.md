@@ -1,5 +1,20 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-3 — 2026-12-17
+
+- If a send to the team site stops halfway, the site already made is kept, so Take the Site Down… and later sends still reach it.
+  - *Se um envio ao site da equipe para no meio, o site já criado fica guardado: Tirar o Site do Ar… e os próximos envios continuam chegando a ele.*
+  - *Si un envío al sitio del equipo se corta a la mitad, el sitio ya creado queda guardado: Retirar el Sitio… y los envíos siguientes siguen llegando a él.*
+- Undo, or closing without saving, no longer forgets the team site or the publishing history.
+  - *Desfazer, ou fechar sem salvar, não faz mais o O Plano esquecer o site da equipe nem o histórico de publicações.*
+  - *Deshacer, o cerrar sin guardar, ya no hace que El Plan olvide el sitio del equipo ni el historial de publicaciones.*
+- Ticking or unticking someone in the team changes who may enter the site at once; someone taken off can still enter for up to 7 days.
+  - *Marcar ou desmarcar alguém da equipe muda na hora quem pode entrar no site; quem sai ainda consegue entrar por até 7 dias.*
+  - *Marcar o desmarcar a alguien del equipo cambia al momento quién puede entrar al sitio; quien sale aún puede entrar hasta 7 días.*
+- Save As won't write over a plan open in another window.
+  - *Salvar Como não grava por cima de um plano aberto em outra janela.*
+  - *Guardar Como no escribe sobre un plan abierto en otra ventana.*
+
 ## 2026.12.17-2 — 2026-12-17
 
 - After sending to the crew's site, E-mail the Team… opens a ready message in Mail to the team list (in Bcc), with the link, the note and what changed. You read it and send it.
