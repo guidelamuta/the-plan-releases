@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.17-4 — 2026-12-17
+
+- The team site now opens with the production's password instead of a code by e-mail: whoever gets the link types the password once on each phone or computer. Nobody needs an account, and there is no limit on people. The pages and PDFs go sealed, and at each send The Plan checks that nothing can be read without the password.
+  - *O site da equipe agora abre com a senha da produção, no lugar do código por e-mail: quem recebe o link digita a senha uma vez em cada celular ou computador. Ninguém precisa de conta e não há limite de pessoas. As páginas e os PDFs vão cifrados, e a cada envio o O Plano confere que nada se lê sem a senha.*
+  - *El sitio del equipo ahora se abre con la contraseña de la producción, en lugar del código por correo: quien recibe el enlace escribe la contraseña una vez en cada móvil u ordenador. Nadie necesita cuenta y no hay límite de personas. Las páginas y los PDF van cifrados, y en cada envío El Plan comprueba que nada se lee sin la contraseña.*
+- The password shows in the Publish… window, with Copy and Change Password…, and goes in the message from E-mail the Team….
+  - *A senha aparece na janela Publicar…, com Copiar e Trocar a Senha…, e vai junto na mensagem de Avisar a Equipe por E-mail….*
+  - *La contraseña aparece en la ventana Publicar…, con Copiar y Cambiar la Contraseña…, y va en el mensaje de Avisar al Equipo por Correo….*
+- Connecting to Cloudflare takes three steps instead of five, and the key needs only one permission.
+  - *Conectar ao Cloudflare tem três passos em vez de cinco, e a chave precisa de uma permissão só.*
+  - *Conectar a Cloudflare lleva tres pasos en vez de cinco, y la clave necesita un solo permiso.*
+- The site's address carries the production's name, e.g. a-luz-do-porto-k3x9.pages.dev.
+  - *O endereço do site leva o nome da produção, por exemplo a-luz-do-porto-k3x9.pages.dev.*
+  - *La dirección del sitio lleva el nombre de la producción, por ejemplo a-luz-do-porto-k3x9.pages.dev.*
+- In What to publish, each printout has a tick for the folder and one for the site: you choose which PDFs go to the crew, and whether the call sheets do. The Publish… window is laid out anew, with the team site in one box.
+  - *Em O que publicar, cada impresso tem uma marca para a pasta e outra para o site: você escolhe quais PDFs vão para a equipe, e se as Ordens do Dia vão. A janela Publicar… ficou reorganizada, com o site da equipe num quadro só.*
+  - *En Qué publicar, cada impreso tiene una marca para la carpeta y otra para el sitio: usted elige qué PDF van al equipo, y si van las Órdenes del Día. La ventana Publicar… quedó reorganizada, con el sitio del equipo en un solo cuadro.*
+
 ## 2026.12.17-3 — 2026-12-17
 
 - If a send to the team site stops halfway, the site already made is kept, so Take the Site Down… and later sends still reach it.
