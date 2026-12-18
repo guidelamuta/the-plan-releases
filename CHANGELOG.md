@@ -1,5 +1,32 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.18 — 2026-12-18
+
+- Shot lists by scene and a Storyboard tab: frames drawn by Image Playground (one after another with Draw Missing), imported from a folder or dragged in, cropped from the centre to the production's frame shape (2.39, 1.85, 16:9, 4:3, 9:16…), estimated minutes per shot, a storyboard PDF, and shots on the call sheet and the team site.
+  - *Lista de planos por cena e aba Storyboard: quadros desenhados pelo Image Playground (um atrás do outro com Desenhar os que Faltam), importados de uma pasta ou arrastados, cortados pelo centro na janela da produção (2.39, 1.85, 16:9, 4:3, 9:16…), minutos estimados por plano, PDF do storyboard e os planos na Ordem do Dia e no site da equipe.*
+  - *Lista de planos por escena y pestaña Storyboard: cuadros dibujados por Image Playground (uno tras otro con Dibujar los que Faltan), importados de una carpeta o arrastrados, recortados por el centro en el formato de la producción (2.39, 1.85, 16:9, 4:3, 9:16…), minutos estimados por plano, PDF del storyboard y los planos en la Orden del Día y en el sitio del equipo.*
+- Calendar: public holidays by country and region (or from a calendar file), events, location bookings, tides from a table, rest alerts for too many days in a row, Full Month, Compact and Week views, a Show menu (weather, sun and golden hour, moon, rain on exterior days, each day's work) and printing with a legend.
+  - *Calendário: feriados por país e região (ou de um arquivo de calendário), eventos, reservas de locação, marés por tábua, alerta de descanso para diárias seguidas demais, vistas Mês Inteiro, Compacto e Semana, menu Mostrar (clima, sol e hora dourada, lua, chuva em externas, o trabalho de cada dia) e impressão com legenda.*
+  - *Calendario: festivos por país y región (o de un archivo de calendario), eventos, reservas de locación, mareas por tabla, aviso de descanso por demasiadas jornadas seguidas, vistas Mes Completo, Compacto y Semana, menú Mostrar (clima, sol y hora dorada, luna, lluvia en exteriores, el trabajo de cada día) e impresión con leyenda.*
+- Red Flags: a flag over several days or every week, all day or for some hours (a conflict only when the hours meet the work), a colour and icon for each flag name, search and filters, a month in the Calendar's look that marks conflicts, Mark Unavailable from other screens, Import Availability from a calendar file, a printed list and red flags on the Calendar.
+  - *Alertas: um alerta de vários dias ou toda semana, o dia inteiro ou algumas horas (conflito só quando as horas batem com o trabalho), cor e ícone por nome de alerta, busca e filtros, um mês no padrão do Calendário que marca os conflitos, Marcar Indisponível em outras telas, Importar Disponibilidade de um arquivo de calendário, lista impressa e alertas no Calendário.*
+  - *Alertas: una alerta de varios días o cada semana, todo el día o algunas horas (conflicto solo cuando las horas coinciden con el trabajo), color e icono por nombre de alerta, búsqueda y filtros, un mes con el aspecto del Calendario que marca los conflictos, Marcar No Disponible en otras pantallas, Importar Disponibilidad de un archivo de calendario, lista impresa y alertas en el Calendario.*
+- Nine more ready strip designs; Equipment by Department with rental details; parking, crew base and meeting point for each location; the call sheet as a page on the team site; Add to Calendar on the site.
+  - *Nove modelos de tira prontos a mais; Equipamentos por Departamento com dados da locação; estacionamento, base da equipe e ponto de encontro por locação; a Ordem do Dia como página no site da equipe; Adicionar à Agenda no site.*
+  - *Nueve diseños de tira listos más; Equipos por Departamento con datos del alquiler; estacionamiento, base del equipo y punto de encuentro por locación; la Orden del Día como página en el sitio del equipo; Añadir al Calendario en el sitio.*
+- Keyboard and VoiceOver: strips read aloud, moved with the keyboard; every icon button named.
+  - *Teclado e VoiceOver: tiras lidas em voz alta e movidas pelo teclado; todo botão de ícone tem nome.*
+  - *Teclado y VoiceOver: tiras leídas en voz alta y movidas con el teclado; todo botón de icono tiene nombre.*
+- No Keychain question after each update: the app is signed with its own certificate.
+  - *Sem a pergunta das Chaves a cada atualização: o app é assinado com certificado próprio.*
+  - *Sin la pregunta del Llavero en cada actualización: la app está firmada con certificado propio.*
+- Screens fit smaller windows (1280 × 800): the Calendar, Red Flags and Storyboard bars give way instead of being cut off.
+  - *As telas cabem em janelas menores (1280 × 800): as barras do Calendário, dos Alertas e do Storyboard se ajustam em vez de ficarem cortadas.*
+  - *Las pantallas caben en ventanas más pequeñas (1280 × 800): las barras del Calendario, las Alertas y el Storyboard se ajustan en lugar de quedar cortadas.*
+- The sample production opens with every feature filled in.
+  - *O exemplo abre com todas as funções preenchidas.*
+  - *El ejemplo abre con todas las funciones completadas.*
+
 ## 2026.12.17-7 — 2026-12-17
 
 - Connect to Cloudflare really keeps the new key: before, when the key was replaced, the updated app could go on using the old one.

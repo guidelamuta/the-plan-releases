@@ -4,31 +4,46 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.17-7</title>
-      <pubDate>Thu, 17 Dec 2026 14:18:31 +0000</pubDate>
-      <sparkle:version>2026.12.17.7</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17-7</sparkle:shortVersionString>
+      <title>The Plan 2026.12.18</title>
+      <pubDate>Fri, 18 Dec 2026 03:50:54 +0000</pubDate>
+      <sparkle:version>2026.12.18</sparkle:version>
+      <sparkle:shortVersionString>2026.12.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Connect to Cloudflare really keeps the new key: before, when the key was replaced, the updated app could go on using the old one.</li>
-<li>Print Preview: in a narrow window the buttons go to two rows instead of being cut off.</li>
-<li>Publish: on a short screen the columns scroll and the Close and Publish buttons stay in view.</li>
+<li>Shot lists by scene and a Storyboard tab: frames drawn by Image Playground (one after another with Draw Missing), imported from a folder or dragged in, cropped from the centre to the production&#x27;s frame shape (2.39, 1.85, 16:9, 4:3, 9:16…), estimated minutes per shot, a storyboard PDF, and shots on the call sheet and the team site.</li>
+<li>Calendar: public holidays by country and region (or from a calendar file), events, location bookings, tides from a table, rest alerts for too many days in a row, Full Month, Compact and Week views, a Show menu (weather, sun and golden hour, moon, rain on exterior days, each day&#x27;s work) and printing with a legend.</li>
+<li>Red Flags: a flag over several days or every week, all day or for some hours (a conflict only when the hours meet the work), a colour and icon for each flag name, search and filters, a month in the Calendar&#x27;s look that marks conflicts, Mark Unavailable from other screens, Import Availability from a calendar file, a printed list and red flags on the Calendar.</li>
+<li>Nine more ready strip designs; Equipment by Department with rental details; parking, crew base and meeting point for each location; the call sheet as a page on the team site; Add to Calendar on the site.</li>
+<li>Keyboard and VoiceOver: strips read aloud, moved with the keyboard; every icon button named.</li>
+<li>No Keychain question after each update: the app is signed with its own certificate.</li>
+<li>Screens fit smaller windows (1280 × 800): the Calendar, Red Flags and Storyboard bars give way instead of being cut off.</li>
+<li>The sample production opens with every feature filled in.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Conectar ao Cloudflare guarda de fato a chave nova: antes, ao trocar a chave, a versão nova do app podia continuar usando a antiga.</li>
-<li>Visualizar Impressão: numa janela estreita, os botões vão para duas linhas em vez de ficarem cortados.</li>
-<li>Publicar: numa tela baixa, as colunas rolam e os botões Fechar e Publicar ficam sempre à vista.</li>
+<li>Lista de planos por cena e aba Storyboard: quadros desenhados pelo Image Playground (um atrás do outro com Desenhar os que Faltam), importados de uma pasta ou arrastados, cortados pelo centro na janela da produção (2.39, 1.85, 16:9, 4:3, 9:16…), minutos estimados por plano, PDF do storyboard e os planos na Ordem do Dia e no site da equipe.</li>
+<li>Calendário: feriados por país e região (ou de um arquivo de calendário), eventos, reservas de locação, marés por tábua, alerta de descanso para diárias seguidas demais, vistas Mês Inteiro, Compacto e Semana, menu Mostrar (clima, sol e hora dourada, lua, chuva em externas, o trabalho de cada dia) e impressão com legenda.</li>
+<li>Alertas: um alerta de vários dias ou toda semana, o dia inteiro ou algumas horas (conflito só quando as horas batem com o trabalho), cor e ícone por nome de alerta, busca e filtros, um mês no padrão do Calendário que marca os conflitos, Marcar Indisponível em outras telas, Importar Disponibilidade de um arquivo de calendário, lista impressa e alertas no Calendário.</li>
+<li>Nove modelos de tira prontos a mais; Equipamentos por Departamento com dados da locação; estacionamento, base da equipe e ponto de encontro por locação; a Ordem do Dia como página no site da equipe; Adicionar à Agenda no site.</li>
+<li>Teclado e VoiceOver: tiras lidas em voz alta e movidas pelo teclado; todo botão de ícone tem nome.</li>
+<li>Sem a pergunta das Chaves a cada atualização: o app é assinado com certificado próprio.</li>
+<li>As telas cabem em janelas menores (1280 × 800): as barras do Calendário, dos Alertas e do Storyboard se ajustam em vez de ficarem cortadas.</li>
+<li>O exemplo abre com todas as funções preenchidas.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Conectar a Cloudflare guarda de verdad la clave nueva: antes, al cambiar la clave, la versión nueva de la app podía seguir usando la anterior.</li>
-<li>Vista Previa de Impresión: en una ventana estrecha, los botones pasan a dos filas en lugar de quedar cortados.</li>
-<li>Publicar: en una pantalla baja, las columnas se desplazan y los botones Cerrar y Publicar quedan siempre a la vista.</li>
+<li>Lista de planos por escena y pestaña Storyboard: cuadros dibujados por Image Playground (uno tras otro con Dibujar los que Faltan), importados de una carpeta o arrastrados, recortados por el centro en el formato de la producción (2.39, 1.85, 16:9, 4:3, 9:16…), minutos estimados por plano, PDF del storyboard y los planos en la Orden del Día y en el sitio del equipo.</li>
+<li>Calendario: festivos por país y región (o de un archivo de calendario), eventos, reservas de locación, mareas por tabla, aviso de descanso por demasiadas jornadas seguidas, vistas Mes Completo, Compacto y Semana, menú Mostrar (clima, sol y hora dorada, luna, lluvia en exteriores, el trabajo de cada día) e impresión con leyenda.</li>
+<li>Alertas: una alerta de varios días o cada semana, todo el día o algunas horas (conflicto solo cuando las horas coinciden con el trabajo), color e icono por nombre de alerta, búsqueda y filtros, un mes con el aspecto del Calendario que marca los conflictos, Marcar No Disponible en otras pantallas, Importar Disponibilidad de un archivo de calendario, lista impresa y alertas en el Calendario.</li>
+<li>Nueve diseños de tira listos más; Equipos por Departamento con datos del alquiler; estacionamiento, base del equipo y punto de encuentro por locación; la Orden del Día como página en el sitio del equipo; Añadir al Calendario en el sitio.</li>
+<li>Teclado y VoiceOver: tiras leídas en voz alta y movidas con el teclado; todo botón de icono tiene nombre.</li>
+<li>Sin la pregunta del Llavero en cada actualización: la app está firmada con certificado propio.</li>
+<li>Las pantallas caben en ventanas más pequeñas (1280 × 800): las barras del Calendario, las Alertas y el Storyboard se ajustan en lugar de quedar cortadas.</li>
+<li>El ejemplo abre con todas las funciones completadas.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.17-7/the-plan-2026.12.17-7.dmg" length="18843721" type="application/octet-stream"
-                 sparkle:edSignature="sz63M9XcXixDq5jYgC58yb75oQJCf3NnxYIhs3kzN8mqUvaRPDwUldfRwmnQ0cA6BuqS7GBDgKvQunihZu5tDQ=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.18/the-plan-2026.12.18.dmg" length="22249774" type="application/octet-stream"
+                 sparkle:edSignature="iJ90bLmlWq+Pi5GbLMNaKBCokW333xq3m/gKPByC8L6nZHQG52LhZcno8s/RFeYD9JmdZH5CAjMrbD38pcqOCw=="/>
     </item>
   </channel>
 </rss>
