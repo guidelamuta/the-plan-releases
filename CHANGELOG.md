@@ -1,5 +1,20 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.19-4 — 2026-12-19
+
+- Workdays: Brazil's 10-hour audiovisual day (9 hours plus 1 for lunch, 12 hours of rest) is the default; Brazil's 12-hour day and the CLT are options, and Spain and the UK follow their industry agreements. Settings ▸ Workdays picks the rules for new plans, and each plan keeps its own.
+  - *Diárias: a diária de 10 h do audiovisual brasileiro (9 h mais 1 de almoço, 12 h de descanso) é o padrão; a de 12 h e a CLT são opções, e Espanha e Reino Unido seguem os acordos do setor. Ajustes ▸ Diárias escolhe as regras dos planos novos, e cada plano guarda as suas.*
+  - *Jornadas: la jornada de 10 h del audiovisual brasileño (9 h más 1 de comida, 12 h de descanso) es la predeterminada; la de 12 h y la CLT son opciones, y España y el Reino Unido siguen los convenios del sector. Ajustes ▸ Jornadas elige las normas de los planes nuevos, y cada plan guarda las suyas.*
+- The call sheet follows the plan's rules; Move the whole day makes the whole day earlier or later.
+  - *A Ordem do Dia segue as regras do plano; Mover o dia todo adianta ou atrasa a diária inteira.*
+  - *La Orden del Día sigue las normas del plan; Mover toda la jornada adelanta o atrasa la jornada entera.*
+- Day Wrap keeps the planned times as they were when the day was reported.
+  - *O Fim da Diária guarda os horários previstos como estavam quando o dia foi reportado.*
+  - *El Fin de Jornada guarda los horarios previstos tal como estaban cuando se reportó el día.*
+- The Build Plan and Settings tabs are no longer cut at the edges.
+  - *As abas de Montar Plano e dos Ajustes não ficam mais cortadas nas bordas.*
+  - *Las pestañas de Armar Plan y de los Ajustes ya no se cortan en los bordes.*
+
 ## 2026.12.19-3 — 2026-12-19
 
 - Day Wrap: the real times start filled in with the call sheet's; only what went otherwise is typed, with the difference shown, the hours worked (lunch not counted) and the labour limit.
