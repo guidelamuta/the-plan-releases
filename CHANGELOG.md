@@ -1,5 +1,35 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.19 — 2026-12-19
+
+- Draw on This Mac: Storyboard frames drawn by a free model that runs on the Mac itself, with no internet and no daily limit (one 5.3 GB download); Image Playground stays available.
+- Each frame is asked for as a film shot: the set and the light of the scene's hour, who does what, and the camera for the shot's size, with the characters inside the place and each on their side of the scene.
+- Character sheets (optional, off): a portrait of each character kept in the project, so face, age and clothes stay the same from frame to frame.
+- The plan's words go to the drawing in English, even when written in Portuguese or Spanish.
+- Day Wrap: each scene marked as shot, part shot or not shot at the end of the day, real times, what was left sent back to the plan in one step, seen on the Storyboard frames and on the strips, and the Shooting Progress report with the pages behind so far.
+- Image Playground: requests that come out right the first time, words it may refuse warned of first, and Draw Missing looked over before it starts.
+- Script review: characters with no lines, background with counts, continuity, learning from a finished breakdown, and character looks taken from their introduction.
+- Pictures keep all their metadata (date, camera, place, credits and the made-by-AI mark), also when dragged from another app.
+- The sample has its 36 Storyboard frames drawn again on this Mac.
+- Desenhar Neste Mac: os quadros do Storyboard desenhados por um modelo grátis que roda no próprio Mac, sem internet e sem limite diário (um download de 5,3 GB, feito uma vez); o Image Playground continua disponível.
+- Cada quadro é pedido como um plano de cinema: o cenário e a luz da hora da cena, quem faz o quê, e a câmera pelo enquadramento do plano, com os personagens dentro do lugar e cada um no seu lado da cena.
+- Folhas de personagem (opcional, desligado): um retrato de cada personagem guardado no projeto, para rosto, idade e roupa ficarem iguais de quadro em quadro.
+- Os textos do plano vão em inglês para o desenho, mesmo escritos em português ou espanhol.
+- Fim da Diária: cada cena marcada como filmada, parcial ou não filmada no fim do dia, horários reais, o que sobrou devolvido ao plano num passo, visto nos quadros do Storyboard e nas tiras, e o relatório Andamento da Filmagem com as páginas de atraso até ali.
+- Image Playground: pedidos que saem certos de primeira, palavras que ele pode recusar avisadas antes, e Desenhar os que Faltam revisto antes de começar.
+- Análise do roteiro: personagens sem fala, figuração com contagem, continuidade, aprender de uma decupagem pronta e a aparência dos personagens tirada da apresentação deles.
+- As imagens guardam todos os metadados (data, câmera, lugar, créditos e a marca de imagem feita por IA), também quando arrastadas de outro app.
+- O exemplo tem os 36 quadros do Storyboard desenhados de novo neste Mac.
+- Dibujar en Este Mac: los cuadros del Storyboard dibujados por un modelo gratuito que funciona en el propio Mac, sin internet y sin límite diario (una descarga de 5,3 GB, una sola vez); Image Playground sigue disponible.
+- Cada cuadro se pide como un plano de cine: el decorado y la luz de la hora de la escena, quién hace qué, y la cámara según el encuadre del plano, con los personajes dentro del lugar y cada uno en su lado de la escena.
+- Hojas de personaje (opcional, desactivado): un retrato de cada personaje guardado en el proyecto, para que cara, edad y ropa sean iguales de cuadro en cuadro.
+- Los textos del plan van en inglés al dibujo, aunque estén escritos en portugués o español.
+- Fin de Jornada: cada escena marcada como rodada, parcial o no rodada al final del día, horarios reales, lo que quedó devuelto al plan en un paso, visto en los cuadros del Storyboard y en las tiras, y el informe Avance del Rodaje con las páginas de retraso hasta ahí.
+- Image Playground: pedidos que salen bien a la primera, palabras que puede rechazar avisadas antes, y Dibujar los que Faltan revisado antes de empezar.
+- Análisis del guion: personajes sin diálogo, figuración con cantidades, continuidad, aprender de un desglose hecho y la apariencia de los personajes tomada de su presentación.
+- Las imágenes conservan todos los metadatos (fecha, cámara, lugar, créditos y la marca de imagen hecha por IA), también al arrastrarlas desde otra app.
+- El ejemplo tiene los 36 cuadros del Storyboard dibujados de nuevo en este Mac.
+
 ## 2026.12.18 — 2026-12-18
 
 - Shot lists by scene and a Storyboard tab: frames drawn by Image Playground (one after another with Draw Missing), imported from a folder or dragged in, cropped from the centre to the production's frame shape (2.39, 1.85, 16:9, 4:3, 9:16…), estimated minutes per shot, a storyboard PDF, and shots on the call sheet and the team site.
