@@ -1,5 +1,26 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.19-2 — 2026-12-19
+
+- The Plan's orange is the highlight colour again; Settings ▸ General ▸ Use the system accent color follows the Mac's colour instead.
+- A plan opens on the same days in any time zone (a plan saved in Lisbon no longer starts a day early in São Paulo).
+- Day Wrap: a reported day that is no longer a shooting day is listed under No longer shooting days, where what was reported can be removed; what is typed stays in its own plan.
+- SVG, PDF and EPS pictures come in again.
+- The drawing model is checked file by file after the download, and a download cut short goes on from where it stopped.
+- A character sheet just drawn is no longer taken away by Undo.
+- O laranja d'O Plano volta a ser a cor de destaque; Ajustes ▸ Geral ▸ Usar a cor de destaque do sistema segue a cor do Mac.
+- Um plano abre nos mesmos dias em qualquer fuso horário (um plano salvo em Lisboa não começa mais um dia antes em São Paulo).
+- Fim da Diária: um dia reportado que deixou de ser diária aparece em Não são mais diárias, onde o que foi reportado pode ser removido; o que é digitado fica no próprio plano.
+- Imagens SVG, PDF e EPS voltam a entrar.
+- O modelo de desenho é conferido arquivo por arquivo depois do download, e um download interrompido continua de onde parou.
+- Uma folha de personagem recém-desenhada não some mais com Desfazer.
+- El naranja de El Plan vuelve a ser el color de resaltado; Ajustes ▸ General ▸ Usar el color de acento del sistema sigue el color del Mac.
+- Un plan se abre en los mismos días en cualquier huso horario (un plan guardado en Lisboa ya no empieza un día antes en São Paulo).
+- Fin de Jornada: un día reportado que dejó de ser jornada aparece en Ya no son jornadas, donde se puede quitar lo reportado; lo que se escribe queda en su propio plan.
+- Las imágenes SVG, PDF y EPS vuelven a entrar.
+- El modelo de dibujo se comprueba archivo por archivo después de la descarga, y una descarga interrumpida sigue desde donde se detuvo.
+- Una hoja de personaje recién dibujada ya no desaparece con Deshacer.
+
 ## 2026.12.19 — 2026-12-19
 
 - Draw on This Mac: Storyboard frames drawn by a free model that runs on the Mac itself, with no internet and no daily limit (one 5.3 GB download); Image Playground stays available.

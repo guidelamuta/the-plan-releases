@@ -4,46 +4,37 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.19</title>
-      <pubDate>Sat, 19 Dec 2026 03:09:51 +0000</pubDate>
-      <sparkle:version>2026.12.19</sparkle:version>
-      <sparkle:shortVersionString>2026.12.19</sparkle:shortVersionString>
+      <title>The Plan 2026.12.19-2</title>
+      <pubDate>Sat, 19 Dec 2026 05:10:08 +0000</pubDate>
+      <sparkle:version>2026.12.19.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.19-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>Draw on This Mac: Storyboard frames drawn by a free model that runs on the Mac itself, with no internet and no daily limit (one 5.3 GB download); Image Playground stays available.</li>
-<li>Each frame is asked for as a film shot: the set and the light of the scene&#x27;s hour, who does what, and the camera for the shot&#x27;s size, with the characters inside the place and each on their side of the scene.</li>
-<li>Character sheets (optional, off): a portrait of each character kept in the project, so face, age and clothes stay the same from frame to frame.</li>
-<li>The plan&#x27;s words go to the drawing in English, even when written in Portuguese or Spanish.</li>
-<li>Day Wrap: each scene marked as shot, part shot or not shot at the end of the day, real times, what was left sent back to the plan in one step, seen on the Storyboard frames and on the strips, and the Shooting Progress report with the pages behind so far.</li>
-<li>Image Playground: requests that come out right the first time, words it may refuse warned of first, and Draw Missing looked over before it starts.</li>
-<li>Script review: characters with no lines, background with counts, continuity, learning from a finished breakdown, and character looks taken from their introduction.</li>
-<li>Pictures keep all their metadata (date, camera, place, credits and the made-by-AI mark), also when dragged from another app.</li>
-<li>The sample has its 36 Storyboard frames drawn again on this Mac.</li>
+<li>The Plan&#x27;s orange is the highlight colour again; Settings ▸ General ▸ Use the system accent color follows the Mac&#x27;s colour instead.</li>
+<li>A plan opens on the same days in any time zone (a plan saved in Lisbon no longer starts a day early in São Paulo).</li>
+<li>Day Wrap: a reported day that is no longer a shooting day is listed under No longer shooting days, where what was reported can be removed; what is typed stays in its own plan.</li>
+<li>SVG, PDF and EPS pictures come in again.</li>
+<li>The drawing model is checked file by file after the download, and a download cut short goes on from where it stopped.</li>
+<li>A character sheet just drawn is no longer taken away by Undo.</li>
 </ul>
 <ul>
-<li>Desenhar Neste Mac: os quadros do Storyboard desenhados por um modelo grátis que roda no próprio Mac, sem internet e sem limite diário (um download de 5,3 GB, feito uma vez); o Image Playground continua disponível.</li>
-<li>Cada quadro é pedido como um plano de cinema: o cenário e a luz da hora da cena, quem faz o quê, e a câmera pelo enquadramento do plano, com os personagens dentro do lugar e cada um no seu lado da cena.</li>
-<li>Folhas de personagem (opcional, desligado): um retrato de cada personagem guardado no projeto, para rosto, idade e roupa ficarem iguais de quadro em quadro.</li>
-<li>Os textos do plano vão em inglês para o desenho, mesmo escritos em português ou espanhol.</li>
-<li>Fim da Diária: cada cena marcada como filmada, parcial ou não filmada no fim do dia, horários reais, o que sobrou devolvido ao plano num passo, visto nos quadros do Storyboard e nas tiras, e o relatório Andamento da Filmagem com as páginas de atraso até ali.</li>
-<li>Image Playground: pedidos que saem certos de primeira, palavras que ele pode recusar avisadas antes, e Desenhar os que Faltam revisto antes de começar.</li>
-<li>Análise do roteiro: personagens sem fala, figuração com contagem, continuidade, aprender de uma decupagem pronta e a aparência dos personagens tirada da apresentação deles.</li>
-<li>As imagens guardam todos os metadados (data, câmera, lugar, créditos e a marca de imagem feita por IA), também quando arrastadas de outro app.</li>
-<li>O exemplo tem os 36 quadros do Storyboard desenhados de novo neste Mac.</li>
+<li>O laranja d&#x27;O Plano volta a ser a cor de destaque; Ajustes ▸ Geral ▸ Usar a cor de destaque do sistema segue a cor do Mac.</li>
+<li>Um plano abre nos mesmos dias em qualquer fuso horário (um plano salvo em Lisboa não começa mais um dia antes em São Paulo).</li>
+<li>Fim da Diária: um dia reportado que deixou de ser diária aparece em Não são mais diárias, onde o que foi reportado pode ser removido; o que é digitado fica no próprio plano.</li>
+<li>Imagens SVG, PDF e EPS voltam a entrar.</li>
+<li>O modelo de desenho é conferido arquivo por arquivo depois do download, e um download interrompido continua de onde parou.</li>
+<li>Uma folha de personagem recém-desenhada não some mais com Desfazer.</li>
 </ul>
 <ul>
-<li>Dibujar en Este Mac: los cuadros del Storyboard dibujados por un modelo gratuito que funciona en el propio Mac, sin internet y sin límite diario (una descarga de 5,3 GB, una sola vez); Image Playground sigue disponible.</li>
-<li>Cada cuadro se pide como un plano de cine: el decorado y la luz de la hora de la escena, quién hace qué, y la cámara según el encuadre del plano, con los personajes dentro del lugar y cada uno en su lado de la escena.</li>
-<li>Hojas de personaje (opcional, desactivado): un retrato de cada personaje guardado en el proyecto, para que cara, edad y ropa sean iguales de cuadro en cuadro.</li>
-<li>Los textos del plan van en inglés al dibujo, aunque estén escritos en portugués o español.</li>
-<li>Fin de Jornada: cada escena marcada como rodada, parcial o no rodada al final del día, horarios reales, lo que quedó devuelto al plan en un paso, visto en los cuadros del Storyboard y en las tiras, y el informe Avance del Rodaje con las páginas de retraso hasta ahí.</li>
-<li>Image Playground: pedidos que salen bien a la primera, palabras que puede rechazar avisadas antes, y Dibujar los que Faltan revisado antes de empezar.</li>
-<li>Análisis del guion: personajes sin diálogo, figuración con cantidades, continuidad, aprender de un desglose hecho y la apariencia de los personajes tomada de su presentación.</li>
-<li>Las imágenes conservan todos los metadatos (fecha, cámara, lugar, créditos y la marca de imagen hecha por IA), también al arrastrarlas desde otra app.</li>
-<li>El ejemplo tiene los 36 cuadros del Storyboard dibujados de nuevo en este Mac.</li>
+<li>El naranja de El Plan vuelve a ser el color de resaltado; Ajustes ▸ General ▸ Usar el color de acento del sistema sigue el color del Mac.</li>
+<li>Un plan se abre en los mismos días en cualquier huso horario (un plan guardado en Lisboa ya no empieza un día antes en São Paulo).</li>
+<li>Fin de Jornada: un día reportado que dejó de ser jornada aparece en Ya no son jornadas, donde se puede quitar lo reportado; lo que se escribe queda en su propio plan.</li>
+<li>Las imágenes SVG, PDF y EPS vuelven a entrar.</li>
+<li>El modelo de dibujo se comprueba archivo por archivo después de la descarga, y una descarga interrumpida sigue desde donde se detuvo.</li>
+<li>Una hoja de personaje recién dibujada ya no desaparece con Deshacer.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19/the-plan-2026.12.19.dmg" length="33975776" type="application/octet-stream"
-                 sparkle:edSignature="VWIgtzOR+Xnx+L26GykATvbK3RE8Lv/vysxynwuak9LdpgujDph4gPIee+qdEnnb3FQbK/30d2CYbW4kSvSgCQ=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-2/the-plan-2026.12.19-2.dmg" length="33430035" type="application/octet-stream"
+                 sparkle:edSignature="eBg4wCnen5Mfgp2d5OvDWlfeRPScghTpMH4YN+BvkWBfV6c7DPVOMAMo6R2o0cJpIy8bIhEc03ZYW9xSJFTQBQ=="/>
     </item>
   </channel>
 </rss>
