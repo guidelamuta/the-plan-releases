@@ -28,12 +28,17 @@ funciona en su Mac.
 - **Locaciones y mapas:** direcciones, tiempos en auto desde la base y las urgencias más cercanas a cada locación.
 - **Tiempo y luz del día:** salida y puesta del sol de cada jornada, calculadas en su Mac, y el pronóstico con aviso de lluvia en el calendario.
 - **Versiones en las que se puede confiar:** compare dos versiones en colores, vea dos tableros de tiras lado a lado, publique versiones numeradas en una carpeta para el equipo, con copias de seguridad automáticas cada hora y cada día.
-- **Varias ventanas:** cualquier pantalla en su propia ventana, para dos monitores, todas mostrando el mismo plan.
+- **Varias ventanas y planes:** cualquier pantalla en su propia ventana, para dos monitores, todas mostrando el mismo plan; varios planes abiertos a la vez, cada uno en su ventana.
 - **Hecho para el papel y para la pantalla:** informes en un aspecto claro para imprimir u oscuro para leer en el teléfono, con colores de tira que siguen la luz de la escena.
+- **Storyboard dibujado en su Mac:** un cuadro para cada plano, dibujado a partir de lo que muestra el plano por un modelo gratuito que funciona en el propio Mac (descargado una vez), con personajes que mantienen la misma cara en todos los cuadros.
+- **Armar Plan:** un borrador del plan de rodaje según sus prioridades (locación, reparto, día/noche) y cuánto cabe en un día, en un tablero de tiras nuevo para compararlo con el suyo.
+- **Fin de Jornada:** lo que se rodó cada día y los horarios reales, ya llenos con los de la orden del día para que usted escriba solo lo que fue distinto, con las horas trabajadas.
+- **Un sitio para el equipo:** **Archivo → Publicar…** hace páginas con las órdenes del día, las jornadas y los PDF, fáciles de leer en el móvil; si quiere, póngalas en internet, cerradas con contraseña, en su propia cuenta gratuita de Cloudflare.
+- **Equipos por Departamento** y una **marca de agua** en todo PDF, con la producción, la versión y la fecha.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
-- **Privado por principio:** sin cuenta, sin nube. Su plan queda en una carpeta en su Mac.
+- **Privado por principio:** sin cuenta, y nada en internet salvo que usted publique un sitio del equipo. Su plan queda en una carpeta en su Mac.
 
-**Descargar:** [versión 2026.12.19-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-2/the-plan-2026.12.19-2.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.19-3 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-3/the-plan-2026.12.19-3.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
@@ -55,6 +60,8 @@ favor, no adjunte planes ni guiones: tienen datos privados de la producción.
 ---
 
 El Plan © 2026 Guilherme Delamuta · software libre bajo la Licencia Pública General Affero GNU (AGPL),
-versión 3 ([LICENSE](LICENSE)); sin garantía. Las actualizaciones automáticas usan Sparkle (licencia MIT).
+versión 3 ([LICENSE](LICENSE)); sin garantía. Las actualizaciones automáticas usan Sparkle (licencia MIT);
+el dibujo en el Mac usa Flux2Kit, swift-transformers, swift-huggingface, swift-jinja y los paquetes Swift de Apple
+(Apache-2.0), MLX, yyjson y EventSource (MIT), y el modelo FLUX.2 [klein] 4B (Apache-2.0).
 El Plan es un programa independiente, sin relación con los fabricantes de otros programas cuyos formatos de
 archivo lee, ni respaldado por ellos.

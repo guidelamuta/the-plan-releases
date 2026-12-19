@@ -4,37 +4,37 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.19-2</title>
-      <pubDate>Sat, 19 Dec 2026 05:10:08 +0000</pubDate>
-      <sparkle:version>2026.12.19.2</sparkle:version>
-      <sparkle:shortVersionString>2026.12.19-2</sparkle:shortVersionString>
+      <title>The Plan 2026.12.19-3</title>
+      <pubDate>Sat, 19 Dec 2026 11:00:08 +0000</pubDate>
+      <sparkle:version>2026.12.19.3</sparkle:version>
+      <sparkle:shortVersionString>2026.12.19-3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul>
-<li>The Plan&#x27;s orange is the highlight colour again; Settings ▸ General ▸ Use the system accent color follows the Mac&#x27;s colour instead.</li>
-<li>A plan opens on the same days in any time zone (a plan saved in Lisbon no longer starts a day early in São Paulo).</li>
-<li>Day Wrap: a reported day that is no longer a shooting day is listed under No longer shooting days, where what was reported can be removed; what is typed stays in its own plan.</li>
-<li>SVG, PDF and EPS pictures come in again.</li>
-<li>The drawing model is checked file by file after the download, and a download cut short goes on from where it stopped.</li>
-<li>A character sheet just drawn is no longer taken away by Undo.</li>
+<li>Day Wrap: the real times start filled in with the call sheet&#x27;s; only what went otherwise is typed, with the difference shown, the hours worked (lunch not counted) and the labour limit.</li>
+<li>Conflicts check a reported day by its real times: workday, rest until the next call, and the new Meal break check; night shoots and crew out after midnight count right.</li>
+<li>The Shooting Progress report lists each day&#x27;s times with their differences and the hours worked.</li>
+<li>Files: pasted text with invisible control characters no longer makes a .msd the other program can&#x27;t open; pictures, renumbered sheets and Day Out of Days choices stay right when the .msd is saved by another program.</li>
+<li>The team site&#x27;s password is kept in the Mac&#x27;s Keychain, no longer in the project&#x27;s files.</li>
+<li>About lists the drawing helper&#x27;s parts and their licences.</li>
 </ul>
 <ul>
-<li>O laranja d&#x27;O Plano volta a ser a cor de destaque; Ajustes ▸ Geral ▸ Usar a cor de destaque do sistema segue a cor do Mac.</li>
-<li>Um plano abre nos mesmos dias em qualquer fuso horário (um plano salvo em Lisboa não começa mais um dia antes em São Paulo).</li>
-<li>Fim da Diária: um dia reportado que deixou de ser diária aparece em Não são mais diárias, onde o que foi reportado pode ser removido; o que é digitado fica no próprio plano.</li>
-<li>Imagens SVG, PDF e EPS voltam a entrar.</li>
-<li>O modelo de desenho é conferido arquivo por arquivo depois do download, e um download interrompido continua de onde parou.</li>
-<li>Uma folha de personagem recém-desenhada não some mais com Desfazer.</li>
+<li>Fim da Diária: os horários reais já vêm preenchidos com os da Ordem do Dia; só se digita o que mudou, com a diferença, as horas trabalhadas (sem o almoço) e o limite da regra trabalhista.</li>
+<li>Os Conflitos conferem um dia reportado pelos horários reais: jornada, descanso até a próxima chamada e a nova checagem Refeição; diárias noturnas e saída depois da meia-noite contam certo.</li>
+<li>O relatório Andamento da Filmagem mostra os horários de cada dia com as diferenças e as horas trabalhadas.</li>
+<li>Arquivos: texto colado com caracteres de controle invisíveis não gera mais um .msd que o outro programa não abre; imagens, folhas renumeradas e escolhas do Mapa de Diárias continuam certas quando o .msd é salvo em outro programa.</li>
+<li>A senha do site da equipe fica nas Chaves do Mac, não mais nos arquivos do projeto.</li>
+<li>O Sobre lista as partes do desenho neste Mac e as licenças delas.</li>
 </ul>
 <ul>
-<li>El naranja de El Plan vuelve a ser el color de resaltado; Ajustes ▸ General ▸ Usar el color de acento del sistema sigue el color del Mac.</li>
-<li>Un plan se abre en los mismos días en cualquier huso horario (un plan guardado en Lisboa ya no empieza un día antes en São Paulo).</li>
-<li>Fin de Jornada: un día reportado que dejó de ser jornada aparece en Ya no son jornadas, donde se puede quitar lo reportado; lo que se escribe queda en su propio plan.</li>
-<li>Las imágenes SVG, PDF y EPS vuelven a entrar.</li>
-<li>El modelo de dibujo se comprueba archivo por archivo después de la descarga, y una descarga interrumpida sigue desde donde se detuvo.</li>
-<li>Una hoja de personaje recién dibujada ya no desaparece con Deshacer.</li>
+<li>Fin de Jornada: los horarios reales ya vienen rellenados con los de la Orden del Día; solo se escribe lo que cambió, con la diferencia, las horas trabajadas (sin la comida) y el límite de la norma laboral.</li>
+<li>Los Conflictos revisan un día reportado por sus horarios reales: jornada, descanso hasta la próxima citación y la nueva comprobación Comida; las jornadas nocturnas y la salida después de medianoche cuentan bien.</li>
+<li>El informe Avance del Rodaje muestra los horarios de cada día con sus diferencias y las horas trabajadas.</li>
+<li>Archivos: el texto pegado con caracteres de control invisibles ya no genera un .msd que el otro programa no abre; imágenes, hojas renumeradas y opciones del Plan de Jornadas siguen bien cuando el .msd se guarda en otro programa.</li>
+<li>La contraseña del sitio del equipo queda en el Llavero del Mac, ya no en los archivos del proyecto.</li>
+<li>Acerca de lista las partes del dibujo en este Mac y sus licencias.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-2/the-plan-2026.12.19-2.dmg" length="33430035" type="application/octet-stream"
-                 sparkle:edSignature="eBg4wCnen5Mfgp2d5OvDWlfeRPScghTpMH4YN+BvkWBfV6c7DPVOMAMo6R2o0cJpIy8bIhEc03ZYW9xSJFTQBQ=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-3/the-plan-2026.12.19-3.dmg" length="33550661" type="application/octet-stream"
+                 sparkle:edSignature="iI49tHZLfbC67BBrl2urpjW6IaFAZvV3WdsTjV6ryBe3tPcwYt2UhTE/mcv75M2rMuv9uSlwo0FGfyPvRf4iDg=="/>
     </item>
   </channel>
 </rss>

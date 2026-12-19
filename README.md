@@ -27,12 +27,17 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Locações e mapas:** endereços, tempos de carro a partir da base e os prontos-socorros mais próximos de cada locação.
 - **Tempo e luz do dia:** nascer e pôr do sol de cada diária, calculados no seu Mac, e a previsão com aviso de chuva no calendário.
 - **Versões em que dá para confiar:** compare duas versões em cores, veja dois quadros de tiras lado a lado, publique versões numeradas numa pasta para a equipe, com backups automáticos de hora em hora e por dia.
-- **Várias janelas:** qualquer tela na sua própria janela, para dois monitores, todas mostrando o mesmo plano.
+- **Várias janelas e planos:** qualquer tela na sua própria janela, para dois monitores, todas mostrando o mesmo plano; vários planos abertos ao mesmo tempo, cada um na sua janela.
 - **Feito para o papel e para a tela:** relatórios num visual claro para imprimir ou escuro para ler no celular, com cores de tira que seguem a luz da cena.
+- **Storyboard desenhado no seu Mac:** um quadro para cada plano, desenhado a partir do que o plano mostra por um modelo gratuito que roda no próprio Mac (baixado uma vez), com personagens que mantêm o mesmo rosto em todos os quadros.
+- **Montar Plano:** um rascunho do plano de filmagem a partir das suas prioridades (locação, elenco, dia/noite) e do quanto cabe num dia, num quadro de tiras novo para comparar com o seu.
+- **Fim da Diária:** o que foi filmado em cada dia e os horários reais, já preenchidos com os da ordem do dia para você digitar só o que foi diferente, com as horas trabalhadas.
+- **Um site para a equipe:** **Arquivo → Publicar…** faz páginas com as ordens do dia, as diárias e os PDFs, fáceis de ler no celular; se quiser, ponha na internet, trancadas com senha, na sua própria conta grátis do Cloudflare.
+- **Equipamentos por Departamento** e uma **marca d'água** em todo PDF, com a produção, a versão e a data.
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
-- **Privado por princípio:** sem conta, sem nuvem. O plano fica numa pasta no seu Mac.
+- **Privado por princípio:** sem conta, e nada na internet a não ser que você publique um site da equipe. O plano fica numa pasta no seu Mac.
 
-**Baixar:** [versão 2026.12.19-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-2/the-plan-2026.12.19-2.dmg) · o código-fonte fica ao lado, na
+**Baixar:** [versão 2026.12.19-3 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-3/the-plan-2026.12.19-3.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra o `.dmg` e
@@ -55,6 +60,8 @@ não anexe planos nem roteiros: eles têm dados privados da produção.
 ---
 
 O Plano © 2026 Guilherme Delamuta · software livre sob a Licença Pública Geral Affero GNU (AGPL), versão 3
-([LICENSE](LICENSE)); sem garantia. As atualizações automáticas usam o Sparkle (licença MIT).
+([LICENSE](LICENSE)); sem garantia. As atualizações automáticas usam o Sparkle (licença MIT);
+o desenho no Mac usa Flux2Kit, swift-transformers, swift-huggingface, swift-jinja e os pacotes Swift da Apple
+(Apache-2.0), MLX, yyjson e EventSource (MIT), e o modelo FLUX.2 [klein] 4B (Apache-2.0).
 O Plano é um programa independente, sem ligação com os fabricantes de outros programas cujos formatos de
 arquivo ele lê, nem endossado por eles.

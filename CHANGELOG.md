@@ -1,5 +1,26 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.19-3 — 2026-12-19
+
+- Day Wrap: the real times start filled in with the call sheet's; only what went otherwise is typed, with the difference shown, the hours worked (lunch not counted) and the labour limit.
+- Conflicts check a reported day by its real times: workday, rest until the next call, and the new Meal break check; night shoots and crew out after midnight count right.
+- The Shooting Progress report lists each day's times with their differences and the hours worked.
+- Files: pasted text with invisible control characters no longer makes a .msd the other program can't open; pictures, renumbered sheets and Day Out of Days choices stay right when the .msd is saved by another program.
+- The team site's password is kept in the Mac's Keychain, no longer in the project's files.
+- About lists the drawing helper's parts and their licences.
+- Fim da Diária: os horários reais já vêm preenchidos com os da Ordem do Dia; só se digita o que mudou, com a diferença, as horas trabalhadas (sem o almoço) e o limite da regra trabalhista.
+- Os Conflitos conferem um dia reportado pelos horários reais: jornada, descanso até a próxima chamada e a nova checagem Refeição; diárias noturnas e saída depois da meia-noite contam certo.
+- O relatório Andamento da Filmagem mostra os horários de cada dia com as diferenças e as horas trabalhadas.
+- Arquivos: texto colado com caracteres de controle invisíveis não gera mais um .msd que o outro programa não abre; imagens, folhas renumeradas e escolhas do Mapa de Diárias continuam certas quando o .msd é salvo em outro programa.
+- A senha do site da equipe fica nas Chaves do Mac, não mais nos arquivos do projeto.
+- O Sobre lista as partes do desenho neste Mac e as licenças delas.
+- Fin de Jornada: los horarios reales ya vienen rellenados con los de la Orden del Día; solo se escribe lo que cambió, con la diferencia, las horas trabajadas (sin la comida) y el límite de la norma laboral.
+- Los Conflictos revisan un día reportado por sus horarios reales: jornada, descanso hasta la próxima citación y la nueva comprobación Comida; las jornadas nocturnas y la salida después de medianoche cuentan bien.
+- El informe Avance del Rodaje muestra los horarios de cada día con sus diferencias y las horas trabajadas.
+- Archivos: el texto pegado con caracteres de control invisibles ya no genera un .msd que el otro programa no abre; imágenes, hojas renumeradas y opciones del Plan de Jornadas siguen bien cuando el .msd se guarda en otro programa.
+- La contraseña del sitio del equipo queda en el Llavero del Mac, ya no en los archivos del proyecto.
+- Acerca de lista las partes del dibujo en este Mac y sus licencias.
+
 ## 2026.12.19-2 — 2026-12-19
 
 - The Plan's orange is the highlight colour again; Settings ▸ General ▸ Use the system accent color follows the Mac's colour instead.

@@ -27,12 +27,17 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Locations and maps:** addresses, driving times from the base and the nearest emergency rooms for each location.
 - **Weather and daylight:** sunrise and sunset for every shooting day, worked out on your Mac, and the forecast with rain warnings on the calendar.
 - **Versions you can trust:** compare two versions in color, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
-- **Several windows:** any screen in its own window, for two displays, all showing the same plan.
+- **Several windows and plans:** any screen in its own window, for two displays, all showing the same plan; several plans open at once, each in its own window.
 - **Made for paper and for screens:** reports in a light look for printing or a dark look for reading on a phone, with strip colors that follow the light of the scene.
+- **Storyboard drawn on your Mac:** a frame for every shot, drawn from what the shot shows by a free model that runs on the Mac itself (downloaded once), with characters that keep the same face in every frame.
+- **Build Plan:** a draft shooting plan from your priorities (location, cast, day/night) and how full a day may be, on a new stripboard to compare with yours.
+- **Day Wrap:** what was shot each day and the real times, filled in from the call sheet so you type only what went otherwise, with the hours worked.
+- **A site for the crew:** **File → Publish…** makes pages with the call sheets, the days and the PDFs, easy to read on a phone; put them online, sealed with a password, in your own free Cloudflare account if you like.
+- **Equipment by Department** and a **watermark** on every PDF, with the production, the version and the date.
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
-- **Private by design:** no account, no cloud. Your plan stays in a folder on your Mac.
+- **Private by design:** no account, and nothing online unless you publish a team site. Your plan stays in a folder on your Mac.
 
-**Download:** [version 2026.12.19-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-2/the-plan-2026.12.19-2.dmg) · source code beside it, on the
+**Download:** [version 2026.12.19-3 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-3/the-plan-2026.12.19-3.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
@@ -54,6 +59,8 @@ attach plans or scripts: they hold a production's private data.
 ---
 
 The Plan © 2026 Guilherme Delamuta · free software under the GNU Affero General Public License,
-version 3 ([LICENSE](LICENSE)); no warranty. Automatic updates use Sparkle (MIT licence).
+version 3 ([LICENSE](LICENSE)); no warranty. Automatic updates use Sparkle (MIT licence);
+drawing on the Mac uses Flux2Kit, swift-transformers, swift-huggingface, swift-jinja and Apple's Swift packages
+(Apache-2.0), MLX, yyjson and EventSource (MIT), and the FLUX.2 [klein] 4B model (Apache-2.0).
 The Plan is an independent program, not connected with or endorsed by the makers of other programs
 whose file formats it reads.
