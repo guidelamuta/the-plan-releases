@@ -1,5 +1,29 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.20 — 2026-12-20
+
+- Seven reports for the assistant director: Daily Production Report, Cast Schedules, Locations (address, nearest hospital, drive), Needs by Department, Background Actors by Day, Next Two Weeks and Minors on Set; and Overtime, the days past the workday or rest limits.
+- Drawing on this Mac: every drawing opens its words first, shown in the interface's language and sent in English; 1 to 4 frames to choose from (Choose a Frame).
+- A new version of the drawing model downloads only the files that changed.
+- The team site shows each reported day's real times and hours worked.
+- A plan saved in the 6.x program after a sheet or an element was renamed keeps its shot lists, looks and Day Wrap.
+- The sample production has addresses for every location.
+- The app's identifier changed: settings return to their defaults once.
+- Sete relatórios para a assistência de direção: Boletim Diário de Produção, Agenda do Elenco, Locações (endereço, hospital mais próximo, trajeto), Necessidades por Departamento, Figuração por Diária, Próximas Duas Semanas e Menores no Set; e Horas Extras, os dias acima da jornada ou do descanso.
+- Desenho neste Mac: todo desenho abre antes as suas palavras, mostradas no idioma do programa e enviadas em inglês; de 1 a 4 quadros para escolher (Escolha um Quadro).
+- Uma versão nova do modelo de desenho baixa só os arquivos que mudaram.
+- O site da equipe mostra os horários reais e as horas trabalhadas de cada diária reportada.
+- Um plano salvo no programa 6.x depois de renomear uma folha ou um elemento mantém as listas de planos, as aparências e o Fim da Diária.
+- A produção de exemplo tem endereço em todas as locações.
+- O identificador do app mudou: os ajustes voltam ao padrão uma vez.
+- Siete informes para la ayudantía de dirección: Parte Diario de Producción, Agenda del Reparto, Locaciones (dirección, hospital más cercano, trayecto), Necesidades por Departamento, Figuración por Jornada, Próximas Dos Semanas y Menores en el Set; y Horas Extra, las jornadas por encima del límite de trabajo o de descanso.
+- Dibujo en este Mac: todo dibujo abre antes sus palabras, mostradas en el idioma del programa y enviadas en inglés; de 1 a 4 cuadros para elegir (Elija un Cuadro).
+- Una versión nueva del modelo de dibujo descarga solo los archivos que cambiaron.
+- El sitio del equipo muestra los horarios reales y las horas trabajadas de cada jornada reportada.
+- Un plan guardado en el programa 6.x después de renombrar una hoja o un elemento conserva las listas de planos, las apariencias y el Fin de Jornada.
+- La producción de ejemplo tiene dirección en todas las locaciones.
+- El identificador de la app cambió: los ajustes vuelven a sus valores predeterminados una vez.
+
 ## 2026.12.19-4 — 2026-12-19
 
 - Workdays: Brazil's 10-hour audiovisual day (9 hours plus 1 for lunch, 12 hours of rest) is the default; Brazil's 12-hour day and the CLT are options, and Spain and the UK follow their industry agreements. Settings ▸ Workdays picks the rules for new plans, and each plan keeps its own.

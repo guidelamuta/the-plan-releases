@@ -4,34 +4,40 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.19-4</title>
-      <pubDate>Sat, 19 Dec 2026 20:51:53 +0000</pubDate>
-      <sparkle:version>2026.12.19.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.19-4</sparkle:shortVersionString>
+      <title>The Plan 2026.12.20</title>
+      <pubDate>Sun, 20 Dec 2026 18:51:52 +0000</pubDate>
+      <sparkle:version>2026.12.20</sparkle:version>
+      <sparkle:shortVersionString>2026.12.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>English:</p>
-<ul>
-<li>Workdays: Brazil&#x27;s 10-hour audiovisual day (9 hours plus 1 for lunch, 12 hours of rest) is the default; Brazil&#x27;s 12-hour day and the CLT are options, and Spain and the UK follow their industry agreements. Settings ▸ Workdays picks the rules for new plans, and each plan keeps its own.</li>
-<li>The call sheet follows the plan&#x27;s rules; Move the whole day makes the whole day earlier or later.</li>
-<li>Day Wrap keeps the planned times as they were when the day was reported.</li>
-<li>The Build Plan and Settings tabs are no longer cut at the edges.</li>
+      <description><![CDATA[<ul>
+<li>Seven reports for the assistant director: Daily Production Report, Cast Schedules, Locations (address, nearest hospital, drive), Needs by Department, Background Actors by Day, Next Two Weeks and Minors on Set; and Overtime, the days past the workday or rest limits.</li>
+<li>Drawing on this Mac: every drawing opens its words first, shown in the interface&#x27;s language and sent in English; 1 to 4 frames to choose from (Choose a Frame).</li>
+<li>A new version of the drawing model downloads only the files that changed.</li>
+<li>The team site shows each reported day&#x27;s real times and hours worked.</li>
+<li>A plan saved in the 6.x program after a sheet or an element was renamed keeps its shot lists, looks and Day Wrap.</li>
+<li>The sample production has addresses for every location.</li>
+<li>The app&#x27;s identifier changed: settings return to their defaults once.</li>
 </ul>
-<p>Português:</p>
 <ul>
-<li>Diárias: a diária de 10 h do audiovisual brasileiro (9 h mais 1 de almoço, 12 h de descanso) é o padrão; a de 12 h e a CLT são opções, e Espanha e Reino Unido seguem os acordos do setor. Ajustes ▸ Diárias escolhe as regras dos planos novos, e cada plano guarda as suas.</li>
-<li>A Ordem do Dia segue as regras do plano; Mover o dia todo adianta ou atrasa a diária inteira.</li>
-<li>O Fim da Diária guarda os horários previstos como estavam quando o dia foi reportado.</li>
-<li>As abas de Montar Plano e dos Ajustes não ficam mais cortadas nas bordas.</li>
+<li>Sete relatórios para a assistência de direção: Boletim Diário de Produção, Agenda do Elenco, Locações (endereço, hospital mais próximo, trajeto), Necessidades por Departamento, Figuração por Diária, Próximas Duas Semanas e Menores no Set; e Horas Extras, os dias acima da jornada ou do descanso.</li>
+<li>Desenho neste Mac: todo desenho abre antes as suas palavras, mostradas no idioma do programa e enviadas em inglês; de 1 a 4 quadros para escolher (Escolha um Quadro).</li>
+<li>Uma versão nova do modelo de desenho baixa só os arquivos que mudaram.</li>
+<li>O site da equipe mostra os horários reais e as horas trabalhadas de cada diária reportada.</li>
+<li>Um plano salvo no programa 6.x depois de renomear uma folha ou um elemento mantém as listas de planos, as aparências e o Fim da Diária.</li>
+<li>A produção de exemplo tem endereço em todas as locações.</li>
+<li>O identificador do app mudou: os ajustes voltam ao padrão uma vez.</li>
 </ul>
-<p>Español:</p>
 <ul>
-<li>Jornadas: la jornada de 10 h del audiovisual brasileño (9 h más 1 de comida, 12 h de descanso) es la predeterminada; la de 12 h y la CLT son opciones, y España y el Reino Unido siguen los convenios del sector. Ajustes ▸ Jornadas elige las normas de los planes nuevos, y cada plan guarda las suyas.</li>
-<li>La Orden del Día sigue las normas del plan; Mover toda la jornada adelanta o atrasa la jornada entera.</li>
-<li>El Fin de Jornada guarda los horarios previstos tal como estaban cuando se reportó el día.</li>
-<li>Las pestañas de Armar Plan y de los Ajustes ya no se cortan en los bordes.</li>
+<li>Siete informes para la ayudantía de dirección: Parte Diario de Producción, Agenda del Reparto, Locaciones (dirección, hospital más cercano, trayecto), Necesidades por Departamento, Figuración por Jornada, Próximas Dos Semanas y Menores en el Set; y Horas Extra, las jornadas por encima del límite de trabajo o de descanso.</li>
+<li>Dibujo en este Mac: todo dibujo abre antes sus palabras, mostradas en el idioma del programa y enviadas en inglés; de 1 a 4 cuadros para elegir (Elija un Cuadro).</li>
+<li>Una versión nueva del modelo de dibujo descarga solo los archivos que cambiaron.</li>
+<li>El sitio del equipo muestra los horarios reales y las horas trabajadas de cada jornada reportada.</li>
+<li>Un plan guardado en el programa 6.x después de renombrar una hoja o un elemento conserva las listas de planos, las apariencias y el Fin de Jornada.</li>
+<li>La producción de ejemplo tiene dirección en todas las locaciones.</li>
+<li>El identificador de la app cambió: los ajustes vuelven a sus valores predeterminados una vez.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.19-4/the-plan-2026.12.19-4.dmg" length="33823083" type="application/octet-stream"
-                 sparkle:edSignature="D5vke6tr3m+Rcz3d+jkvCnx8Z33TXhTMmBxa4ofwa6LsrQRV3cbs9D3DxC13/MhVTr+sFVDe1U3okXR37dWPCg=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.20/the-plan-2026.12.20.dmg" length="33822098" type="application/octet-stream"
+                 sparkle:edSignature="SngLeXANoKbeBCNpM6jRplCn3ejI5Pgnr0wwotOrll9ewONdI3VoA0L6rZyi2fzalHTeUDJ9B2PL3vPaiXhoDw=="/>
     </item>
   </channel>
 </rss>
