@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.20-2 — 2026-12-20
+
+- Storyboard: Time: says when the story takes place (1955, the 80s…), and every drawing gets the cars, houses, clothes and things of that time.
+- Check each frame (Settings, off by default): a frame with a person more than the shot names, or a face turned to the camera, is drawn again; among frames to choose from, the ones that pass come first.
+- The app notices when the drawing model's folder is removed and offers to download it again.
+- New Alert: the first date of several days reads "From" correctly in Portuguese and Spanish.
+- The Storyboard's menus and the More buttons are named for VoiceOver.
+- Storyboard: Época: diz quando a história se passa (1955, anos 80…), e todo desenho ganha os carros, as casas, as roupas e as coisas da época.
+- Conferir cada quadro (Ajustes, desligado de início): um quadro com uma pessoa a mais do que o plano cita, ou com um rosto virado para a câmera, é desenhado de novo; entre quadros para escolher, os que passam vêm primeiro.
+- O app percebe quando a pasta do modelo de desenho é apagada e oferece baixar de novo.
+- Novo Alerta: a primeira data de vários dias agora diz "De".
+- Os menus do Storyboard e os botões Mais têm nome para o VoiceOver.
+- Storyboard: Época: dice cuándo transcurre la historia (1955, los años 80…), y todo dibujo tiene los autos, las casas, la ropa y las cosas de esa época.
+- Revisar cada cuadro (Ajustes, apagado al principio): un cuadro con una persona más de las que nombra el plano, o con una cara vuelta hacia la cámara, se dibuja de nuevo; entre cuadros para elegir, los que pasan van primero.
+- La app nota cuando se borra la carpeta del modelo de dibujo y ofrece descargarlo de nuevo.
+- Nueva Alerta: la primera fecha de varios días ahora dice "Desde".
+- Los menús del Storyboard y los botones Más tienen nombre para VoiceOver.
+
 ## 2026.12.20 — 2026-12-20
 
 - Seven reports for the assistant director: Daily Production Report, Cast Schedules, Locations (address, nearest hospital, drive), Needs by Department, Background Actors by Day, Next Two Weeks and Minors on Set; and Overtime, the days past the workday or rest limits.
