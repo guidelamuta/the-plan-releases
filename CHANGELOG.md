@@ -1,5 +1,29 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.21-3 — 2026-12-21
+
+- Opening a plan whose sheets were renumbered in another program keeps each sheet's shots, storyboard and Day Wrap on the right sheet.
+  - *Abrir um plano cujas folhas foram renumeradas em outro programa mantém os planos, o storyboard e o Fim da Diária de cada folha na folha certa.*
+  - *Abrir un plan cuyas hojas se renumeraron en otro programa mantiene los planos, el storyboard y el Fin de Jornada de cada hoja en la hoja correcta.*
+- Background actors named with a number ("Extra 2") count as one person in the reports.
+  - *Figurantes com um número no nome ("Figurante 2") contam como uma pessoa nos relatórios.*
+  - *Los figurantes con un número en el nombre ("Figurante 2") cuentan como una persona en los informes.*
+- Ages in a look are no longer read from "two years ago": an adult is no longer listed as a minor.
+  - *A idade numa aparência não é mais lida de "há dois anos": um adulto não aparece mais como menor de idade.*
+  - *La edad en un aspecto ya no se lee de "hace dos años": un adulto ya no aparece como menor de edad.*
+- The US New Year's Day observed on 31 December now shows on the calendar.
+  - *O feriado de Ano-Novo dos EUA observado em 31 de dezembro agora aparece no calendário.*
+  - *El feriado de Año Nuevo de EE. UU. observado el 31 de diciembre ahora aparece en el calendario.*
+- Merging elements keeps the look and rental of the ones merged in.
+  - *Juntar elementos mantém a aparência e o aluguel dos que foram juntados.*
+  - *Unir elementos mantiene el aspecto y el alquiler de los que se unieron.*
+- Rest between days and Add to Calendar times are right on the days the clocks change.
+  - *O descanso entre diárias e os horários de Adicionar ao Calendário ficam certos nos dias de mudança de horário.*
+  - *El descanso entre jornadas y las horas de Añadir al Calendario quedan bien en los días de cambio de hora.*
+- Drawing on this Mac: the helper is no longer closed in the middle of a frame, and an interrupted model update doesn't download again what it already has.
+  - *Desenhar neste Mac: o ajudante não é mais fechado no meio de um quadro, e uma atualização do modelo interrompida não baixa de novo o que já tem.*
+  - *Dibujar en este Mac: el ayudante ya no se cierra en medio de un cuadro, y una actualización del modelo interrumpida no vuelve a descargar lo que ya tiene.*
+
 ## 2026.12.21-2 — 2026-12-21
 
 - The sample production's storyboard drawn again: the same faces, places and objects from frame to frame.
