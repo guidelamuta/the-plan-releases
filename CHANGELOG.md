@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.21-2 — 2026-12-21
+
+- The sample production's storyboard drawn again: the same faces, places and objects from frame to frame.
+- Drawing on this Mac: a point of view from a balcony or another outdoor place is drawn in the open air, not through a window, and outdoor nights have a dark sky without a moon. Close-ups and long lenses stay drawn: the background is sketched loosely, no longer a photographic blur.
+- Drawing on this Mac follows the shot's words more closely: where the shot says the eyes go, it wins over the framing; a close-up takes in the hand and what it holds; only the people named are drawn, each once; and words the model misread (lamp room, cliff path, moonlight) are put plainly.
+- Character Looks has Objects: one look for each object the shots name (a lens, a compass), the same in every frame.
+- The drawing box shows a tip when a shot doesn't say where the eyes go, and Keep the frame's composition draws changed words with the frame's same layout.
+- O storyboard da produção de exemplo desenhado de novo: os mesmos rostos, lugares e objetos de um quadro para o outro.
+- Desenho neste Mac: um ponto de vista de uma varanda ou de outro lugar externo é desenhado ao ar livre, não através de uma janela, e as noites externas têm o céu escuro, sem lua. Close-ups e lentes longas continuam com cara de desenho: o fundo é rabiscado com poucos traços, não mais desfocado como foto.
+- O desenho neste Mac segue melhor as palavras do plano: quando o plano diz para onde se olha, isso vale mais que o enquadramento; um close-up inclui a mão e o que ela segura; só as pessoas citadas são desenhadas, cada uma uma vez; e palavras que o modelo entendia errado (sala da lâmpada, trilha do penhasco, luar) são ditas de forma simples.
+- A Aparência dos Personagens ganhou Objetos: uma aparência para cada objeto que os planos citam (uma lente, uma bússola), igual em todos os quadros.
+- A caixa do desenho mostra uma dica quando o plano não diz para onde se olha, e Manter a composição do quadro desenha as palavras mudadas com a mesma disposição do quadro.
+- El storyboard de la producción de ejemplo dibujado de nuevo: las mismas caras, lugares y objetos de un cuadro a otro.
+- Dibujo en este Mac: un punto de vista desde un balcón u otro lugar exterior se dibuja al aire libre, no a través de una ventana, y las noches exteriores tienen el cielo oscuro, sin luna. Los primeros planos y los lentes largos siguen pareciendo dibujos: el fondo se esboza con pocos trazos, ya no desenfocado como una foto.
+- El dibujo en este Mac sigue mejor las palabras del plano: cuando el plano dice hacia dónde se mira, eso vale más que el encuadre; un primer plano incluye la mano y lo que sostiene; solo se dibujan las personas nombradas, cada una una vez; y las palabras que el modelo entendía mal (sala de la lámpara, sendero del acantilado, luz de luna) se dicen de forma sencilla.
+- El Aspecto de los Personajes suma Objetos: un aspecto para cada objeto que nombran los planos (una lente, una brújula), igual en todos los cuadros.
+- El cuadro del dibujo muestra un consejo cuando el plano no dice hacia dónde se mira, y Mantener la composición del cuadro dibuja las palabras cambiadas con la misma disposición del cuadro.
+
 ## 2026.12.21 — 2026-12-21
 
 - Settings: tab names are never cut off ("Términos y Traducciones" in Spanish).

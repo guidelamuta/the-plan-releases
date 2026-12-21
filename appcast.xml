@@ -4,28 +4,34 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.21</title>
-      <pubDate>Mon, 21 Dec 2026 05:06:50 +0000</pubDate>
-      <sparkle:version>2026.12.21</sparkle:version>
-      <sparkle:shortVersionString>2026.12.21</sparkle:shortVersionString>
+      <title>The Plan 2026.12.21-2</title>
+      <pubDate>Mon, 21 Dec 2026 17:00:09 +0000</pubDate>
+      <sparkle:version>2026.12.21.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.21-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>English:</p>
-<ul>
-<li>Settings: tab names are never cut off (&quot;Términos y Traducciones&quot; in Spanish).</li>
-<li>Day Wrap says &quot;1 shot&quot; in the singular.</li>
+      <description><![CDATA[<ul>
+<li>The sample production&#x27;s storyboard drawn again: the same faces, places and objects from frame to frame.</li>
+<li>Drawing on this Mac: a point of view from a balcony or another outdoor place is drawn in the open air, not through a window, and outdoor nights have a dark sky without a moon. Close-ups and long lenses stay drawn: the background is sketched loosely, no longer a photographic blur.</li>
+<li>Drawing on this Mac follows the shot&#x27;s words more closely: where the shot says the eyes go, it wins over the framing; a close-up takes in the hand and what it holds; only the people named are drawn, each once; and words the model misread (lamp room, cliff path, moonlight) are put plainly.</li>
+<li>Character Looks has Objects: one look for each object the shots name (a lens, a compass), the same in every frame.</li>
+<li>The drawing box shows a tip when a shot doesn&#x27;t say where the eyes go, and Keep the frame&#x27;s composition draws changed words with the frame&#x27;s same layout.</li>
 </ul>
-<p>Português:</p>
 <ul>
-<li>Ajustes: os nomes das abas não aparecem mais cortados (&quot;Términos y Traducciones&quot; em espanhol).</li>
-<li>O Fim da Diária diz &quot;1 plano&quot; no singular.</li>
+<li>O storyboard da produção de exemplo desenhado de novo: os mesmos rostos, lugares e objetos de um quadro para o outro.</li>
+<li>Desenho neste Mac: um ponto de vista de uma varanda ou de outro lugar externo é desenhado ao ar livre, não através de uma janela, e as noites externas têm o céu escuro, sem lua. Close-ups e lentes longas continuam com cara de desenho: o fundo é rabiscado com poucos traços, não mais desfocado como foto.</li>
+<li>O desenho neste Mac segue melhor as palavras do plano: quando o plano diz para onde se olha, isso vale mais que o enquadramento; um close-up inclui a mão e o que ela segura; só as pessoas citadas são desenhadas, cada uma uma vez; e palavras que o modelo entendia errado (sala da lâmpada, trilha do penhasco, luar) são ditas de forma simples.</li>
+<li>A Aparência dos Personagens ganhou Objetos: uma aparência para cada objeto que os planos citam (uma lente, uma bússola), igual em todos os quadros.</li>
+<li>A caixa do desenho mostra uma dica quando o plano não diz para onde se olha, e Manter a composição do quadro desenha as palavras mudadas com a mesma disposição do quadro.</li>
 </ul>
-<p>Español:</p>
 <ul>
-<li>Ajustes: los nombres de las pestañas ya no aparecen cortados (&quot;Términos y Traducciones&quot;).</li>
-<li>El Fin de Jornada dice &quot;1 plano&quot; en singular.</li>
+<li>El storyboard de la producción de ejemplo dibujado de nuevo: las mismas caras, lugares y objetos de un cuadro a otro.</li>
+<li>Dibujo en este Mac: un punto de vista desde un balcón u otro lugar exterior se dibuja al aire libre, no a través de una ventana, y las noches exteriores tienen el cielo oscuro, sin luna. Los primeros planos y los lentes largos siguen pareciendo dibujos: el fondo se esboza con pocos trazos, ya no desenfocado como una foto.</li>
+<li>El dibujo en este Mac sigue mejor las palabras del plano: cuando el plano dice hacia dónde se mira, eso vale más que el encuadre; un primer plano incluye la mano y lo que sostiene; solo se dibujan las personas nombradas, cada una una vez; y las palabras que el modelo entendía mal (sala de la lámpara, sendero del acantilado, luz de luna) se dicen de forma sencilla.</li>
+<li>El Aspecto de los Personajes suma Objetos: un aspecto para cada objeto que nombran los planos (una lente, una brújula), igual en todos los cuadros.</li>
+<li>El cuadro del dibujo muestra un consejo cuando el plano no dice hacia dónde se mira, y Mantener la composición del cuadro dibuja las palabras cambiadas con la misma disposición del cuadro.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21/the-plan-2026.12.21.dmg" length="33830664" type="application/octet-stream"
-                 sparkle:edSignature="+LV08i8VbTbEJgvoMhD4YD8uABZStngs4ITsEHIEDPlXNT47Z+G0+y7WkusW453Z7f0v5k2/4U9hDbMKEkzGBA=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21-2/the-plan-2026.12.21-2.dmg" length="33845078" type="application/octet-stream"
+                 sparkle:edSignature="yKEeP3E63rL1nFXRRbXqrLaecM3o/klIJDcOFrRWRLnY3w11PReT8CIy7EJcEWXQeqKCv79PpIbq3DIX4mulBA=="/>
     </item>
   </channel>
 </rss>
