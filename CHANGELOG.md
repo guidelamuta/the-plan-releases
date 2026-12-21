@@ -1,5 +1,14 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.21 — 2026-12-21
+
+- Settings: tab names are never cut off ("Términos y Traducciones" in Spanish).
+  - *Ajustes: os nomes das abas não aparecem mais cortados ("Términos y Traducciones" em espanhol).*
+  - *Ajustes: los nombres de las pestañas ya no aparecen cortados ("Términos y Traducciones").*
+- Day Wrap says "1 shot" in the singular.
+  - *O Fim da Diária diz "1 plano" no singular.*
+  - *El Fin de Jornada dice "1 plano" en singular.*
+
 ## 2026.12.20-2 — 2026-12-20
 
 - Storyboard: Time: says when the story takes place (1955, the 80s…), and every drawing gets the cars, houses, clothes and things of that time.

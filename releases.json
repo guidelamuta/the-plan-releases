@@ -1,13 +1,13 @@
 [
   {
     "name": "The Plan",
-    "version": "2026.12.20.2",
-    "short": "2026.12.20-2",
+    "version": "2026.12.21",
+    "short": "2026.12.21",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.20-2/the-plan-2026.12.20-2.dmg",
-    "length": 33829886,
-    "signature": "9/G3Ke5gdJCTLh0/GXn/C+lC0V6n2kdGYptmeKE2yl9wvTfz49AyrE/Hl3KwjhRQ4suLOfLIfN85D12mgKljBg==",
-    "notes": "<ul>\n<li>Storyboard: Time: says when the story takes place (1955, the 80s…), and every drawing gets the cars, houses, clothes and things of that time.</li>\n<li>Check each frame (Settings, off by default): a frame with a person more than the shot names, or a face turned to the camera, is drawn again; among frames to choose from, the ones that pass come first.</li>\n<li>The app notices when the drawing model&#x27;s folder is removed and offers to download it again.</li>\n<li>New Alert: the first date of several days reads &quot;From&quot; correctly in Portuguese and Spanish.</li>\n<li>The Storyboard&#x27;s menus and the More buttons are named for VoiceOver.</li>\n</ul>\n<ul>\n<li>Storyboard: Época: diz quando a história se passa (1955, anos 80…), e todo desenho ganha os carros, as casas, as roupas e as coisas da época.</li>\n<li>Conferir cada quadro (Ajustes, desligado de início): um quadro com uma pessoa a mais do que o plano cita, ou com um rosto virado para a câmera, é desenhado de novo; entre quadros para escolher, os que passam vêm primeiro.</li>\n<li>O app percebe quando a pasta do modelo de desenho é apagada e oferece baixar de novo.</li>\n<li>Novo Alerta: a primeira data de vários dias agora diz &quot;De&quot;.</li>\n<li>Os menus do Storyboard e os botões Mais têm nome para o VoiceOver.</li>\n</ul>\n<ul>\n<li>Storyboard: Época: dice cuándo transcurre la historia (1955, los años 80…), y todo dibujo tiene los autos, las casas, la ropa y las cosas de esa época.</li>\n<li>Revisar cada cuadro (Ajustes, apagado al principio): un cuadro con una persona más de las que nombra el plano, o con una cara vuelta hacia la cámara, se dibuja de nuevo; entre cuadros para elegir, los que pasan van primero.</li>\n<li>La app nota cuando se borra la carpeta del modelo de dibujo y ofrece descargarlo de nuevo.</li>\n<li>Nueva Alerta: la primera fecha de varios días ahora dice &quot;Desde&quot;.</li>\n<li>Los menús del Storyboard y los botones Más tienen nombre para VoiceOver.</li>\n</ul>",
-    "date": "Sun, 20 Dec 2026 23:04:41 +0000"
+    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21/the-plan-2026.12.21.dmg",
+    "length": 33830664,
+    "signature": "+LV08i8VbTbEJgvoMhD4YD8uABZStngs4ITsEHIEDPlXNT47Z+G0+y7WkusW453Z7f0v5k2/4U9hDbMKEkzGBA==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Settings: tab names are never cut off (&quot;Términos y Traducciones&quot; in Spanish).</li>\n<li>Day Wrap says &quot;1 shot&quot; in the singular.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Ajustes: os nomes das abas não aparecem mais cortados (&quot;Términos y Traducciones&quot; em espanhol).</li>\n<li>O Fim da Diária diz &quot;1 plano&quot; no singular.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Ajustes: los nombres de las pestañas ya no aparecen cortados (&quot;Términos y Traducciones&quot;).</li>\n<li>El Fin de Jornada dice &quot;1 plano&quot; en singular.</li>\n</ul>",
+    "date": "Mon, 21 Dec 2026 05:06:50 +0000"
   }
 ]
