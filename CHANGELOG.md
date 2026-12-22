@@ -1,5 +1,11 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22-3 — 2026-12-22
+
+- The sample production's script: three small corrections, to a character's age in 1974 (scene 21), to when the crew was told they could go home (scene 47) and, in Portuguese, to a verb (scene 42).
+  - *Roteiro da produção de exemplo: três pequenas correções, na idade de um personagem em 1974 (cena 21), em quando a comitiva ouviu que podia ir embora (cena 47) e num verbo (cena 42).*
+  - *Guion de la producción de ejemplo: tres pequeñas correcciones, en la edad de un personaje en 1974 (escena 21), en cuándo se le dijo al grupo que podía irse (escena 47) y, en portugués, en un verbo (escena 42).*
+
 ## 2026.12.22-2 — 2026-12-22
 
 - New Script screen, in Planning: every script you import is kept with the plan, with its revision's colour and date, to be read scene by scene beside its sheet and shooting day, with search. Add Script… keeps one only to read. The script never goes into the .msd or into what Publish sends.
