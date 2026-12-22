@@ -4,28 +4,31 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.21-4</title>
-      <pubDate>Tue, 22 Dec 2026 01:03:43 +0000</pubDate>
-      <sparkle:version>2026.12.21.4</sparkle:version>
-      <sparkle:shortVersionString>2026.12.21-4</sparkle:shortVersionString>
+      <title>The Plan 2026.12.21-5</title>
+      <pubDate>Tue, 22 Dec 2026 01:24:31 +0000</pubDate>
+      <sparkle:version>2026.12.21.5</sparkle:version>
+      <sparkle:shortVersionString>2026.12.21-5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Drawing on this Mac: the progress panel shows only once Draw is clicked, no longer behind the words box.</li>
-<li>Changed drawing words in a language not yet downloaded offer its download before drawing, instead of going untranslated.</li>
+<li>Backups follow the plan itself: moving its folder or opening it on another Mac keeps one series of backups, and a copy made with Save As has its own.</li>
+<li>The time a forecast was fetched, a call sheet issued and a version published stays right when the plan is opened in another time zone.</li>
+<li>Marking a scene Part Shot after Shot clears that day&#x27;s shot ticks, for you to tick what was shot.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Desenho neste Mac: o painel de progresso só aparece depois do clique em Desenhar, não mais atrás da caixa de palavras.</li>
-<li>Palavras do desenho mudadas num idioma ainda não baixado oferecem baixá-lo antes de desenhar, em vez de irem sem tradução.</li>
+<li>Os backups seguem o próprio plano: mover a pasta ou abrir em outro Mac mantém uma só série de backups, e uma cópia feita com Salvar Como tem a sua.</li>
+<li>A hora em que a previsão foi buscada, a ordem do dia emitida e uma versão publicada fica certa quando o plano é aberto em outro fuso horário.</li>
+<li>Marcar uma cena como Parcial depois de Filmada desmarca os planos daquele dia, para você marcar o que foi filmado.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Dibujo en este Mac: el panel de progreso solo aparece después de hacer clic en Dibujar, ya no detrás del cuadro de palabras.</li>
-<li>Las palabras del dibujo cambiadas en un idioma aún no descargado ofrecen descargarlo antes de dibujar, en lugar de ir sin traducir.</li>
+<li>Las copias de seguridad siguen al propio plan: mover su carpeta o abrirlo en otro Mac mantiene una sola serie, y una copia hecha con Guardar Como tiene la suya.</li>
+<li>La hora en que se buscó el pronóstico, se emitió una orden del día y se publicó una versión queda bien cuando el plan se abre en otra zona horaria.</li>
+<li>Marcar una escena como Parcial después de Rodada desmarca los planos de ese día, para que marques lo que se filmó.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21-4/the-plan-2026.12.21-4.dmg" length="33859099" type="application/octet-stream"
-                 sparkle:edSignature="s+6DPV05uZa06r8uLtvxRCorvbDONssHvtOur1rJd1cxm7iXWVXRc1dbYZ0UU2KFKQpY6RSOSpdgj8iG9/QTAw=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21-5/the-plan-2026.12.21-5.dmg" length="33876481" type="application/octet-stream"
+                 sparkle:edSignature="ZA7u8Qxq07flMdAGX1jVA6PbVECBv23DUg1vilGaiAOrGYjMwxOJwkluWVmB2/s3CLM6erWg6NJRudUmz7FxDg=="/>
     </item>
   </channel>
 </rss>

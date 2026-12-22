@@ -1,5 +1,17 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.21-5 — 2026-12-21
+
+- Backups follow the plan itself: moving its folder or opening it on another Mac keeps one series of backups, and a copy made with Save As has its own.
+  - *Os backups seguem o próprio plano: mover a pasta ou abrir em outro Mac mantém uma só série de backups, e uma cópia feita com Salvar Como tem a sua.*
+  - *Las copias de seguridad siguen al propio plan: mover su carpeta o abrirlo en otro Mac mantiene una sola serie, y una copia hecha con Guardar Como tiene la suya.*
+- The time a forecast was fetched, a call sheet issued and a version published stays right when the plan is opened in another time zone.
+  - *A hora em que a previsão foi buscada, a ordem do dia emitida e uma versão publicada fica certa quando o plano é aberto em outro fuso horário.*
+  - *La hora en que se buscó el pronóstico, se emitió una orden del día y se publicó una versión queda bien cuando el plan se abre en otra zona horaria.*
+- Marking a scene Part Shot after Shot clears that day's shot ticks, for you to tick what was shot.
+  - *Marcar uma cena como Parcial depois de Filmada desmarca os planos daquele dia, para você marcar o que foi filmado.*
+  - *Marcar una escena como Parcial después de Rodada desmarca los planos de ese día, para que marques lo que se filmó.*
+
 ## 2026.12.21-4 — 2026-12-21
 
 - Drawing on this Mac: the progress panel shows only once Draw is clicked, no longer behind the words box.
