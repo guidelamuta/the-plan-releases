@@ -1,5 +1,53 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22-5 — 2026-12-22
+
+- The sidebar follows the order of the work: Breakdown, Plan, Shoot and Setup. Script comes first; Call Sheet and Day Wrap are side by side.
+  - *A barra lateral segue a ordem do trabalho: Decupagem, Plano, Filmagem e Configuração. Roteiro vem primeiro; Ordem do Dia e Fim da Diária ficam lado a lado.*
+  - *La barra lateral sigue el orden del trabajo: Desglose, Plan, Rodaje y Configuración. Guion va primero; Orden del Día y Fin de Jornada quedan juntas.*
+- View lists every screen in the same order, with ⌘1 to ⌘9 on the first nine.
+  - *Visualizar lista todas as telas na mesma ordem, com ⌘1 a ⌘9 nas nove primeiras.*
+  - *Ver muestra todas las pantallas en el mismo orden, con ⌘1 a ⌘9 en las nueve primeras.*
+- The reports, the list of what to publish and the CSV lists follow the same order, with the reports in groups.
+  - *Os relatórios, a lista do que publicar e as listas em CSV seguem a mesma lógica, com os relatórios em grupos.*
+  - *Los informes, la lista de lo que se publica y las listas en CSV siguen la misma lógica, con los informes en grupos.*
+- The Calendar is no longer cut on the left in the narrowest window.
+  - *O Calendário não fica mais cortado à esquerda na menor largura da janela.*
+  - *El Calendario ya no queda cortado a la izquierda en la ventana más angosta.*
+- Sidebar: click a group's name to fold its screens away; Customize Sidebar… (the View menu) hides the ones you don't use. In short windows the items sit closer and all of them fit.
+  - *Barra lateral: clique no nome de um grupo para recolher as telas dele; Personalizar Barra Lateral… (menu Visualizar) esconde as que você não usa. Em janelas baixas, os itens ficam mais juntos e cabem todos.*
+  - *Barra lateral: haga clic en el nombre de un grupo para contraer sus pantallas; Personalizar Barra Lateral… (menú Ver) esconde las que no usa. En ventanas bajas, los elementos quedan más juntos y caben todos.*
+- Narrow Calendar: the forecast and the sunrise show what fits whole, down to the icon alone; rest the pointer on it to see everything.
+  - *Calendário estreito: a previsão e o nascer do sol mostram o que cabe inteiro, até só o ícone; pare o ponteiro para ver tudo.*
+  - *Calendario angosto: el pronóstico y el amanecer muestran lo que cabe entero, hasta solo el ícono; deje el puntero encima para ver todo.*
+- Storyboard: no shot repeats another's number when two sheets have the same scene, and descriptions come out whole in the PDF.
+  - *Storyboard: nenhum plano repete o número de outro quando duas folhas têm a mesma cena, e as descrições saem inteiras no PDF.*
+  - *Storyboard: ningún plano repite el número de otro cuando dos hojas tienen la misma escena, y las descripciones salen enteras en el PDF.*
+- Script: What It Affects… lists, for each changed scene, whether it was already shot, the shots and frames of lines that changed, and the call sheets already issued.
+  - *Roteiro: O Que Afeta… lista, para cada cena mudada, se já foi filmada, os planos e quadros de linhas que mudaram e as ordens do dia já emitidas.*
+  - *Guion: Qué Afecta… muestra, para cada escena cambiada, si ya se filmó, los planos y cuadros de líneas que cambiaron y las órdenes del día ya emitidas.*
+- Script: an element of the plan named in a scene but missing from its sheet shows under the text, with a button to add it.
+  - *Roteiro: um elemento do plano citado na cena, mas fora da folha dela, aparece embaixo do texto, com um botão para adicionar.*
+  - *Guion: un elemento del plan citado en la escena, pero fuera de su hoja, aparece debajo del texto, con un botón para agregarlo.*
+- Script: Print also makes the whole script, only the changed pages or a character's scenes, with the shots' lines beside the text; and a copy for each person, with their name across the pages.
+  - *Roteiro: Imprimir faz também o roteiro inteiro, só as páginas alteradas ou as cenas de um personagem, com as linhas dos planos ao lado; e uma cópia para cada pessoa, com o nome dela atravessando as páginas.*
+  - *Guion: Imprimir hace también el guion completo, solo las páginas cambiadas o las escenas de un personaje, con las líneas de los planos al lado; y una copia para cada persona, con su nombre cruzando las páginas.*
+- Day Wrap: a scene shot in part says what is left, in shots and in lines of the script.
+  - *Fim da Diária: uma cena filmada em parte diz o que falta, em planos e em linhas do roteiro.*
+  - *Fin de Jornada: una escena filmada en parte dice qué falta, en planos y en líneas del guion.*
+- Drawing on this Mac: the box warns, before drawing, of what tends to go wrong, and Objects from their pictures (Settings, off at first) keeps an object the same in every frame.
+  - *Desenho neste Mac: a caixa avisa antes de desenhar o que costuma sair errado, e Objetos a partir das fotos (Ajustes, desligado de início) mantém um objeto igual em todos os quadros.*
+  - *Dibujo en este Mac: la ventana avisa, antes de dibujar, de lo que suele salir mal, y Objetos a partir de sus fotos (Ajustes, apagado al inicio) mantiene un objeto igual en todos los cuadros.*
+- A shot made from the script's lines comes with a description, for you to edit.
+  - *Um plano criado das linhas do roteiro já vem com uma descrição, para você editar.*
+  - *Un plano creado desde las líneas del guion ya viene con una descripción, para que usted la edite.*
+- Conflicts: an age that doesn't match the scene's year, and a script day out of order.
+  - *Conflitos: idade que não bate com o ano da cena e dia de roteiro fora de ordem.*
+  - *Conflictos: edad que no cuadra con el año de la escena y día de guion fuera de orden.*
+- Sample production: the hand in frame 47A, and sheets 17, 23, 26, 32, 54 and 58 with what the script asks for.
+  - *Produção de exemplo: a mão no quadro 47A, e as folhas 17, 23, 26, 32, 54 e 58 com o que o roteiro pede.*
+  - *Producción de ejemplo: la mano en el cuadro 47A, y las hojas 17, 23, 26, 32, 54 y 58 con lo que pide el guion.*
+
 ## 2026.12.22-4 — 2026-12-22
 
 - Script: Compare shows what changed between two versions, scene by scene, with new text marked and cut text struck through.
