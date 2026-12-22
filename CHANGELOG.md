@@ -1,5 +1,20 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22-4 — 2026-12-22
+
+- Script: Compare shows what changed between two versions, scene by scene, with new text marked and cut text struck through.
+  - *Roteiro: Comparar mostra o que mudou entre duas versões, cena por cena, com o texto novo marcado e o cortado riscado.*
+  - *Guion: Comparar muestra qué cambió entre dos versiones, escena por escena, con el texto nuevo marcado y el cortado tachado.*
+- Script: Elements marks in the text what is on the scene's sheet, and a word selected becomes an element.
+  - *Roteiro: Elementos marca no texto o que está na folha da cena, e uma palavra selecionada vira elemento.*
+  - *Guion: Elementos marca en el texto lo que está en la hoja de la escena, y una palabra seleccionada se convierte en elemento.*
+- Script: Shots shows beside the text the lines each shot covers, and what has no shot yet.
+  - *Roteiro: Planos mostra ao lado do texto os trechos que cada plano cobre e o que ainda está sem plano.*
+  - *Guion: Planos muestra junto al texto los pasajes que cubre cada plano y lo que aún no tiene plano.*
+- Script: Print a Day sets a day's scenes, in shooting order, as script pages.
+  - *Roteiro: Imprimir uma Diária monta as cenas de um dia, na ordem de filmagem, em página de roteiro.*
+  - *Guion: Imprimir una Jornada arma las escenas de un día, en el orden de rodaje, en páginas de guion.*
+
 ## 2026.12.22-3 — 2026-12-22
 
 - The sample production's script: three small corrections, to a character's age in 1974 (scene 21), to when the crew was told they could go home (scene 47) and, in Portuguese, to a verb (scene 42).

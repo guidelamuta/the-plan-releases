@@ -1,13 +1,13 @@
 [
   {
     "name": "The Plan",
-    "version": "2026.12.22.3",
-    "short": "2026.12.22-3",
+    "version": "2026.12.22.4",
+    "short": "2026.12.22-4",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.22-3/the-plan-2026.12.22-3.dmg",
-    "length": 47077599,
-    "signature": "mMjSAVeqHx9cSHgYSUVG68MTBvqwvY6WS0xsReh47FITnWpBH2MM5uvzpwc58QjhByvkMuv8YA33z/nU593QCQ==",
-    "notes": "<p>English:</p>\n<ul>\n<li>The sample production&#x27;s script: three small corrections, to a character&#x27;s age in 1974 (scene 21), to when the crew was told they could go home (scene 47) and, in Portuguese, to a verb (scene 42).</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Roteiro da produção de exemplo: três pequenas correções, na idade de um personagem em 1974 (cena 21), em quando a comitiva ouviu que podia ir embora (cena 47) e num verbo (cena 42).</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Guion de la producción de ejemplo: tres pequeñas correcciones, en la edad de un personaje en 1974 (escena 21), en cuándo se le dijo al grupo que podía irse (escena 47) y, en portugués, en un verbo (escena 42).</li>\n</ul>",
-    "date": "Tue, 22 Dec 2026 16:57:58 +0000"
+    "url": "https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.22-4/the-plan-2026.12.22-4.dmg",
+    "length": 48678132,
+    "signature": "K5n+PBSNDu/3F4eJwDOIiGjdSWDyPswL3zzFQ7Ndg/pC5HB8LIJVXO2xIuVcil1iT9QJS/V7DwEUAcsXE9R1DQ==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Script: Compare shows what changed between two versions, scene by scene, with new text marked and cut text struck through.</li>\n<li>Script: Elements marks in the text what is on the scene&#x27;s sheet, and a word selected becomes an element.</li>\n<li>Script: Shots shows beside the text the lines each shot covers, and what has no shot yet.</li>\n<li>Script: Print a Day sets a day&#x27;s scenes, in shooting order, as script pages.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Roteiro: Comparar mostra o que mudou entre duas versões, cena por cena, com o texto novo marcado e o cortado riscado.</li>\n<li>Roteiro: Elementos marca no texto o que está na folha da cena, e uma palavra selecionada vira elemento.</li>\n<li>Roteiro: Planos mostra ao lado do texto os trechos que cada plano cobre e o que ainda está sem plano.</li>\n<li>Roteiro: Imprimir uma Diária monta as cenas de um dia, na ordem de filmagem, em página de roteiro.</li>\n</ul>\n<p>Español:</p>\n<ul>\n<li>Guion: Comparar muestra qué cambió entre dos versiones, escena por escena, con el texto nuevo marcado y el cortado tachado.</li>\n<li>Guion: Elementos marca en el texto lo que está en la hoja de la escena, y una palabra seleccionada se convierte en elemento.</li>\n<li>Guion: Planos muestra junto al texto los pasajes que cubre cada plano y lo que aún no tiene plano.</li>\n<li>Guion: Imprimir una Jornada arma las escenas de un día, en el orden de rodaje, en páginas de guion.</li>\n</ul>",
+    "date": "Tue, 22 Dec 2026 20:57:06 +0000"
   }
 ]
