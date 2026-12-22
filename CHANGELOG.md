@@ -1,5 +1,14 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.21-4 — 2026-12-21
+
+- Drawing on this Mac: the progress panel shows only once Draw is clicked, no longer behind the words box.
+  - *Desenho neste Mac: o painel de progresso só aparece depois do clique em Desenhar, não mais atrás da caixa de palavras.*
+  - *Dibujo en este Mac: el panel de progreso solo aparece después de hacer clic en Dibujar, ya no detrás del cuadro de palabras.*
+- Changed drawing words in a language not yet downloaded offer its download before drawing, instead of going untranslated.
+  - *Palavras do desenho mudadas num idioma ainda não baixado oferecem baixá-lo antes de desenhar, em vez de irem sem tradução.*
+  - *Las palabras del dibujo cambiadas en un idioma aún no descargado ofrecen descargarlo antes de dibujar, en lugar de ir sin traducir.*
+
 ## 2026.12.21-3 — 2026-12-21
 
 - Opening a plan whose sheets were renumbered in another program keeps each sheet's shots, storyboard and Day Wrap on the right sheet.

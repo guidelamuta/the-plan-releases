@@ -38,7 +38,7 @@ funciona en su Mac.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
 - **Privado por principio:** sin cuenta, y nada en internet salvo que usted publique un sitio del equipo. Su plan queda en una carpeta en su Mac.
 
-**Descargar:** [versión 2026.12.21-3 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21-3/the-plan-2026.12.21-3.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.21-4 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.21-4/the-plan-2026.12.21-4.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
