@@ -1,5 +1,32 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22-2 — 2026-12-22
+
+- New Script screen, in Planning: every script you import is kept with the plan, with its revision's colour and date, to be read scene by scene beside its sheet and shooting day, with search. Add Script… keeps one only to read. The script never goes into the .msd or into what Publish sends.
+  - *Nova tela Roteiro, em Planejamento: cada roteiro importado fica guardado no plano, com a cor da revisão e a data, para ler cena a cena ao lado da folha e da diária, com busca. Adicionar Roteiro… guarda um só para ler. O roteiro nunca vai para o .msd nem para o que Publicar envia.*
+  - *Nueva pantalla Guion, en Planificación: cada guion importado queda guardado en el plan, con el color de la revisión y la fecha, para leerlo escena por escena junto a su desglose y su jornada, con búsqueda. Añadir Guion… guarda uno solo para leer. El guion nunca va al .msd ni a lo que envía Publicar.*
+- Read in Script, on a breakdown sheet, opens that scene in the script.
+  - *Ler no Roteiro, na folha de decupagem, abre aquela cena no roteiro.*
+  - *Leer en el Guion, en el desglose, abre esa escena en el guion.*
+- The sample production has its full script, in a white draft and a blue revision, and its sheets, days and storyboard follow it.
+  - *A produção de exemplo tem o roteiro completo, em tratamento branco e revisão azul, e as folhas, diárias e storyboard seguem esse roteiro.*
+  - *La producción de ejemplo tiene el guion completo, en versión blanca y revisión azul, y sus desgloses, jornadas y storyboard lo siguen.*
+- Build Plan opens one more shooting day before leaving a scene out, and keeps day scenes before night scenes when it moves one.
+  - *Montar Plano abre mais uma diária antes de deixar uma cena de fora, e mantém as cenas de dia antes das noturnas quando muda uma de lugar.*
+  - *Armar Plan abre una jornada más antes de dejar una escena fuera, y mantiene las escenas de día antes de las de noche cuando mueve una.*
+- The Shooting Progress, Equipment and Red Flags reports no longer cut long texts.
+  - *Os relatórios Andamento da Filmagem, Equipamentos e Alertas não cortam mais textos longos.*
+  - *Los informes de avance del rodaje, equipos y alertas ya no cortan los textos largos.*
+- PDF scripts are read in the order of the page, even with a watermark over it.
+  - *Roteiros em PDF são lidos na ordem da página, mesmo com marca-d'água por cima.*
+  - *Los guiones en PDF se leen en el orden de la página, incluso con una marca de agua encima.*
+- Calendar colours are easier to read in dark mode, and the holidays of Mato Grosso do Sul were added.
+  - *As cores do Calendário ficaram mais fáceis de ler no modo escuro, e entraram os feriados de Mato Grosso do Sul.*
+  - *Los colores del Calendario se leen mejor en modo oscuro, y se añadieron los feriados de Mato Grosso do Sul.*
+- In English, categories such as Minor Cast and Supporting Cast count as cast in the call sheet.
+  - *Em inglês, categorias como Minor Cast e Supporting Cast contam como elenco na ordem do dia.*
+  - *En inglés, categorías como Minor Cast y Supporting Cast cuentan como elenco en la orden del día.*
+
 ## 2026.12.22 — 2026-12-22
 
 - A new sample production, The Crossing: a cattle drive in the Pantanal wetland, with its sheets, twenty shooting days, storyboard, character looks and pictures.
