@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22 — 2026-12-22
+
+- A new sample production, The Crossing: a cattle drive in the Pantanal wetland, with its sheets, twenty shooting days, storyboard, character looks and pictures.
+  - *Nova produção de exemplo, A Travessia: uma comitiva de gado no Pantanal, com suas folhas, vinte diárias, storyboard, aparência dos personagens e imagens.*
+  - *Nueva producción de ejemplo, La Travesía: un arreo de ganado en el Pantanal, con sus desgloses, veinte jornadas, storyboard, aspecto de los personajes e imágenes.*
+- An age written out with tens in a look ("thirty-five years", "trinta e cinco anos") is no longer read as a child's: an adult doesn't show as a minor in the reports. In Spanish, "once" and "quince" are read.
+  - *Uma idade escrita por extenso com dezena numa aparência ("trinta e cinco anos") não é mais lida como a de uma criança: um adulto não aparece como menor de idade nos relatórios. Em espanhol, "once" e "quince" são lidos.*
+  - *Una edad escrita con decena en un aspecto ("treinta y cinco años") ya no se lee como la de un niño: un adulto no aparece como menor en los informes. En español se leen "once" y "quince".*
+- Drawing on this Mac: the sample's frames ask the same words in the three languages, with nothing to translate or download, and a man called "Seu Zeca" keeps his name in the drawing's words.
+  - *Desenho neste Mac: os quadros do exemplo pedem as mesmas palavras nos três idiomas, sem nada para traduzir ou baixar, e um homem chamado "Seu Zeca" mantém o nome nas palavras do desenho.*
+  - *Dibujo en este Mac: los cuadros del ejemplo piden las mismas palabras en los tres idiomas, sin nada que traducir ni descargar, y un hombre llamado "Seu Zeca" conserva su nombre en las palabras del dibujo.*
+- Conflicts: a name in the synopsis is not pointed out when a namesake is on the sheet (the young version of the character), and a double on the sheet no longer hides the warning.
+  - *Conflitos: um nome na sinopse não é apontado quando um xará está na folha (a versão jovem do personagem), e um dublê na folha não esconde mais o aviso.*
+  - *Conflictos: un nombre en la sinopsis no se señala cuando un tocayo está en el desglose (la versión joven del personaje), y un doble en el desglose ya no oculta el aviso.*
+- Character Looks: the list of objects leaves out background actors, stunts, effects and notes.
+  - *Aparência dos Personagens: a lista de objetos deixa de fora figuração, dublês, efeitos e notas.*
+  - *Aspecto de los Personajes: la lista de objetos deja fuera figuración, dobles, efectos y notas.*
+
 ## 2026.12.21-5 — 2026-12-21
 
 - Backups follow the plan itself: moving its folder or opening it on another Mac keeps one series of backups, and a copy made with Save As has its own.
