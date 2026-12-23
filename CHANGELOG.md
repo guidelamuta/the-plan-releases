@@ -1,5 +1,41 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.23 — 2026-12-23
+
+- Small window: Breakdown Sheets, Red Flags, Storyboard and Strip Designer fit the width, without pushing the sidebar out or cutting buttons.
+  - *Janela pequena: Folhas de Decupagem, Alertas, Storyboard e Desenho de Tiras se ajustam à largura, sem empurrar a barra lateral nem cortar botões.*
+  - *Ventana pequeña: Hojas de Desglose, Alertas, Storyboard y Diseño de Tiras se ajustan al ancho, sin empujar la barra lateral ni cortar botones.*
+- Breakdown Sheets: in a narrow window each shot in the list takes two lines, with every field's name above it.
+  - *Folhas de Decupagem: em janela estreita, cada plano da lista ocupa duas linhas, com o nome de cada campo em cima.*
+  - *Hojas de Desglose: en una ventana estrecha, cada plano de la lista ocupa dos líneas, con el nombre de cada campo encima.*
+- Red Flags: several flags on one day always come in the same order, on screen and on paper.
+  - *Alertas: vários alertas no mesmo dia aparecem sempre na mesma ordem, na tela e no papel.*
+  - *Alertas: varias alertas del mismo día salen siempre en el mismo orden, en pantalla y en papel.*
+- Stripboard: very wide columns no longer freeze the program.
+  - *Quadro de Tiras: colunas muito largas não travam mais o programa.*
+  - *Tablero de Tiras: las columnas muy anchas ya no bloquean el programa.*
+- Drawing a shot from its sheet no longer closes the program when the shot list changes at the same time.
+  - *Desenhar um plano na folha não fecha mais o programa quando a lista de planos muda ao mesmo tempo.*
+  - *Dibujar un plano desde la hoja ya no cierra el programa cuando la lista de planos cambia al mismo tiempo.*
+- Publish: the button waits until the site has been sent, so one version never goes over another.
+  - *Publicar: o botão espera o envio do site terminar, para uma versão não ir por cima da outra.*
+  - *Publicar: el botón espera a que termine el envío del sitio, para que una versión no vaya encima de otra.*
+- United States holidays: a New Year's Day on a Saturday is marked on Friday, December 31.
+  - *Feriados dos Estados Unidos: o Ano Novo que cai num sábado é marcado na sexta, 31 de dezembro.*
+  - *Festivos de Estados Unidos: el Año Nuevo que cae en sábado se marca el viernes, 31 de diciembre.*
+- Reports by category open faster in large plans.
+  - *Relatórios por categoria abrem mais rápido em planos grandes.*
+  - *Los informes por categoría se abren más rápido en planes grandes.*
+- Scanned PDF scripts: when the Mac can't read a page, the program tries again and says which pages were left unread.
+  - *Roteiro em PDF escaneado: se o Mac não conseguir ler uma página, o programa tenta de novo e avisa quais páginas ficaram sem ler.*
+  - *Guion en PDF escaneado: si el Mac no puede leer una página, el programa lo intenta de nuevo y avisa qué páginas quedaron sin leer.*
+- Printing: a Calendar or Day Out of Days on wide paper comes out whole; before, the paper stayed upright and both sides were cut.
+  - *Impressão: Calendário e Mapa de Diárias em papel deitado saem inteiros; antes o papel ficava em pé e cortava os lados.*
+  - *Impresión: el Calendario y el Plan de Jornadas en papel horizontal salen enteros; antes el papel quedaba vertical y se cortaban los lados.*
+- Images: a new image shows chosen and in view, even with a filter on.
+  - *Imagens: uma imagem nova aparece escolhida e à vista, mesmo com um filtro ligado.*
+  - *Imágenes: una imagen nueva aparece elegida y a la vista, aunque haya un filtro activo.*
+
 ## 2026.12.22-7 — 2026-12-22
 
 - The Calendar opens at once again: in version 2026.12.22-6 it could take more than a minute.
