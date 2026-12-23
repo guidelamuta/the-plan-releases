@@ -1,5 +1,23 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.22-6 — 2026-12-22
+
+- Calendar: in a small window the days show fewer lines and nothing is cut; rest the pointer on a day to see the rest.
+  - *Calendário: em janela pequena, os dias mostram menos linhas e nada fica cortado; pare o ponteiro num dia para ver o resto.*
+  - *Calendario: en una ventana pequeña, los días muestran menos líneas y nada queda cortado; deje el puntero sobre un día para ver el resto.*
+- Calendar: Sources and Keys… shows whole in the side panel.
+  - *Calendário: Fontes e Chaves… aparece inteiro no painel ao lado.*
+  - *Calendario: Fuentes y Claves… aparece entero en el panel lateral.*
+- Cast in Columns: in a .msd opened in the 6.x program, each cast number falls in its own column.
+  - *Elenco em Colunas: num .msd aberto no programa 6.x, cada número do elenco cai na coluna dele.*
+  - *Elenco en Columnas: en un .msd abierto en el programa 6.x, cada número del elenco cae en su columna.*
+- A plan saved in the 6.x program keeps the strip layout in use when it is opened again here.
+  - *Um plano salvo no programa 6.x mantém o modelo de tira em uso quando é aberto de novo aqui.*
+  - *Un plan guardado en el programa 6.x conserva el diseño de tira en uso cuando se abre de nuevo aquí.*
+- Drawing on this Mac: with Objects from their pictures, people stay in or on the object more often. Look at each frame: it can still come out wrong.
+  - *Desenho neste Mac: com Objetos a partir das fotos, as pessoas ficam mais vezes no lugar certo do objeto. Confira cada quadro: ainda pode sair errado.*
+  - *Dibujo en este Mac: con Objetos a partir de sus fotos, las personas quedan más veces en el lugar correcto del objeto. Revise cada cuadro: todavía puede salir mal.*
+
 ## 2026.12.22-5 — 2026-12-22
 
 - The sidebar follows the order of the work: Breakdown, Plan, Shoot and Setup. Script comes first; Call Sheet and Day Wrap are side by side.
