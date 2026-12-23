@@ -4,13 +4,14 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.22-6</title>
-      <pubDate>Wed, 23 Dec 2026 01:01:00 +0000</pubDate>
-      <sparkle:version>2026.12.22.6</sparkle:version>
-      <sparkle:shortVersionString>2026.12.22-6</sparkle:shortVersionString>
+      <title>The Plan 2026.12.22-7</title>
+      <pubDate>Wed, 23 Dec 2026 01:19:56 +0000</pubDate>
+      <sparkle:version>2026.12.22.7</sparkle:version>
+      <sparkle:shortVersionString>2026.12.22-7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
+<li>The Calendar opens at once again: in version 2026.12.22-6 it could take more than a minute.</li>
 <li>Calendar: in a small window the days show fewer lines and nothing is cut; rest the pointer on a day to see the rest.</li>
 <li>Calendar: Sources and Keys… shows whole in the side panel.</li>
 <li>Cast in Columns: in a .msd opened in the 6.x program, each cast number falls in its own column.</li>
@@ -19,6 +20,7 @@
 </ul>
 <p>Português:</p>
 <ul>
+<li>O Calendário volta a abrir na hora: na versão 2026.12.22-6 ele podia levar mais de um minuto.</li>
 <li>Calendário: em janela pequena, os dias mostram menos linhas e nada fica cortado; pare o ponteiro num dia para ver o resto.</li>
 <li>Calendário: Fontes e Chaves… aparece inteiro no painel ao lado.</li>
 <li>Elenco em Colunas: num .msd aberto no programa 6.x, cada número do elenco cai na coluna dele.</li>
@@ -27,14 +29,15 @@
 </ul>
 <p>Español:</p>
 <ul>
+<li>El Calendario vuelve a abrirse al instante: en la versión 2026.12.22-6 podía tardar más de un minuto.</li>
 <li>Calendario: en una ventana pequeña, los días muestran menos líneas y nada queda cortado; deje el puntero sobre un día para ver el resto.</li>
 <li>Calendario: Fuentes y Claves… aparece entero en el panel lateral.</li>
 <li>Elenco en Columnas: en un .msd abierto en el programa 6.x, cada número del elenco cae en su columna.</li>
 <li>Un plan guardado en el programa 6.x conserva el diseño de tira en uso cuando se abre de nuevo aquí.</li>
 <li>Dibujo en este Mac: con Objetos a partir de sus fotos, las personas quedan más veces en el lugar correcto del objeto. Revise cada cuadro: todavía puede salir mal.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.22-6/the-plan-2026.12.22-6.dmg" length="49626310" type="application/octet-stream"
-                 sparkle:edSignature="nIdktDn8exJjDosbDZfK5irxfhpq8LuedIVYcc8UlIndlPBePjXNeW7Lb8XUMqGcjHnRQQlCVPjdtaW8X1jmBA=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.22-7/the-plan-2026.12.22-7.dmg" length="49629155" type="application/octet-stream"
+                 sparkle:edSignature="e9alhQa9PrQNSEsqeCg30Am/vWx0LJG5/QtqneGGrz8itH/FTTkAig5PCtaTxjRfqPuIZ/E2r8KrjsyKct3cAg=="/>
     </item>
   </channel>
 </rss>
