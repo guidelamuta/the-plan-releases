@@ -24,6 +24,7 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Call sheets built from the plan:** scenes hour by hour, cast calls, contacts, sunrise and sunset, weather, the nearest hospital. Lay them out like bricks on a grid, start from a template, issue versions and see what changed since the last one.
 - **Scripts read for you:** import a script in Final Draft or PDF, scanned pages too, and review the cast, props, vehicles and other elements it found in each scene. It learns your choices.
 - **New drafts without redoing the work:** import a script revision and see, scene by scene, what was added, cut or changed before applying it.
+- **The script always at hand:** every version imported is kept to read scene by scene, beside its sheet and shooting day, with the changes marked and the elements named that are missing from the sheet.
 - **Locations and maps:** addresses, driving times from the base and the nearest emergency rooms for each location.
 - **Weather and daylight:** sunrise and sunset for every shooting day, worked out on your Mac, and the forecast with rain warnings on the calendar.
 - **Versions you can trust:** compare two versions in color, see two stripboards side by side, publish numbered versions to a folder for the crew, with automatic hourly and daily backups.
@@ -35,9 +36,9 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **A site for the crew:** **File → Publish…** makes pages with the call sheets, the days and the PDFs, easy to read on a phone; put them online, sealed with a password, in your own free Cloudflare account if you like.
 - **Equipment by Department** and a **watermark** on every PDF, with the production, the version and the date.
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
-- **Private by design:** no account, and nothing online unless you publish a team site. Your plan stays in a folder on your Mac.
+- **Private by design:** no account. Your plan stays in a folder on your Mac and only leaves it if you publish a team site, sealed with a password; maps and weather only get the address or the coordinates you give.
 
-**Download:** [version 2026.12.23 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.23/the-plan-2026.12.23.dmg) · source code beside it, on the
+**Download:** [version 2026.12.24 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.24/the-plan-2026.12.24.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has

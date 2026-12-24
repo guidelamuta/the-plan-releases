@@ -1,5 +1,74 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.24 — 2026-12-24
+
+- Saving: if the project's folder is renamed or moved while the plan is open, The Plan follows it; if the disk fills up, is taken out or the folder is locked, it tells you and keeps a copy in Backups. Before, auto-save could fail in silence.
+  - *Salvar: se a pasta do projeto muda de nome ou de lugar com o plano aberto, O Plano a acompanha; se o disco enche, é tirado ou a pasta está bloqueada, ele avisa e guarda uma cópia em Backups. Antes, o salvamento automático podia falhar em silêncio.*
+  - *Guardar: si la carpeta del proyecto cambia de nombre o de lugar con el plan abierto, El Plan la sigue; si el disco se llena, se retira o la carpeta está bloqueada, avisa y guarda una copia en Backups. Antes, el guardado automático podía fallar en silencio.*
+- Travel: if the Mac changes time zone with a plan open, the dates stay where they are. Before, the whole shoot could move back a day.
+  - *Viagem: se o Mac muda de fuso com o plano aberto, as datas ficam onde estão. Antes, a filmagem inteira podia recuar um dia.*
+  - *Viaje: si el Mac cambia de huso horario con el plan abierto, las fechas se quedan donde están. Antes, todo el rodaje podía retroceder un día.*
+- If The Plan closes by itself, it says so when it opens again and offers Write a Report…, which says only where the program stopped.
+  - *Se O Plano fechar sozinho, ele avisa quando abrir de novo e oferece Escrever um Relato…, que diz só onde o programa parou.*
+  - *Si El Plan se cierra solo, lo dice al abrirse de nuevo y ofrece Escribir un Informe…, que dice solo dónde se detuvo el programa.*
+- Projects in shared folders: conflicted copies of The Plan's own file are pointed out too, not only those of the .msd.
+  - *Projetos em pastas compartilhadas: cópias em conflito do arquivo do O Plano também são avisadas, não só as do .msd.*
+  - *Proyectos en carpetas compartidas: también se avisa de las copias en conflicto del archivo de El Plan, no solo de las del .msd.*
+- Templates: a new template keeps only the set-up. Script, contacts, addresses and the team site no longer go along. If you have made templates, save them again.
+  - *Modelos: um modelo novo guarda só as configurações. Roteiro, contatos, endereços e o site da equipe não vão mais junto. Se você já fez modelos, salve de novo.*
+  - *Plantillas: una plantilla nueva guarda solo la configuración. El guion, los contactos, las direcciones y el sitio del equipo ya no van con ella. Si ya hizo plantillas, guárdelas de nuevo.*
+- Elements: an element in use can't be deleted; Take Off the Sheets takes it off all of them at once.
+  - *Elementos: um elemento em uso não pode ser apagado; Tirar das Folhas o tira de todas de uma vez.*
+  - *Elementos: un elemento en uso no se puede eliminar; Quitar de las Hojas lo quita de todas de una vez.*
+- The old command for one element on many sheets is now called Elements on This Sheet, which is what it does.
+  - *O antigo comando dos elementos em várias folhas agora se chama Elementos desta Folha, que é o que ele faz.*
+  - *El antiguo comando de un elemento en varias hojas ahora se llama Elementos de Esta Hoja, que es lo que hace.*
+- File ▸ Print/View ▸ Calendar prints the Calendar as it is on screen.
+  - *Arquivo ▸ Imprimir/Visualizar ▸ Calendário imprime o Calendário como está na tela.*
+  - *Archivo ▸ Imprimir/Ver ▸ Calendario imprime el Calendario como está en la pantalla.*
+- Portuguese and Spanish texts revised, with the same name for the same thing on every screen.
+  - *Textos revistos em português: Roda Câmera, Aluguel, Avisos, Ajustes e outros, sempre com o mesmo nome em todas as telas.*
+  - *Textos revisados en español: Primera Toma, Reparto, Festivos, Rodada y otros, siempre con el mismo nombre en todas las pantallas.*
+- The manual checked step by step against the program.
+  - *Manual conferido passo a passo contra o programa.*
+  - *El manual revisado paso a paso contra el programa.*
+- Error messages when saving and importing say what happened and what to do.
+  - *Mensagens de erro ao salvar e ao importar dizem o que aconteceu e o que fazer.*
+  - *Los mensajes de error al guardar y al importar dicen qué pasó y qué hacer.*
+- Importing: a script with hidden commands, which could read files on the Mac or freeze the program, is refused.
+  - *Importar: um roteiro com comandos escondidos, que poderia ler arquivos do Mac ou travar o programa, é recusado.*
+  - *Importar: un guion con órdenes ocultas, que podría leer archivos del Mac o bloquear el programa, se rechaza.*
+- Calendar files (.ics) in Import Availability… bring events that repeat, for each time they happen.
+  - *Arquivos de calendário (.ics) em Importar Disponibilidade… trazem os eventos que se repetem, em cada vez que acontecem.*
+  - *Los archivos de calendario (.ics) en Importar Disponibilidad… traen los eventos que se repiten, cada vez que ocurren.*
+- Night shoots: a time typed after midnight on the call sheet belongs to the next morning, and the day's order and lengths follow it.
+  - *Noturnas: um horário digitado depois da meia-noite na ordem do dia é da manhã seguinte, e a sequência e as durações do dia o acompanham.*
+  - *Rodajes de noche: una hora escrita después de la medianoche en el orden del día es de la mañana siguiente, y el orden y las duraciones del día la siguen.*
+- Call sheet: the texts of your own table go along with their column when it moves, changes name or goes away.
+  - *Ordem do dia: os textos da sua tabela livre vão com a coluna quando ela muda de lugar, de nome ou sai.*
+  - *Orden del día: los textos de su tabla libre van con la columna cuando cambia de lugar, de nombre o se quita.*
+- Script revisions: a sheet with several scenes ("7, 8") is compared with all of them, and never loses one's text to the other's.
+  - *Revisões do roteiro: uma folha com várias cenas ("7, 8") é comparada com todas, e uma nunca perde o texto para a outra.*
+  - *Revisiones del guion: una hoja con varias escenas ("7, 8") se compara con todas, y una nunca pierde su texto por la otra.*
+- Undo: typing a long synopsis is one step, no longer pushing the earlier ones out; publishing and backups stay as they are when you undo.
+  - *Desfazer: digitar uma sinopse longa é um passo só, sem empurrar os anteriores para fora; publicações e cópias de segurança ficam como estão ao desfazer.*
+  - *Deshacer: escribir una sinopsis larga es un solo paso, sin empujar fuera los anteriores; las publicaciones y las copias de seguridad quedan como están al deshacer.*
+- Team site: a past day's page no longer makes the phone forget the key; closing the window or opening another plan while it is sent no longer mixes the two.
+  - *Site da equipe: a página de um dia que já saiu não faz mais o celular esquecer a chave; fechar a janela ou abrir outro plano durante o envio não mistura mais os dois.*
+  - *Sitio del equipo: la página de un día que ya salió ya no hace que el teléfono olvide la clave; cerrar la ventana o abrir otro plan durante el envío ya no mezcla los dos.*
+- Shared projects: a file still in iCloud is never written over, and saving waits for what someone else saved while you were reading.
+  - *Projetos compartilhados: um arquivo ainda no iCloud nunca é gravado por cima, e o salvamento leva em conta o que outra pessoa salvou enquanto você abria.*
+  - *Proyectos compartidos: nunca se escribe encima de un archivo que sigue en iCloud, y al guardar se tiene en cuenta lo que otra persona guardó mientras usted abría.*
+- After another program saves the .msd, the choices only The Plan keeps come back as they were.
+  - *Depois que outro programa salva o .msd, as escolhas que só O Plano guarda voltam como estavam.*
+  - *Después de que otro programa guarda el .msd, las elecciones que solo El Plan conserva vuelven como estaban.*
+- Opening a plan from the Finder with The Plan closed always opens in its own window; Settings follow the plan in front.
+  - *Abrir um plano pelo Finder com O Plano fechado abre sempre na própria janela; os Ajustes seguem o plano da frente.*
+  - *Abrir un plan desde el Finder con El Plan cerrado lo abre siempre en su propia ventana; los Ajustes siguen al plan de delante.*
+- Reports: a sideways page uses its whole width, lists in columns keep their height, and quitting asks about a report design still open.
+  - *Relatórios: uma página deitada usa toda a largura, listas em colunas guardam a altura, e sair pergunta sobre um desenho de relatório ainda aberto.*
+  - *Informes: una página horizontal usa todo el ancho, las listas en columnas conservan su altura, y al salir se pregunta por un diseño de informe aún abierto.*
+
 ## 2026.12.23 — 2026-12-23
 
 - Small window: Breakdown Sheets, Red Flags, Storyboard and Strip Designer fit the width, without pushing the sidebar out or cutting buttons.

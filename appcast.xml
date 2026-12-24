@@ -4,55 +4,88 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.23</title>
-      <pubDate>Wed, 23 Dec 2026 21:38:40 +0000</pubDate>
-      <sparkle:version>2026.12.23</sparkle:version>
-      <sparkle:shortVersionString>2026.12.23</sparkle:shortVersionString>
+      <title>The Plan 2026.12.24</title>
+      <pubDate>Thu, 24 Dec 2026 17:04:37 +0000</pubDate>
+      <sparkle:version>2026.12.24</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Small window: Breakdown Sheets, Red Flags, Storyboard and Strip Designer fit the width, without pushing the sidebar out or cutting buttons.</li>
-<li>Breakdown Sheets: in a narrow window each shot in the list takes two lines, with every field&#x27;s name above it.</li>
-<li>Red Flags: several flags on one day always come in the same order, on screen and on paper.</li>
-<li>Stripboard: very wide columns no longer freeze the program.</li>
-<li>Drawing a shot from its sheet no longer closes the program when the shot list changes at the same time.</li>
-<li>Publish: the button waits until the site has been sent, so one version never goes over another.</li>
-<li>United States holidays: a New Year&#x27;s Day on a Saturday is marked on Friday, December 31.</li>
-<li>Reports by category open faster in large plans.</li>
-<li>Scanned PDF scripts: when the Mac can&#x27;t read a page, the program tries again and says which pages were left unread.</li>
-<li>Printing: a Calendar or Day Out of Days on wide paper comes out whole; before, the paper stayed upright and both sides were cut.</li>
-<li>Images: a new image shows chosen and in view, even with a filter on.</li>
+<li>Saving: if the project&#x27;s folder is renamed or moved while the plan is open, The Plan follows it; if the disk fills up, is taken out or the folder is locked, it tells you and keeps a copy in Backups. Before, auto-save could fail in silence.</li>
+<li>Travel: if the Mac changes time zone with a plan open, the dates stay where they are. Before, the whole shoot could move back a day.</li>
+<li>If The Plan closes by itself, it says so when it opens again and offers Write a Report…, which says only where the program stopped.</li>
+<li>Projects in shared folders: conflicted copies of The Plan&#x27;s own file are pointed out too, not only those of the .msd.</li>
+<li>Templates: a new template keeps only the set-up. Script, contacts, addresses and the team site no longer go along. If you have made templates, save them again.</li>
+<li>Elements: an element in use can&#x27;t be deleted; Take Off the Sheets takes it off all of them at once.</li>
+<li>The old command for one element on many sheets is now called Elements on This Sheet, which is what it does.</li>
+<li>File ▸ Print/View ▸ Calendar prints the Calendar as it is on screen.</li>
+<li>Portuguese and Spanish texts revised, with the same name for the same thing on every screen.</li>
+<li>The manual checked step by step against the program.</li>
+<li>Error messages when saving and importing say what happened and what to do.</li>
+<li>Importing: a script with hidden commands, which could read files on the Mac or freeze the program, is refused.</li>
+<li>Calendar files (.ics) in Import Availability… bring events that repeat, for each time they happen.</li>
+<li>Night shoots: a time typed after midnight on the call sheet belongs to the next morning, and the day&#x27;s order and lengths follow it.</li>
+<li>Call sheet: the texts of your own table go along with their column when it moves, changes name or goes away.</li>
+<li>Script revisions: a sheet with several scenes (&quot;7, 8&quot;) is compared with all of them, and never loses one&#x27;s text to the other&#x27;s.</li>
+<li>Undo: typing a long synopsis is one step, no longer pushing the earlier ones out; publishing and backups stay as they are when you undo.</li>
+<li>Team site: a past day&#x27;s page no longer makes the phone forget the key; closing the window or opening another plan while it is sent no longer mixes the two.</li>
+<li>Shared projects: a file still in iCloud is never written over, and saving waits for what someone else saved while you were reading.</li>
+<li>After another program saves the .msd, the choices only The Plan keeps come back as they were.</li>
+<li>Opening a plan from the Finder with The Plan closed always opens in its own window; Settings follow the plan in front.</li>
+<li>Reports: a sideways page uses its whole width, lists in columns keep their height, and quitting asks about a report design still open.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Janela pequena: Folhas de Decupagem, Alertas, Storyboard e Desenho de Tiras se ajustam à largura, sem empurrar a barra lateral nem cortar botões.</li>
-<li>Folhas de Decupagem: em janela estreita, cada plano da lista ocupa duas linhas, com o nome de cada campo em cima.</li>
-<li>Alertas: vários alertas no mesmo dia aparecem sempre na mesma ordem, na tela e no papel.</li>
-<li>Quadro de Tiras: colunas muito largas não travam mais o programa.</li>
-<li>Desenhar um plano na folha não fecha mais o programa quando a lista de planos muda ao mesmo tempo.</li>
-<li>Publicar: o botão espera o envio do site terminar, para uma versão não ir por cima da outra.</li>
-<li>Feriados dos Estados Unidos: o Ano Novo que cai num sábado é marcado na sexta, 31 de dezembro.</li>
-<li>Relatórios por categoria abrem mais rápido em planos grandes.</li>
-<li>Roteiro em PDF escaneado: se o Mac não conseguir ler uma página, o programa tenta de novo e avisa quais páginas ficaram sem ler.</li>
-<li>Impressão: Calendário e Mapa de Diárias em papel deitado saem inteiros; antes o papel ficava em pé e cortava os lados.</li>
-<li>Imagens: uma imagem nova aparece escolhida e à vista, mesmo com um filtro ligado.</li>
+<li>Salvar: se a pasta do projeto muda de nome ou de lugar com o plano aberto, O Plano a acompanha; se o disco enche, é tirado ou a pasta está bloqueada, ele avisa e guarda uma cópia em Backups. Antes, o salvamento automático podia falhar em silêncio.</li>
+<li>Viagem: se o Mac muda de fuso com o plano aberto, as datas ficam onde estão. Antes, a filmagem inteira podia recuar um dia.</li>
+<li>Se O Plano fechar sozinho, ele avisa quando abrir de novo e oferece Escrever um Relato…, que diz só onde o programa parou.</li>
+<li>Projetos em pastas compartilhadas: cópias em conflito do arquivo do O Plano também são avisadas, não só as do .msd.</li>
+<li>Modelos: um modelo novo guarda só as configurações. Roteiro, contatos, endereços e o site da equipe não vão mais junto. Se você já fez modelos, salve de novo.</li>
+<li>Elementos: um elemento em uso não pode ser apagado; Tirar das Folhas o tira de todas de uma vez.</li>
+<li>O antigo comando dos elementos em várias folhas agora se chama Elementos desta Folha, que é o que ele faz.</li>
+<li>Arquivo ▸ Imprimir/Visualizar ▸ Calendário imprime o Calendário como está na tela.</li>
+<li>Textos revistos em português: Roda Câmera, Aluguel, Avisos, Ajustes e outros, sempre com o mesmo nome em todas as telas.</li>
+<li>Manual conferido passo a passo contra o programa.</li>
+<li>Mensagens de erro ao salvar e ao importar dizem o que aconteceu e o que fazer.</li>
+<li>Importar: um roteiro com comandos escondidos, que poderia ler arquivos do Mac ou travar o programa, é recusado.</li>
+<li>Arquivos de calendário (.ics) em Importar Disponibilidade… trazem os eventos que se repetem, em cada vez que acontecem.</li>
+<li>Noturnas: um horário digitado depois da meia-noite na ordem do dia é da manhã seguinte, e a sequência e as durações do dia o acompanham.</li>
+<li>Ordem do dia: os textos da sua tabela livre vão com a coluna quando ela muda de lugar, de nome ou sai.</li>
+<li>Revisões do roteiro: uma folha com várias cenas (&quot;7, 8&quot;) é comparada com todas, e uma nunca perde o texto para a outra.</li>
+<li>Desfazer: digitar uma sinopse longa é um passo só, sem empurrar os anteriores para fora; publicações e cópias de segurança ficam como estão ao desfazer.</li>
+<li>Site da equipe: a página de um dia que já saiu não faz mais o celular esquecer a chave; fechar a janela ou abrir outro plano durante o envio não mistura mais os dois.</li>
+<li>Projetos compartilhados: um arquivo ainda no iCloud nunca é gravado por cima, e o salvamento leva em conta o que outra pessoa salvou enquanto você abria.</li>
+<li>Depois que outro programa salva o .msd, as escolhas que só O Plano guarda voltam como estavam.</li>
+<li>Abrir um plano pelo Finder com O Plano fechado abre sempre na própria janela; os Ajustes seguem o plano da frente.</li>
+<li>Relatórios: uma página deitada usa toda a largura, listas em colunas guardam a altura, e sair pergunta sobre um desenho de relatório ainda aberto.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Ventana pequeña: Hojas de Desglose, Alertas, Storyboard y Diseño de Tiras se ajustan al ancho, sin empujar la barra lateral ni cortar botones.</li>
-<li>Hojas de Desglose: en una ventana estrecha, cada plano de la lista ocupa dos líneas, con el nombre de cada campo encima.</li>
-<li>Alertas: varias alertas del mismo día salen siempre en el mismo orden, en pantalla y en papel.</li>
-<li>Tablero de Tiras: las columnas muy anchas ya no bloquean el programa.</li>
-<li>Dibujar un plano desde la hoja ya no cierra el programa cuando la lista de planos cambia al mismo tiempo.</li>
-<li>Publicar: el botón espera a que termine el envío del sitio, para que una versión no vaya encima de otra.</li>
-<li>Festivos de Estados Unidos: el Año Nuevo que cae en sábado se marca el viernes, 31 de diciembre.</li>
-<li>Los informes por categoría se abren más rápido en planes grandes.</li>
-<li>Guion en PDF escaneado: si el Mac no puede leer una página, el programa lo intenta de nuevo y avisa qué páginas quedaron sin leer.</li>
-<li>Impresión: el Calendario y el Plan de Jornadas en papel horizontal salen enteros; antes el papel quedaba vertical y se cortaban los lados.</li>
-<li>Imágenes: una imagen nueva aparece elegida y a la vista, aunque haya un filtro activo.</li>
+<li>Guardar: si la carpeta del proyecto cambia de nombre o de lugar con el plan abierto, El Plan la sigue; si el disco se llena, se retira o la carpeta está bloqueada, avisa y guarda una copia en Backups. Antes, el guardado automático podía fallar en silencio.</li>
+<li>Viaje: si el Mac cambia de huso horario con el plan abierto, las fechas se quedan donde están. Antes, todo el rodaje podía retroceder un día.</li>
+<li>Si El Plan se cierra solo, lo dice al abrirse de nuevo y ofrece Escribir un Informe…, que dice solo dónde se detuvo el programa.</li>
+<li>Proyectos en carpetas compartidas: también se avisa de las copias en conflicto del archivo de El Plan, no solo de las del .msd.</li>
+<li>Plantillas: una plantilla nueva guarda solo la configuración. El guion, los contactos, las direcciones y el sitio del equipo ya no van con ella. Si ya hizo plantillas, guárdelas de nuevo.</li>
+<li>Elementos: un elemento en uso no se puede eliminar; Quitar de las Hojas lo quita de todas de una vez.</li>
+<li>El antiguo comando de un elemento en varias hojas ahora se llama Elementos de Esta Hoja, que es lo que hace.</li>
+<li>Archivo ▸ Imprimir/Ver ▸ Calendario imprime el Calendario como está en la pantalla.</li>
+<li>Textos revisados en español: Primera Toma, Reparto, Festivos, Rodada y otros, siempre con el mismo nombre en todas las pantallas.</li>
+<li>El manual revisado paso a paso contra el programa.</li>
+<li>Los mensajes de error al guardar y al importar dicen qué pasó y qué hacer.</li>
+<li>Importar: un guion con órdenes ocultas, que podría leer archivos del Mac o bloquear el programa, se rechaza.</li>
+<li>Los archivos de calendario (.ics) en Importar Disponibilidad… traen los eventos que se repiten, cada vez que ocurren.</li>
+<li>Rodajes de noche: una hora escrita después de la medianoche en el orden del día es de la mañana siguiente, y el orden y las duraciones del día la siguen.</li>
+<li>Orden del día: los textos de su tabla libre van con la columna cuando cambia de lugar, de nombre o se quita.</li>
+<li>Revisiones del guion: una hoja con varias escenas (&quot;7, 8&quot;) se compara con todas, y una nunca pierde su texto por la otra.</li>
+<li>Deshacer: escribir una sinopsis larga es un solo paso, sin empujar fuera los anteriores; las publicaciones y las copias de seguridad quedan como están al deshacer.</li>
+<li>Sitio del equipo: la página de un día que ya salió ya no hace que el teléfono olvide la clave; cerrar la ventana o abrir otro plan durante el envío ya no mezcla los dos.</li>
+<li>Proyectos compartidos: nunca se escribe encima de un archivo que sigue en iCloud, y al guardar se tiene en cuenta lo que otra persona guardó mientras usted abría.</li>
+<li>Después de que otro programa guarda el .msd, las elecciones que solo El Plan conserva vuelven como estaban.</li>
+<li>Abrir un plan desde el Finder con El Plan cerrado lo abre siempre en su propia ventana; los Ajustes siguen al plan de delante.</li>
+<li>Informes: una página horizontal usa todo el ancho, las listas en columnas conservan su altura, y al salir se pregunta por un diseño de informe aún abierto.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.23/the-plan-2026.12.23.dmg" length="49963603" type="application/octet-stream"
-                 sparkle:edSignature="qHoOKw7OWJlAUkgP4lSc2Lz/ncTjmgGVmm0jUyX+yFrod8gxL3lTXVi1sv4ThCCQ03/U2LmU6r2Q0klS8YdGAw=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.24/the-plan-2026.12.24.dmg" length="49630801" type="application/octet-stream"
+                 sparkle:edSignature="SuPhyGfNN8QO5vvL8kJy1e23K9yjx8rs5HsRlINfT0r36Ftt+lJOo8I5afKbD1m3I+/Dia05XW1q0WNZfn7tCQ=="/>
     </item>
   </channel>
 </rss>

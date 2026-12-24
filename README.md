@@ -24,6 +24,7 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Ordens do dia montadas a partir do plano:** cenas hora a hora, chamadas do elenco, contatos, nascer e pôr do sol, previsão do tempo, o hospital mais próximo. Monte como tijolos numa grade, comece de um modelo, emita versões e veja o que mudou desde a última.
 - **Roteiros lidos para você:** importe um roteiro em Final Draft ou PDF, até escaneado, e revise o elenco, os objetos, os veículos e os outros elementos achados em cada cena. Ele aprende as suas escolhas.
 - **Novos tratamentos sem refazer o trabalho:** importe uma revisão do roteiro e veja, cena a cena, o que entrou, saiu ou mudou antes de aplicar.
+- **O roteiro sempre à mão:** cada versão importada fica guardada para ler cena a cena, ao lado da folha e da diária, com o que mudou marcado e os elementos citados que faltam na folha.
 - **Locações e mapas:** endereços, tempos de carro a partir da base e os prontos-socorros mais próximos de cada locação.
 - **Tempo e luz do dia:** nascer e pôr do sol de cada diária, calculados no seu Mac, e a previsão com aviso de chuva no calendário.
 - **Versões em que dá para confiar:** compare duas versões em cores, veja dois quadros de tiras lado a lado, publique versões numeradas numa pasta para a equipe, com backups automáticos de hora em hora e por dia.
@@ -35,9 +36,9 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Um site para a equipe:** **Arquivo → Publicar…** faz páginas com as ordens do dia, as diárias e os PDFs, fáceis de ler no celular; se quiser, ponha na internet, trancadas com senha, na sua própria conta grátis do Cloudflare.
 - **Equipamentos por Departamento** e uma **marca d'água** em todo PDF, com a produção, a versão e a data.
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
-- **Privado por princípio:** sem conta, e nada na internet a não ser que você publique um site da equipe. O plano fica numa pasta no seu Mac.
+- **Privado por princípio:** sem conta. O plano fica numa pasta no seu Mac e só sai dele se você publicar um site da equipe, trancado com senha; mapas e clima recebem só o endereço ou as coordenadas que você der.
 
-**Baixar:** [versão 2026.12.23 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.23/the-plan-2026.12.23.dmg) · o código-fonte fica ao lado, na
+**Baixar:** [versão 2026.12.24 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.24/the-plan-2026.12.24.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra o `.dmg` e

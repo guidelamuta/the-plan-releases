@@ -22,9 +22,10 @@ funciona en su Mac.
 **Lo que lo hace diferente:**
 
 - **Conflictos, encontrados para usted:** un actor citado un día en que no puede, menores de noche, nocturna seguida de una jornada temprana, demasiadas locaciones en un día, esperas largas entre las jornadas de un actor, hojas fuera del plan. Los límites los pone usted.
-- **Órdenes del día armadas a partir del plan:** escenas hora por hora, llamados del elenco, contactos, salida y puesta del sol, pronóstico del tiempo, el hospital más cercano. Ármelas como ladrillos en una cuadrícula, parta de una plantilla, emita versiones y vea qué cambió desde la última.
-- **Guiones leídos para usted:** importe un guion en Final Draft o PDF, incluso escaneado, y revise el elenco, la utilería, los vehículos y los demás elementos encontrados en cada escena. Aprende de sus elecciones.
+- **Órdenes del día armadas a partir del plan:** escenas hora por hora, llamados del reparto, contactos, salida y puesta del sol, pronóstico del tiempo, el hospital más cercano. Ármelas como ladrillos en una cuadrícula, parta de una plantilla, emita versiones y vea qué cambió desde la última.
+- **Guiones leídos para usted:** importe un guion en Final Draft o PDF, incluso escaneado, y revise el reparto, la atrezo, los vehículos y los demás elementos encontrados en cada escena. Aprende de sus elecciones.
 - **Nuevas versiones del guion sin rehacer el trabajo:** importe una revisión del guion y vea, escena por escena, qué entró, qué salió y qué cambió antes de aplicarla.
+- **El guion siempre a mano:** cada versión importada se guarda para leer escena por escena, junto a su hoja y su jornada, con los cambios marcados y los elementos citados que faltan en la hoja.
 - **Locaciones y mapas:** direcciones, tiempos en auto desde la base y las urgencias más cercanas a cada locación.
 - **Tiempo y luz del día:** salida y puesta del sol de cada jornada, calculadas en su Mac, y el pronóstico con aviso de lluvia en el calendario.
 - **Versiones en las que se puede confiar:** compare dos versiones en colores, vea dos tableros de tiras lado a lado, publique versiones numeradas en una carpeta para el equipo, con copias de seguridad automáticas cada hora y cada día.
@@ -36,9 +37,9 @@ funciona en su Mac.
 - **Un sitio para el equipo:** **Archivo → Publicar…** hace páginas con las órdenes del día, las jornadas y los PDF, fáciles de leer en el móvil; si quiere, póngalas en internet, cerradas con contraseña, en su propia cuenta gratuita de Cloudflare.
 - **Equipos por Departamento** y una **marca de agua** en todo PDF, con la producción, la versión y la fecha.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
-- **Privado por principio:** sin cuenta, y nada en internet salvo que usted publique un sitio del equipo. Su plan queda en una carpeta en su Mac.
+- **Privado por principio:** sin cuenta. Su plan queda en una carpeta en su Mac y solo sale de él si usted publica un sitio del equipo, cerrado con contraseña; los mapas y el clima reciben solo la dirección o las coordenadas que usted dé.
 
-**Descargar:** [versión 2026.12.23 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.23/the-plan-2026.12.23.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.24 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.24/the-plan-2026.12.24.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no
