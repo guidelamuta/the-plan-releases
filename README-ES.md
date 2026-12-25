@@ -39,7 +39,7 @@ funciona en su Mac.
 - **Tres idiomas, un archivo:** español, inglés y portugués, con un manual completo dentro de la app. Cambie el idioma y el mismo plan lo acompaña.
 - **Privado por principio:** sin cuenta. Su plan queda en una carpeta en su Mac y solo sale de él si usted publica un sitio del equipo, cerrado con contraseña; los mapas y el clima reciben solo la dirección o las coordenadas que usted dé.
 
-**Descargar:** [versión 2026.12.24 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.24/the-plan-2026.12.24.dmg) · el código fuente está al lado, en la
+**Descargar:** [versión 2026.12.25 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.25/the-plan-2026.12.25.dmg) · el código fuente está al lado, en la
 [página de la versión](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra el `.dmg` y arrastre **The Plan** a **Applications**. La primera vez macOS lo bloquea, porque la app no

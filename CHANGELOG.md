@@ -1,5 +1,26 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.25 — 2026-12-25
+
+- Plan ▸ Rain Plan B…: for each day with exteriors, the interiors it could change over with, and what each change does to the cast days paid, the company moves and the conflicts.
+  - *Plano ▸ Plano B para Chuva…: para cada diária com externas, as internas que podem trocar com ela, com o que cada troca muda no elenco pago, nas mudanças de locação e nos conflitos.*
+  - *Plan ▸ Plan B para Lluvia…: para cada jornada con exteriores, los interiores que pueden cambiarse con ella, y lo que cada cambio hace con el reparto pagado, los cambios de locación y los conflictos.*
+- Plan ▸ What If…: an actor, another element or a place gone for some days: the scenes that fall and where they could go. The plan doesn't change.
+  - *Plano ▸ E Se…: um ator, outro elemento ou um lugar fora por uns dias: as cenas que caem e para onde podem ir. O plano não muda.*
+  - *Plan ▸ ¿Y Si…?: un actor, otro elemento o un lugar fuera por unos días: las escenas que se caen y adónde pueden ir. El plan no cambia.*
+- Plan ▸ Compare Stripboards…: two stripboards in numbers, with the better one of each line marked.
+  - *Plano ▸ Comparar Quadros…: dois quadros de tiras em números, com o melhor de cada linha marcado.*
+  - *Plan ▸ Comparar Tableros…: dos tableros de tiras en números, con el mejor de cada línea marcado.*
+- Plan ▸ Department Packs…: a PDF for each department, with its dates, what to bring and its scenes.
+  - *Plano ▸ Pacotes dos Departamentos…: um PDF para cada departamento, com as datas, o que levar e as cenas dele.*
+  - *Plan ▸ Paquetes de los Departamentos…: un PDF para cada departamento, con sus fechas, qué llevar y sus escenas.*
+- Message for the Crew…, in What Changed and in the Call Sheet: a short text with what changed, to paste in WhatsApp or an e-mail.
+  - *Mensagem para a Equipe…, em O que Mudou e na Ordem do Dia: um texto curto com o que mudou, para colar no WhatsApp ou num e-mail.*
+  - *Mensaje para el Equipo…, en Qué Cambió y en la Orden del Día: un texto corto con lo que cambió, para pegar en WhatsApp o en un correo.*
+- Sample production: the "Weather cover" stripboard is now a real plan, split into shooting days.
+  - *Produção de exemplo: o quadro "Cobertura de chuva" agora é um plano de verdade, dividido em diárias.*
+  - *Producción de ejemplo: el tablero "Plan de lluvia" ahora es un plan de verdad, dividido en jornadas.*
+
 ## 2026.12.24 — 2026-12-24
 
 - Saving: if the project's folder is renamed or moved while the plan is open, The Plan follows it; if the disk fills up, is taken out or the folder is locked, it tells you and keeps a copy in Backups. Before, auto-save could fail in silence.
