@@ -1,5 +1,41 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.26 — 2026-12-26
+
+- Breakdown Sheets: a click on a category lists its elements on the sheet itself. Type part of a name, tick with a click or Return, and the list stays open from one scene to the next. A half-typed name no longer makes a repeated element.
+  - *Folhas de Decupagem: um clique numa categoria lista os elementos dela na própria folha. Digite parte do nome, marque com um clique ou com Return, e a lista continua aberta de uma cena para outra. Um nome digitado pela metade não cria mais um elemento repetido.*
+  - *Hojas de Desglose: un clic en una categoría lista sus elementos en la propia hoja. Escriba parte del nombre, marque con un clic o con Intro, y la lista sigue abierta de una escena a otra. Un nombre escrito a medias ya no crea un elemento repetido.*
+- Breakdown Sheets: the coloured band is always in view and has arrows for the scene and the day before and after (Previous Shooting Day and Next Shooting Day, also in the Breakdown menu).
+  - *Folhas de Decupagem: a faixa colorida fica sempre à vista e tem setas para a cena e para a diária anterior e seguinte (Diária Anterior e Próxima Diária, também no menu Decupagem).*
+  - *Hojas de Desglose: la banda de color está siempre a la vista y tiene flechas para la escena y la jornada anterior y siguiente (Jornada Anterior y Próxima Jornada, también en el menú Desglose).*
+- Stripboard: double-clicking a strip opens its breakdown sheet, in every way of seeing the board and in the boneyard. The right-click menu has it too, as Open Breakdown Sheet.
+  - *Quadro de Tiras: dois cliques numa tira abrem a folha de decupagem dela, em todas as formas do quadro e no cemitério. O mesmo está no botão direito, em Abrir Folha de Decupagem.*
+  - *Tablero de Tiras: un doble clic en una tira abre su hoja de desglose, en todas las formas del tablero y en el cementerio. También está en el botón derecho, en Abrir Hoja de Desglose.*
+- With a strip layout in use, a click on the strip's text selects the strip too. Before, only a click on its empty space did.
+  - *Com um desenho de tiras em uso, um clique em cima do texto da tira também a seleciona. Antes, só em cima do espaço vazio.*
+  - *Con un diseño de tiras en uso, un clic sobre el texto de la tira también la selecciona. Antes, solo sobre el espacio vacío.*
+- Light Up: the light bulb at the top lights the scenes of a person, an element or a location in full colour while the rest fades: on the board, the calendars, the Day Out of Days, the sheets, the Storyboard and Conflicts, in every window of the plan. Two or more together show only the scenes where they all are, and days with a problem turn red, with the reason.
+  - *Acender: a lâmpada no alto acende as cenas de uma pessoa, de um elemento ou de uma locação, em cor cheia, e o resto desbota: no quadro, nos calendários, no Mapa de Diárias, nas folhas, no Storyboard e em Conflitos, em todas as janelas do plano. Dois ou mais juntos mostram só as cenas em que todos estão, e as diárias com problema ficam em vermelho, com o motivo.*
+  - *Iluminar: la bombilla de arriba ilumina las escenas de una persona, un elemento o una locación a todo color y atenúa el resto: en el tablero, los calendarios, el Plan de Jornadas, las hojas, el Storyboard y Conflictos, en todas las ventanas del plan. Dos o más juntos muestran solo las escenas en las que están todos, y las jornadas con problemas quedan en rojo, con el motivo.*
+- Double-clicking opens things on the other screens too: a day of the Calendar or the Day Out of Days shows that day on the board; a sheet in the list shows its strip; an item in Conflicts, a scene in the Storyboard or in Day Wrap and an image go where they belong.
+  - *Dois cliques também abrem as coisas nas outras telas: um dia do Calendário ou do Mapa de Diárias mostra a diária no quadro; uma folha da lista mostra a tira; um item de Conflitos, uma cena do Storyboard ou do Fim da Diária e uma imagem levam aonde pertencem.*
+  - *El doble clic también abre las cosas en las otras pantallas: un día del Calendario o del Plan de Jornadas muestra la jornada en el tablero; una hoja de la lista muestra su tira; un elemento de Conflictos, una escena del Storyboard o del Fin de Jornada y una imagen llevan a donde pertenecen.*
+- Conflicts: Usually together, one is missing points at the scene that has an element without the one that nearly always comes with it, or that you linked to it. The board scrolls to the strip shown.
+  - *Conflitos: Costuma vir junto e está faltando aponta a cena que tem um elemento sem o que quase sempre vem com ele, ou sem o que você vinculou a ele. O quadro rola até a tira mostrada.*
+  - *Conflictos: Suele venir junto y falta señala la escena que tiene un elemento sin el que casi siempre viene con él, o sin el que usted le vinculó. El tablero se desplaza hasta la tira mostrada.*
+- Reports: Hour by Hour, the day shot by shot, with the preparation between shots and a column to write the real time in. Adjust Times… changes the minutes, and the rest of the day moves with them.
+  - *Relatórios: Hora a Hora, a diária plano a plano, com a preparação entre os planos e uma coluna para anotar o horário real. Ajustar Tempos… muda os minutos, e o resto do dia anda junto.*
+  - *Informes: Hora a Hora, la jornada plano a plano, con la preparación entre los planos y una columna para anotar la hora real. Ajustar Tiempos… cambia los minutos, y el resto del día se mueve con ellos.*
+- A new plan shows its provisional title in the app's language on reports and call sheets. A title you typed always shows as typed, even when it is a word the app translates, such as "Holiday".
+  - *Um plano novo mostra "Filme sem título" nos relatórios e na Ordem do Dia, no idioma do app. Um título digitado aparece sempre como foi escrito, mesmo que seja uma palavra que o app traduz, como "Holiday".*
+  - *Un plan nuevo muestra "Película sin título" en los informes y en el Orden del Día, en el idioma de la app. Un título escrito por usted aparece siempre como lo escribió, aunque sea una palabra que la app traduce, como "Holiday".*
+- Buttons: resting the mouse on a button that has a keyboard shortcut shows it, as in "Save (⌘S)". The screens in the sidebar show theirs too.
+  - *Botões: ao parar o mouse em cima de um botão que tem atalho de teclado, a dica mostra o atalho, como "Salvar (⌘S)". As telas da barra lateral também mostram o seu.*
+  - *Botones: al dejar el ratón sobre un botón que tiene atajo de teclado, la ayuda muestra el atajo, como "Guardar (⌘S)". Las pantallas de la barra lateral también muestran el suyo.*
+- Settings: the Shortcuts tab lists every command of the menus, with or without a shortcut. Change the ones there are, make the ones you miss or take off the ones in your way.
+  - *Ajustes: a aba Atalhos lista todos os comandos dos menus, com ou sem atalho. Mude os que existem, crie os que faltam ou tire os que atrapalham.*
+  - *Ajustes: la pestaña Atajos lista todos los comandos de los menús, con o sin atajo. Cambie los que hay, cree los que le falten o quite los que estorben.*
+
 ## 2026.12.25-2 — 2026-12-25
 
 - Report designs: one left open no longer goes into another plan, or gets lost, when the plan is closed or changed.

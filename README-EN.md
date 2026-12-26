@@ -38,12 +38,13 @@ built from the plan, reports and strip design. It imports scripts (`.fdx`, PDF) 
 - **Three languages, one file:** English, Portuguese and Spanish, with a full manual inside the app. Switch language and the same plan follows.
 - **Private by design:** no account. Your plan stays in a folder on your Mac and only leaves it if you publish a team site, sealed with a password; maps and weather only get the address or the coordinates you give.
 
-**Download:** [version 2026.12.25-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.25-2/the-plan-2026.12.25-2.dmg) · source code beside it, on the
+**Download:** [version 2026.12.26 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.26/the-plan-2026.12.26.dmg) · source code beside it, on the
 [release page](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Install:** open the `.dmg` and drag **The Plan** to **Applications**. The first time, macOS blocks it because the app has
 no paid Apple signature: go to **System Settings → Privacy & Security** and click **Open Anyway**.
-Or, in Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
+macOS may also block the `.dmg` itself, before the app: allow both the same way.
+Or, for the app, in Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
 
 **Updates:** the app looks for a new version once a day and asks before installing (you can turn
 it off in **The Plan → Settings…**).

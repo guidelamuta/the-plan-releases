@@ -38,13 +38,14 @@ montadas a partir do plano, relatórios e o desenho das tiras. Ele importa rotei
 - **Três idiomas, um arquivo:** português, inglês e espanhol, com um manual completo dentro do app. Troque o idioma e o mesmo plano acompanha.
 - **Privado por princípio:** sem conta. O plano fica numa pasta no seu Mac e só sai dele se você publicar um site da equipe, trancado com senha; mapas e clima recebem só o endereço ou as coordenadas que você der.
 
-**Baixar:** [versão 2026.12.25-2 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.25-2/the-plan-2026.12.25-2.dmg) · o código-fonte fica ao lado, na
+**Baixar:** [versão 2026.12.26 (.dmg)](https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.26/the-plan-2026.12.26.dmg) · o código-fonte fica ao lado, na
 [página da versão](https://github.com/guidelamuta/the-plan-releases/releases/latest).
 
 **Instalar:** abra o `.dmg` e
 arraste o **The Plan** para **Applications**. Na primeira vez o macOS bloqueia, porque o app não tem
 assinatura paga da Apple: vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em
-**Abrir Mesmo Assim**. Ou, no Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
+**Abrir Mesmo Assim**. O macOS pode bloquear também o `.dmg`, antes do app: libere os dois do mesmo jeito.
+Ou, para o app, no Terminal: `xattr -dr com.apple.quarantine "/Applications/The Plan.app"`.
 
 **Atualizações:** o app procura uma versão nova uma vez por dia e pergunta antes de instalar (dá
 para desligar em **O Plano → Ajustes…**).
