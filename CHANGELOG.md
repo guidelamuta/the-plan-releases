@@ -1,5 +1,41 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.25-2 — 2026-12-25
+
+- Report designs: one left open no longer goes into another plan, or gets lost, when the plan is closed or changed.
+  - *Desenhos de relatório: um deixado aberto não vai mais para outro plano, nem se perde, quando o plano é fechado ou trocado.*
+  - *Diseños de informe: uno que quedó abierto ya no va a otro plan, ni se pierde, cuando el plan se cierra o se cambia.*
+- Drawings: a frame finished after you leave the Breakdown is kept.
+  - *Desenhos: um quadro que termina depois de você sair da Análise é guardado.*
+  - *Dibujos: un cuadro que termina después de salir del Desglose se guarda.*
+- Your dictionary: words learned while Settings is open are kept, and a dictionary that can't be read is set aside instead of written over.
+  - *Seu dicionário: as palavras aprendidas com as Configurações abertas são mantidas, e um dicionário que não dá para ler é posto de lado em vez de ser substituído.*
+  - *Tu diccionario: las palabras aprendidas con los Ajustes abiertos se conservan, y un diccionario que no se puede leer se aparta en vez de sobrescribirse.*
+- Merging elements keeps the contact and the call times; renaming a location, set, sequence, script day or unit updates its breakdown sheets.
+  - *Juntar elementos mantém o contato e os horários de chamada; renomear uma locação, set, sequência, dia do roteiro ou unidade atualiza as folhas de análise.*
+  - *Unir elementos conserva el contacto y los horarios de llamado; renombrar una locación, set, secuencia, día de guion o unidad actualiza sus hojas de desglose.*
+- Script from PDF: a number at the end of a heading ("DAY 2") is no longer taken as the scene number. Script revisions: synopsis and script day tags are no longer added as elements.
+  - *Roteiro em PDF: um número no fim do cabeçalho ("DIA 2") não é mais tomado como número da cena. Revisões de roteiro: marcações de sinopse e dia do roteiro não viram mais elementos.*
+  - *Guion en PDF: un número al final del encabezado ("DÍA 2") ya no se toma como número de escena. Revisiones de guion: las marcas de sinopsis y día de guion ya no se vuelven elementos.*
+- Build Plan: a day with a locked strip keeps to the day's limit.
+  - *Montar Plano: uma diária com tira travada respeita o limite do dia.*
+  - *Armar Plan: una jornada con una tira bloqueada respeta el límite del día.*
+- What Changed: a sheet taken out is no longer mixed up with the one that took its number.
+  - *O que Mudou: uma folha retirada não se confunde mais com a que ficou com o número dela.*
+  - *Qué Cambió: una hoja quitada ya no se confunde con la que tomó su número.*
+- Team site: tonight's call sheet stays up until its wrap, a site deleted in Cloudflare can be sent again, and PDFs with accents or symbols in the name open without a signal.
+  - *Site da equipe: a ordem do dia desta noite fica até o fim da filmagem, um site apagado no Cloudflare pode ser enviado de novo, e PDFs com acentos ou símbolos no nome abrem sem sinal.*
+  - *Sitio del equipo: la orden del día de esta noche se queda hasta el final del rodaje, un sitio borrado en Cloudflare se puede enviar de nuevo, y los PDF con acentos o símbolos en el nombre se abren sin señal.*
+- Projects: a sync service's conflicted copy opens as itself, and cancelling Revert keeps your changes marked as unsaved.
+  - *Projetos: a cópia em conflito de um serviço de sincronização abre como ela mesma, e cancelar Reverter mantém as alterações marcadas como não salvas.*
+  - *Proyectos: la copia en conflicto de un servicio de sincronización se abre como ella misma, y cancelar Revertir mantiene los cambios marcados como sin guardar.*
+- Reports: each record on a new page works by day and by category, page breaks by shooting day too, and sheets such as "12A" show their own number.
+  - *Relatórios: cada registro numa página nova funciona por dia e por categoria, a quebra por diária também, e folhas como "12A" mostram o próprio número.*
+  - *Informes: cada registro en una página nueva funciona por día y por categoría, el salto por jornada también, y las hojas como "12A" muestran su propio número.*
+- Calls before midnight show the right time.
+  - *Chamadas antes da meia-noite mostram a hora certa.*
+  - *Los llamados antes de medianoche muestran la hora correcta.*
+
 ## 2026.12.25 — 2026-12-25
 
 - Plan ▸ Rain Plan B…: for each day with exteriors, the interiors it could change over with, and what each change does to the cast days paid, the company moves and the conflicts.
