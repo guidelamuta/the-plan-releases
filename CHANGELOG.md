@@ -1,5 +1,26 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.27 — 2026-12-27
+
+- Go to Anything… (⌘K, in the Edit menu): type a scene number, "day 6", the name of someone in the cast, a screen or a command such as "print" and press Return.
+  - *Ir para Qualquer Coisa… (⌘K, no menu Editar): digite o número de uma cena, "diária 6", o nome de alguém do elenco, uma tela ou um comando como "imprimir" e aperte Return.*
+  - *Ir a Cualquier Cosa… (⌘K, en el menú Editar): escriba el número de una escena, "jornada 6", el nombre de alguien del reparto, una pantalla o un comando como "imprimir" y pulse Return.*
+- Stripboard: right-click a strip, or several selected, for Send to Day. It works in the boneyard too, and is in the Plan ▸ Strips menu, where it can be given a shortcut.
+  - *Quadro de Tiras: o botão direito numa tira, ou em várias selecionadas, tem Mandar para a Diária. Vale também no cemitério, e no menu Plano ▸ Tiras, onde pode ganhar um atalho.*
+  - *Tablero de Tiras: el clic derecho en una tira, o en varias seleccionadas, tiene Enviar a la Jornada. Vale también en el cementerio, y en el menú Plan ▸ Tiras, donde puede recibir un atajo.*
+- Stripboard: right-click a day break to change the whole day over with another (Change Over with) or take it somewhere else (Move the Day to).
+  - *Quadro de Tiras: o botão direito numa quebra de diária troca a diária inteira com outra (Trocar com) ou a leva para outro lugar (Levar a Diária para).*
+  - *Tablero de Tiras: el clic derecho en un corte de jornada intercambia la jornada entera con otra (Intercambiar con) o la lleva a otro lugar (Llevar la Jornada a).*
+- After a move on the board, a line says at once what changed: pages and time of the days, paid days of the cast and conflicts, with Undo beside them. Turn it off in Settings ▸ General if you prefer.
+  - *Depois de mover no quadro, uma linha diz na hora o que mudou: páginas e tempo das diárias, diárias pagas do elenco e conflitos, com Desfazer ao lado. Desligue em Ajustes ▸ Geral, se preferir.*
+  - *Después de mover en el tablero, una línea dice al momento qué cambió: páginas y tiempo de las jornadas, jornadas pagadas del reparto y conflictos, con Deshacer al lado. Desactívela en Ajustes ▸ General si lo prefiere.*
+- Change Several Scenes…: set, location, day or night, time and elements in many scenes at once, in a single Undo step.
+  - *Mudar Várias Cenas…: cenário, locação, dia ou noite, tempo e elementos em muitas cenas de uma vez, num só passo de Desfazer.*
+  - *Cambiar Varias Escenas…: decorado, locación, día o noche, tiempo y elementos en muchas escenas de una vez, en un solo paso de Deshacer.*
+- Breakdown Sheets: Same Elements as Scene… brings the elements of another scene, those of the same set first.
+  - *Folhas de Decupagem: Mesmos Elementos da Cena… traz os elementos de outra cena, com os do mesmo cenário primeiro.*
+  - *Hojas de Desglose: Mismos Elementos que la Escena… trae los elementos de otra escena, con los del mismo decorado primero.*
+
 ## 2026.12.26 — 2026-12-26
 
 - Breakdown Sheets: a click on a category lists its elements on the sheet itself. Type part of a name, tick with a click or Return, and the list stays open from one scene to the next. A half-typed name no longer makes a repeated element.
