@@ -4,40 +4,64 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.27</title>
-      <pubDate>Sun, 27 Dec 2026 17:47:03 +0000</pubDate>
-      <sparkle:version>2026.12.27</sparkle:version>
-      <sparkle:shortVersionString>2026.12.27</sparkle:shortVersionString>
+      <title>The Plan 2026.12.28</title>
+      <pubDate>Mon, 28 Dec 2026 00:22:51 +0000</pubDate>
+      <sparkle:version>2026.12.28</sparkle:version>
+      <sparkle:shortVersionString>2026.12.28</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Go to Anything… (⌘K, in the Edit menu): type a scene number, &quot;day 6&quot;, the name of someone in the cast, a screen or a command such as &quot;print&quot; and press Return.</li>
-<li>Stripboard: right-click a strip, or several selected, for Send to Day. It works in the boneyard too, and is in the Plan ▸ Strips menu, where it can be given a shortcut.</li>
-<li>Stripboard: right-click a day break to change the whole day over with another (Change Over with) or take it somewhere else (Move the Day to).</li>
-<li>After a move on the board, a line says at once what changed: pages and time of the days, paid days of the cast and conflicts, with Undo beside them. Turn it off in Settings ▸ General if you prefer.</li>
-<li>Change Several Scenes…: set, location, day or night, time and elements in many scenes at once, in a single Undo step.</li>
-<li>Breakdown Sheets: Same Elements as Scene… brings the elements of another scene, those of the same set first.</li>
+<li>Script breakdown: the dictionary gained more than 15,000 words, by language and by world (farm, hospital, kitchen, police, period, sea, party, school). A word counts in the script&#x27;s language: &quot;cascos&quot; are hooves in Portuguese and helmets in Spanish.</li>
+<li>What a comparison or a way of speaking names no longer comes in as an element (&quot;like a flock of birds&quot;, &quot;shakes his head&quot;).</li>
+<li>What the scene asks for: the review suggests what the script doesn&#x27;t say, such as costume doubles in the rain, an armourer when there is a gun and a chaperone when there is a child. It always comes as an unticked doubt, with the sentence beside it.</li>
+<li>A doubt of this kind stops coming only after being left unticked in three reviews.</li>
+<li>The review learns what you usually put on the sheets: what you nearly always untick starts coming as a doubt, and a doubt you usually tick comes ticked.</li>
+<li>Learn from a Breakdown reads the breakdown&#x27;s script too, and so learns what was left out.</li>
+<li>The doubts come in three blocks that open and close: In the script&#x27;s text, What the scene asks for and Carried from another scene, those you tick most often on top.</li>
+<li>What dresses a set comes again, as a doubt, in the other scenes of the same set.</li>
+<li>A documentary script with its scenes as numbered titles (&quot;3. THE ARRIVAL&quot;), in an .fdx, comes in scene by scene.</li>
+<li>Stripboard: the end of each shooting day shows whether there is a red flag on that day, on the strips and in the calendar. The mark turns red, with a triangle, when someone with a red flag works that day. One click opens the list.</li>
+<li>Build Plan no longer freezes on a plan with hundreds of red flags, and its window offers the current plan&#x27;s average of pages a day.</li>
+<li>Conflicts: the findings name the scene beside the sheet, and minors in night scenes come together, one line a person.</li>
+<li>Day Out of Days: Whole Cast puts on one page everyone spread over more than one cast category.</li>
+<li>Links of a .msd in which an element has more than one anchor stay whole when saved.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Ir para Qualquer Coisa… (⌘K, no menu Editar): digite o número de uma cena, &quot;diária 6&quot;, o nome de alguém do elenco, uma tela ou um comando como &quot;imprimir&quot; e aperte Return.</li>
-<li>Quadro de Tiras: o botão direito numa tira, ou em várias selecionadas, tem Mandar para a Diária. Vale também no cemitério, e no menu Plano ▸ Tiras, onde pode ganhar um atalho.</li>
-<li>Quadro de Tiras: o botão direito numa quebra de diária troca a diária inteira com outra (Trocar com) ou a leva para outro lugar (Levar a Diária para).</li>
-<li>Depois de mover no quadro, uma linha diz na hora o que mudou: páginas e tempo das diárias, diárias pagas do elenco e conflitos, com Desfazer ao lado. Desligue em Ajustes ▸ Geral, se preferir.</li>
-<li>Mudar Várias Cenas…: cenário, locação, dia ou noite, tempo e elementos em muitas cenas de uma vez, num só passo de Desfazer.</li>
-<li>Folhas de Decupagem: Mesmos Elementos da Cena… traz os elementos de outra cena, com os do mesmo cenário primeiro.</li>
+<li>Decupagem do roteiro: o dicionário ganhou mais de 15.000 palavras, separadas por língua e por universo (fazenda, hospital, cozinha, polícia, época, mar, festa, escola). Uma palavra vale na língua do roteiro: &quot;cascos&quot; é de cavalo em português e capacete em espanhol.</li>
+<li>O que uma comparação ou um jeito de falar cita não entra mais como elemento (&quot;como um bando de pássaros&quot;, &quot;balança a cabeça&quot;).</li>
+<li>O que a cena pede: a revisão sugere o que o roteiro não diz, como figurino duplicado na chuva, armeiro quando há arma e acompanhante quando há criança. Vem sempre como dúvida desmarcada, com a frase ao lado.</li>
+<li>Uma dúvida dessas só para de aparecer depois de ficar desmarcada em três revisões.</li>
+<li>A revisão aprende o que você costuma levar para as folhas: o que você quase sempre desmarca passa a vir como dúvida, e a dúvida que você costuma marcar já vem marcada.</li>
+<li>Aprender com uma Decupagem lê também o roteiro da decupagem, e assim aprende o que ficou de fora.</li>
+<li>As dúvidas vêm em três blocos que abrem e fecham: No texto do roteiro, O que a cena pede e Trazidas de outra cena, com as que você mais costuma marcar no alto.</li>
+<li>O que decora um cenário volta, como dúvida, nas outras cenas do mesmo cenário.</li>
+<li>Um roteiro de documentário com as cenas em títulos numerados (&quot;3. A CHEGADA&quot;), num .fdx, entra cena por cena.</li>
+<li>Quadro de Tiras: o fim de cada diária mostra se há alerta naquele dia, nas tiras e no calendário. A marca fica vermelha, com um triângulo, quando alguém com alerta filma no dia. Um clique abre a lista.</li>
+<li>Montar Plano não trava mais num plano com centenas de alertas, e a janela oferece a média de páginas por diária do plano atual.</li>
+<li>Conflitos: os avisos dizem a cena junto da folha, e os menores em cenas noturnas vêm juntos numa linha por pessoa.</li>
+<li>Mapa de Diárias: Todo o Elenco junta numa página só quem está em mais de uma categoria de elenco.</li>
+<li>Vínculos de um .msd em que um elemento tem mais de uma âncora ficam inteiros ao salvar.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Ir a Cualquier Cosa… (⌘K, en el menú Editar): escriba el número de una escena, &quot;jornada 6&quot;, el nombre de alguien del reparto, una pantalla o un comando como &quot;imprimir&quot; y pulse Return.</li>
-<li>Tablero de Tiras: el clic derecho en una tira, o en varias seleccionadas, tiene Enviar a la Jornada. Vale también en el cementerio, y en el menú Plan ▸ Tiras, donde puede recibir un atajo.</li>
-<li>Tablero de Tiras: el clic derecho en un corte de jornada intercambia la jornada entera con otra (Intercambiar con) o la lleva a otro lugar (Llevar la Jornada a).</li>
-<li>Después de mover en el tablero, una línea dice al momento qué cambió: páginas y tiempo de las jornadas, jornadas pagadas del reparto y conflictos, con Deshacer al lado. Desactívela en Ajustes ▸ General si lo prefiere.</li>
-<li>Cambiar Varias Escenas…: decorado, locación, día o noche, tiempo y elementos en muchas escenas de una vez, en un solo paso de Deshacer.</li>
-<li>Hojas de Desglose: Mismos Elementos que la Escena… trae los elementos de otra escena, con los del mismo decorado primero.</li>
+<li>Desglose del guion: el diccionario ganó más de 15.000 palabras, por idioma y por universo (granja, hospital, cocina, policía, época, mar, fiesta, escuela). Una palabra vale en el idioma del guion: &quot;cascos&quot; son de caballo en portugués y de obrero en español.</li>
+<li>Lo que nombra una comparación o una forma de hablar ya no entra como elemento (&quot;como una bandada de pájaros&quot;, &quot;niega con la cabeza&quot;).</li>
+<li>Lo que la escena pide: la revisión sugiere lo que el guion no dice, como vestuario duplicado bajo la lluvia, armero cuando hay un arma y acompañante cuando hay un niño. Llega siempre como duda sin marcar, con la frase al lado.</li>
+<li>Una duda de este tipo deja de aparecer solo después de quedar sin marcar en tres revisiones.</li>
+<li>La revisión aprende lo que usted suele llevar a las hojas: lo que casi siempre desmarca pasa a llegar como duda, y la duda que suele marcar ya llega marcada.</li>
+<li>Aprender de un desglose lee también el guion del desglose, y así aprende lo que quedó fuera.</li>
+<li>Las dudas llegan en tres bloques que se abren y se cierran: En el texto del guion, Lo que la escena pide y Traídas de otra escena, con las que usted más suele marcar arriba.</li>
+<li>Lo que decora un decorado vuelve, como duda, en las otras escenas del mismo decorado.</li>
+<li>Un guion de documental con las escenas en títulos numerados (&quot;3. LA LLEGADA&quot;), en un .fdx, entra escena por escena.</li>
+<li>Tablero de Tiras: el fin de cada jornada muestra si hay una alerta ese día, en las tiras y en el calendario. La marca se pone roja, con un triángulo, cuando alguien con alerta rueda ese día. Un clic abre la lista.</li>
+<li>Armar Plan ya no se bloquea en un plan con cientos de alertas, y la ventana ofrece el promedio de páginas por jornada del plan actual.</li>
+<li>Conflictos: los avisos dicen la escena junto a la hoja, y los menores en escenas nocturnas vienen juntos, una línea por persona.</li>
+<li>Plan de Jornadas: Todo el Reparto reúne en una sola página a quienes están en más de una categoría de reparto.</li>
+<li>Los vínculos de un .msd en los que un elemento tiene más de un ancla quedan enteros al guardar.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.27/the-plan-2026.12.27.dmg" length="34409638" type="application/octet-stream"
-                 sparkle:edSignature="tj7fxltgKR3MIoBBim5W0Ns6SvhlkoeVzzA1OuPFHkHvZlgOe88YCAXvwrJUiAYN5U7wd0M/jXAtDznmmHpmDw=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.28/the-plan-2026.12.28.dmg" length="34753092" type="application/octet-stream"
+                 sparkle:edSignature="FWHmFSQNQRsFIHnW7ZlBahOnH+LAdwixgUafLX/okdIXvUwp2IWfxDx1CiA0lPPyphKmb+E1SCJWGXrT+8qEDw=="/>
     </item>
   </channel>
 </rss>

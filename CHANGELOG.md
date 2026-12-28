@@ -1,5 +1,50 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.28 — 2026-12-27
+
+- Script breakdown: the dictionary gained more than 15,000 words, by language and by world (farm, hospital, kitchen, police, period, sea, party, school). A word counts in the script's language: "cascos" are hooves in Portuguese and helmets in Spanish.
+  - *Decupagem do roteiro: o dicionário ganhou mais de 15.000 palavras, separadas por língua e por universo (fazenda, hospital, cozinha, polícia, época, mar, festa, escola). Uma palavra vale na língua do roteiro: "cascos" é de cavalo em português e capacete em espanhol.*
+  - *Desglose del guion: el diccionario ganó más de 15.000 palabras, por idioma y por universo (granja, hospital, cocina, policía, época, mar, fiesta, escuela). Una palabra vale en el idioma del guion: "cascos" son de caballo en portugués y de obrero en español.*
+- What a comparison or a way of speaking names no longer comes in as an element ("like a flock of birds", "shakes his head").
+  - *O que uma comparação ou um jeito de falar cita não entra mais como elemento ("como um bando de pássaros", "balança a cabeça").*
+  - *Lo que nombra una comparación o una forma de hablar ya no entra como elemento ("como una bandada de pájaros", "niega con la cabeza").*
+- What the scene asks for: the review suggests what the script doesn't say, such as costume doubles in the rain, an armourer when there is a gun and a chaperone when there is a child. It always comes as an unticked doubt, with the sentence beside it.
+  - *O que a cena pede: a revisão sugere o que o roteiro não diz, como figurino duplicado na chuva, armeiro quando há arma e acompanhante quando há criança. Vem sempre como dúvida desmarcada, com a frase ao lado.*
+  - *Lo que la escena pide: la revisión sugiere lo que el guion no dice, como vestuario duplicado bajo la lluvia, armero cuando hay un arma y acompañante cuando hay un niño. Llega siempre como duda sin marcar, con la frase al lado.*
+- A doubt of this kind stops coming only after being left unticked in three reviews.
+  - *Uma dúvida dessas só para de aparecer depois de ficar desmarcada em três revisões.*
+  - *Una duda de este tipo deja de aparecer solo después de quedar sin marcar en tres revisiones.*
+- The review learns what you usually put on the sheets: what you nearly always untick starts coming as a doubt, and a doubt you usually tick comes ticked.
+  - *A revisão aprende o que você costuma levar para as folhas: o que você quase sempre desmarca passa a vir como dúvida, e a dúvida que você costuma marcar já vem marcada.*
+  - *La revisión aprende lo que usted suele llevar a las hojas: lo que casi siempre desmarca pasa a llegar como duda, y la duda que suele marcar ya llega marcada.*
+- Learn from a Breakdown reads the breakdown's script too, and so learns what was left out.
+  - *Aprender com uma Decupagem lê também o roteiro da decupagem, e assim aprende o que ficou de fora.*
+  - *Aprender de un desglose lee también el guion del desglose, y así aprende lo que quedó fuera.*
+- The doubts come in three blocks that open and close: In the script's text, What the scene asks for and Carried from another scene, those you tick most often on top.
+  - *As dúvidas vêm em três blocos que abrem e fecham: No texto do roteiro, O que a cena pede e Trazidas de outra cena, com as que você mais costuma marcar no alto.*
+  - *Las dudas llegan en tres bloques que se abren y se cierran: En el texto del guion, Lo que la escena pide y Traídas de otra escena, con las que usted más suele marcar arriba.*
+- What dresses a set comes again, as a doubt, in the other scenes of the same set.
+  - *O que decora um cenário volta, como dúvida, nas outras cenas do mesmo cenário.*
+  - *Lo que decora un decorado vuelve, como duda, en las otras escenas del mismo decorado.*
+- A documentary script with its scenes as numbered titles ("3. THE ARRIVAL"), in an .fdx, comes in scene by scene.
+  - *Um roteiro de documentário com as cenas em títulos numerados ("3. A CHEGADA"), num .fdx, entra cena por cena.*
+  - *Un guion de documental con las escenas en títulos numerados ("3. LA LLEGADA"), en un .fdx, entra escena por escena.*
+- Stripboard: the end of each shooting day shows whether there is a red flag on that day, on the strips and in the calendar. The mark turns red, with a triangle, when someone with a red flag works that day. One click opens the list.
+  - *Quadro de Tiras: o fim de cada diária mostra se há alerta naquele dia, nas tiras e no calendário. A marca fica vermelha, com um triângulo, quando alguém com alerta filma no dia. Um clique abre a lista.*
+  - *Tablero de Tiras: el fin de cada jornada muestra si hay una alerta ese día, en las tiras y en el calendario. La marca se pone roja, con un triángulo, cuando alguien con alerta rueda ese día. Un clic abre la lista.*
+- Build Plan no longer freezes on a plan with hundreds of red flags, and its window offers the current plan's average of pages a day.
+  - *Montar Plano não trava mais num plano com centenas de alertas, e a janela oferece a média de páginas por diária do plano atual.*
+  - *Armar Plan ya no se bloquea en un plan con cientos de alertas, y la ventana ofrece el promedio de páginas por jornada del plan actual.*
+- Conflicts: the findings name the scene beside the sheet, and minors in night scenes come together, one line a person.
+  - *Conflitos: os avisos dizem a cena junto da folha, e os menores em cenas noturnas vêm juntos numa linha por pessoa.*
+  - *Conflictos: los avisos dicen la escena junto a la hoja, y los menores en escenas nocturnas vienen juntos, una línea por persona.*
+- Day Out of Days: Whole Cast puts on one page everyone spread over more than one cast category.
+  - *Mapa de Diárias: Todo o Elenco junta numa página só quem está em mais de uma categoria de elenco.*
+  - *Plan de Jornadas: Todo el Reparto reúne en una sola página a quienes están en más de una categoría de reparto.*
+- Links of a .msd in which an element has more than one anchor stay whole when saved.
+  - *Vínculos de um .msd em que um elemento tem mais de uma âncora ficam inteiros ao salvar.*
+  - *Los vínculos de un .msd en los que un elemento tiene más de un ancla quedan enteros al guardar.*
+
 ## 2026.12.27 — 2026-12-27
 
 - Go to Anything… (⌘K, in the Edit menu): type a scene number, "day 6", the name of someone in the cast, a screen or a command such as "print" and press Return.
