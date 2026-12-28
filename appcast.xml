@@ -4,64 +4,106 @@
     <title>The Plan</title>
     <language>en</language>
     <item>
-      <title>The Plan 2026.12.28</title>
-      <pubDate>Mon, 28 Dec 2026 00:22:51 +0000</pubDate>
-      <sparkle:version>2026.12.28</sparkle:version>
-      <sparkle:shortVersionString>2026.12.28</sparkle:shortVersionString>
+      <title>The Plan 2026.12.28-2</title>
+      <pubDate>Mon, 28 Dec 2026 20:33:50 +0000</pubDate>
+      <sparkle:version>2026.12.28.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.28-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Script breakdown: the dictionary gained more than 15,000 words, by language and by world (farm, hospital, kitchen, police, period, sea, party, school). A word counts in the script&#x27;s language: &quot;cascos&quot; are hooves in Portuguese and helmets in Spanish.</li>
-<li>What a comparison or a way of speaking names no longer comes in as an element (&quot;like a flock of birds&quot;, &quot;shakes his head&quot;).</li>
-<li>What the scene asks for: the review suggests what the script doesn&#x27;t say, such as costume doubles in the rain, an armourer when there is a gun and a chaperone when there is a child. It always comes as an unticked doubt, with the sentence beside it.</li>
-<li>A doubt of this kind stops coming only after being left unticked in three reviews.</li>
-<li>The review learns what you usually put on the sheets: what you nearly always untick starts coming as a doubt, and a doubt you usually tick comes ticked.</li>
-<li>Learn from a Breakdown reads the breakdown&#x27;s script too, and so learns what was left out.</li>
-<li>The doubts come in three blocks that open and close: In the script&#x27;s text, What the scene asks for and Carried from another scene, those you tick most often on top.</li>
-<li>What dresses a set comes again, as a doubt, in the other scenes of the same set.</li>
-<li>A documentary script with its scenes as numbered titles (&quot;3. THE ARRIVAL&quot;), in an .fdx, comes in scene by scene.</li>
-<li>Stripboard: the end of each shooting day shows whether there is a red flag on that day, on the strips and in the calendar. The mark turns red, with a triangle, when someone with a red flag works that day. One click opens the list.</li>
-<li>Build Plan no longer freezes on a plan with hundreds of red flags, and its window offers the current plan&#x27;s average of pages a day.</li>
-<li>Conflicts: the findings name the scene beside the sheet, and minors in night scenes come together, one line a person.</li>
-<li>Day Out of Days: Whole Cast puts on one page everyone spread over more than one cast category.</li>
-<li>Links of a .msd in which an element has more than one anchor stay whole when saved.</li>
+<li>Publishing: the plan kept in Archive/ no longer holds contacts, phones, rates or call sheets. If you have already published to a shared folder, delete the schedule.json files of the older versions.</li>
+<li>The review understands better what each word means in its sentence: a verb (&quot;she scrolls through the log&quot;), a drawing (&quot;a tattoo of a swallow&quot;) or a character&#x27;s trade no longer become elements. Fewer wrong suggestions come, and more of the right ones are already ticked.</li>
+<li>Suggestions that stopped coming, after being left unticked in three reviews, are listed in Settings ▸ Dictionary, where a click brings one back.</li>
+<li>Goes with…: in the review, say once that something goes with a character or stays on a set, and it goes on every scene of theirs, or only from the first one on. What goes with a character is linked to them, and follows onto the sheets you make later.</li>
+<li>Add an Element…: in the review, type what the script doesn&#x27;t say (a medal the character always wears) and choose whose it is, or which set&#x27;s.</li>
+<li>Scanned scripts: when the Mac refuses a page, The Plan tries another way by itself, and no longer waits without end. If some are still missing, it says which and offers Read Them Again, without reading the others again.</li>
+<li>Script marks (LETTERING, REENACTMENT, ARCHIVE, PAUSE) no longer become characters, and a line by &quot;RUI AND/OR ANA&quot; belongs to each of them.</li>
+<li>Music cues go under Music, and sound cues (&quot;sound of footsteps&quot;) under Sound, as a doubt.</li>
+<li>Someone named who never speaks can go from Cast to Background with one click.</li>
+<li>In the review, a phone that rings, music played in the scene and effects told by the action come already ticked. What falls or is pushed (a leak, a cart) no longer becomes a fall or a fight.</li>
+<li>Printouts: scenes, rows and frames are no longer cut at page breaks, on the call sheet and in the reports.</li>
+<li>Call sheet: the version number only goes up when something changes after it was issued, and is the same in the PDF, the message and the site. What you hide on it is hidden from the crew&#x27;s page too.</li>
+<li>Two stripboards with different calendars each keep their own when you switch between them.</li>
+<li>Undo no longer clears the maps or the forecast already fetched.</li>
+<li>Banners: a double-click opens the text on the vertical board and in the strip layouts too, and their text shows in dark mode. The draft of Build Plan keeps the banners of locked days.</li>
+<li>With another plan open beside for reference, Undo and the other menus act on the window in front, never on your plan by mistake.</li>
+<li>Change Several Scenes… is no longer undone by the sheet that was open.</li>
+<li>Renaming a location takes its address, notes, map and dates along. Find and Replace follows the same naming rules, and doesn&#x27;t make two elements alike.</li>
+<li>An element&#x27;s name you were typing is kept when you leave the field.</li>
+<li>Saving: an automatic save that fails again and again no longer pushes out the good backups, and Save As… asks before replacing a project someone has open.</li>
+<li>Storyboard: when you leave the screen, drawing the missing frames pauses and goes on when you come back, and frames to choose from aren&#x27;t lost. Cancel really cancels, and one shot&#x27;s words no longer go into another.</li>
+<li>Deleting a shot with a frame or text asks first. With many characters, the looks window scrolls.</li>
+<li>Conflicts: rain follows the same rule as the calendar, and short rest counts the crew call typed for a night day.</li>
+<li>Call sheet: when shooting days change date, The Plan asks whether their times, notes and issued versions go along: Take Along or Leave on the Old Date.</li>
+<li>Spreadsheets: page counts such as 3/8 are written &quot;0 3/8&quot;, so Excel no longer turns them into dates.</li>
+<li>Script review: the red button, Cancel and Esc ask first when you have changed something in it.</li>
+<li>Stripboard: in the calendar view too, two clicks on a banner, or a right-click, open its text.</li>
+<li>A new plan suggests its file name in the app&#x27;s language.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Decupagem do roteiro: o dicionário ganhou mais de 15.000 palavras, separadas por língua e por universo (fazenda, hospital, cozinha, polícia, época, mar, festa, escola). Uma palavra vale na língua do roteiro: &quot;cascos&quot; é de cavalo em português e capacete em espanhol.</li>
-<li>O que uma comparação ou um jeito de falar cita não entra mais como elemento (&quot;como um bando de pássaros&quot;, &quot;balança a cabeça&quot;).</li>
-<li>O que a cena pede: a revisão sugere o que o roteiro não diz, como figurino duplicado na chuva, armeiro quando há arma e acompanhante quando há criança. Vem sempre como dúvida desmarcada, com a frase ao lado.</li>
-<li>Uma dúvida dessas só para de aparecer depois de ficar desmarcada em três revisões.</li>
-<li>A revisão aprende o que você costuma levar para as folhas: o que você quase sempre desmarca passa a vir como dúvida, e a dúvida que você costuma marcar já vem marcada.</li>
-<li>Aprender com uma Decupagem lê também o roteiro da decupagem, e assim aprende o que ficou de fora.</li>
-<li>As dúvidas vêm em três blocos que abrem e fecham: No texto do roteiro, O que a cena pede e Trazidas de outra cena, com as que você mais costuma marcar no alto.</li>
-<li>O que decora um cenário volta, como dúvida, nas outras cenas do mesmo cenário.</li>
-<li>Um roteiro de documentário com as cenas em títulos numerados (&quot;3. A CHEGADA&quot;), num .fdx, entra cena por cena.</li>
-<li>Quadro de Tiras: o fim de cada diária mostra se há alerta naquele dia, nas tiras e no calendário. A marca fica vermelha, com um triângulo, quando alguém com alerta filma no dia. Um clique abre a lista.</li>
-<li>Montar Plano não trava mais num plano com centenas de alertas, e a janela oferece a média de páginas por diária do plano atual.</li>
-<li>Conflitos: os avisos dizem a cena junto da folha, e os menores em cenas noturnas vêm juntos numa linha por pessoa.</li>
-<li>Mapa de Diárias: Todo o Elenco junta numa página só quem está em mais de uma categoria de elenco.</li>
-<li>Vínculos de um .msd em que um elemento tem mais de uma âncora ficam inteiros ao salvar.</li>
+<li>Publicar: o plano guardado em Archive/ não leva mais contatos, telefones, cachês nem ordens do dia. Se você já publicou numa pasta compartilhada, apague os arquivos schedule.json das versões antigas.</li>
+<li>A revisão entende melhor o sentido de cada palavra na frase: um verbo (&quot;ela guarda a carta&quot;), um desenho (&quot;a tatuagem de uma andorinha&quot;) ou a profissão de um personagem não viram mais elementos. Vêm menos sugestões erradas, e mais das certas já marcadas.</li>
+<li>As sugestões que pararam de aparecer, depois de desmarcadas em três revisões, ficam listadas em Ajustes ▸ Dicionário, onde um clique traz uma de volta.</li>
+<li>Acompanha…: na revisão, diga uma vez que algo acompanha um personagem ou fica num cenário, e entra em todas as cenas dele, ou só da primeira em diante. O que acompanha o personagem fica vinculado a ele, e vai junto nas folhas que você fizer depois.</li>
+<li>Acrescentar Elemento…: na revisão, digite o que o roteiro não diz (uma medalha que o personagem sempre usa) e escolha de quem ou de qual cenário é.</li>
+<li>Roteiro escaneado: quando o Mac recusa uma página, O Plano tenta de outro jeito sozinho e não fica mais esperando sem fim. Se ainda faltar alguma, ele diz quais são e oferece Ler Essas Páginas de Novo, sem reler as outras.</li>
+<li>Marcas do roteiro (LETTERING, ENCENAÇÃO, ARQUIVO, PAUSA) não viram mais personagens, e uma fala de &quot;RUI E/OU ANA&quot; é de cada um dos dois.</li>
+<li>As indicações de trilha entram em Música, e as de som (&quot;som de passos&quot;) em Som, como dúvida.</li>
+<li>Quem é citado mas nunca fala pode passar de Elenco para Figuração com um clique.</li>
+<li>Na revisão, telefone que toca, música tocada em cena e efeitos ditos pela ação já vêm marcados. O que cai ou é empurrado (uma goteira, um carrinho) não vira mais queda nem luta.</li>
+<li>Impressos: cenas, linhas e quadros não são mais cortados na quebra de página, na ordem do dia e nos relatórios.</li>
+<li>Ordem do dia: o número da versão só sobe quando algo muda depois de emitida, e é o mesmo no PDF, na mensagem e no site. O que você esconde nela também some da página da equipe.</li>
+<li>Dois quadros com calendários diferentes ficam cada um com o seu ao trocar de quadro.</li>
+<li>Desfazer não apaga mais os mapas nem a previsão do tempo já buscados.</li>
+<li>Faixas: dois cliques abrem o texto também no quadro vertical e nos desenhos de tira, e o texto delas aparece no modo escuro. O rascunho de Montar Plano guarda as faixas das diárias fixadas.</li>
+<li>Com um plano de consulta aberto ao lado, Desfazer e os outros menus agem na janela da frente, nunca no seu plano por engano.</li>
+<li>Mudar Várias Cenas… não é mais desfeito pela folha que estava aberta.</li>
+<li>Renomear uma locação leva junto o endereço, as notas, o mapa e as datas dela. Localizar e Substituir segue as mesmas regras de nome, e não cria dois elementos iguais.</li>
+<li>O nome de um elemento que você estava digitando fica guardado ao sair do campo.</li>
+<li>Salvar: um salvamento automático que falha várias vezes não apaga mais as cópias boas, e Salvar Como… pergunta antes de substituir um projeto que alguém tem aberto.</li>
+<li>Storyboard: ao sair da tela, o desenho dos quadros que faltam fica em pausa e continua na volta, e os quadros para escolher não se perdem. Cancelar cancela mesmo, e a descrição de um plano não vai mais para outro.</li>
+<li>Apagar um plano com quadro ou texto pergunta antes. Com muitos personagens, a janela das aparências rola.</li>
+<li>Conflitos: a chuva segue a mesma regra do calendário, e o descanso curto conta o horário digitado para uma diária noturna.</li>
+<li>Ordem do dia: quando as diárias mudam de data, O Plano pergunta se os horários, as notas e as versões emitidas vão junto: Levar Junto ou Deixar na Data Antiga.</li>
+<li>Planilhas: páginas como 3/8 saem escritas &quot;0 3/8&quot;, e o Excel não as transforma mais em data.</li>
+<li>Revisão do roteiro: o botão vermelho, Cancelar e Esc perguntam antes quando você já mudou algo nela.</li>
+<li>Quadro de Tiras: na vista de calendário, dois cliques numa faixa, ou o botão direito, também abrem o texto dela.</li>
+<li>Um plano novo sugere o nome do arquivo na língua do programa.</li>
 </ul>
 <p>Español:</p>
 <ul>
-<li>Desglose del guion: el diccionario ganó más de 15.000 palabras, por idioma y por universo (granja, hospital, cocina, policía, época, mar, fiesta, escuela). Una palabra vale en el idioma del guion: &quot;cascos&quot; son de caballo en portugués y de obrero en español.</li>
-<li>Lo que nombra una comparación o una forma de hablar ya no entra como elemento (&quot;como una bandada de pájaros&quot;, &quot;niega con la cabeza&quot;).</li>
-<li>Lo que la escena pide: la revisión sugiere lo que el guion no dice, como vestuario duplicado bajo la lluvia, armero cuando hay un arma y acompañante cuando hay un niño. Llega siempre como duda sin marcar, con la frase al lado.</li>
-<li>Una duda de este tipo deja de aparecer solo después de quedar sin marcar en tres revisiones.</li>
-<li>La revisión aprende lo que usted suele llevar a las hojas: lo que casi siempre desmarca pasa a llegar como duda, y la duda que suele marcar ya llega marcada.</li>
-<li>Aprender de un desglose lee también el guion del desglose, y así aprende lo que quedó fuera.</li>
-<li>Las dudas llegan en tres bloques que se abren y se cierran: En el texto del guion, Lo que la escena pide y Traídas de otra escena, con las que usted más suele marcar arriba.</li>
-<li>Lo que decora un decorado vuelve, como duda, en las otras escenas del mismo decorado.</li>
-<li>Un guion de documental con las escenas en títulos numerados (&quot;3. LA LLEGADA&quot;), en un .fdx, entra escena por escena.</li>
-<li>Tablero de Tiras: el fin de cada jornada muestra si hay una alerta ese día, en las tiras y en el calendario. La marca se pone roja, con un triángulo, cuando alguien con alerta rueda ese día. Un clic abre la lista.</li>
-<li>Armar Plan ya no se bloquea en un plan con cientos de alertas, y la ventana ofrece el promedio de páginas por jornada del plan actual.</li>
-<li>Conflictos: los avisos dicen la escena junto a la hoja, y los menores en escenas nocturnas vienen juntos, una línea por persona.</li>
-<li>Plan de Jornadas: Todo el Reparto reúne en una sola página a quienes están en más de una categoría de reparto.</li>
-<li>Los vínculos de un .msd en los que un elemento tiene más de un ancla quedan enteros al guardar.</li>
+<li>Publicar: el plan guardado en Archive/ ya no lleva contactos, teléfonos, tarifas ni órdenes del día. Si ya publicó en una carpeta compartida, elimine los archivos schedule.json de las versiones antiguas.</li>
+<li>La revisión entiende mejor el sentido de cada palabra en la frase: un verbo (&quot;ella guarda la carta&quot;), un dibujo (&quot;el tatuaje de una golondrina&quot;) o el oficio de un personaje ya no se vuelven elementos. Llegan menos sugerencias equivocadas, y más de las correctas ya marcadas.</li>
+<li>Las sugerencias que dejaron de aparecer, después de quedar sin marcar en tres revisiones, están en la lista de Ajustes ▸ Diccionario, donde un clic trae una de vuelta.</li>
+<li>Va con…: en la revisión, indique una vez que algo va con un personaje o se queda en un decorado, y entra en todas sus escenas, o solo desde la primera en adelante. Lo que va con el personaje queda vinculado a él y lo sigue en las hojas que usted haga después.</li>
+<li>Añadir un Elemento…: en la revisión, escriba lo que el guion no dice (una medalla que el personaje siempre lleva) y elija de quién o de qué decorado es.</li>
+<li>Guion escaneado: cuando el Mac rechaza una página, El Plan lo intenta de otra forma por su cuenta y ya no espera sin fin. Si aún falta alguna, dice cuáles son y ofrece Leer Esas Páginas de Nuevo, sin releer las demás.</li>
+<li>Las marcas del guion (RÓTULO, RECREACIÓN, ARCHIVO, PAUSA) ya no se vuelven personajes, y una línea de &quot;RUI Y/O ANA&quot; es de cada uno de los dos.</li>
+<li>Las indicaciones de música entran en Música, y las de sonido (&quot;sonido de pasos&quot;) en Sonido, como duda.</li>
+<li>Quien aparece nombrado pero nunca habla puede pasar de Reparto a Figuración con un clic.</li>
+<li>En la revisión, un teléfono que suena, la música tocada en escena y los efectos dichos por la acción ya llegan marcados. Lo que cae o se empuja (una gotera, un carrito) ya no se vuelve caída ni pelea.</li>
+<li>Impresos: las escenas, las líneas y los cuadros ya no se cortan en el salto de página, en la orden del día y en los informes.</li>
+<li>Orden del día: el número de versión solo sube cuando algo cambia después de emitida, y es el mismo en el PDF, en el mensaje y en el sitio. Lo que usted oculta en ella tampoco aparece en la página del equipo.</li>
+<li>Dos tableros con calendarios distintos conservan cada uno el suyo al cambiar de tablero.</li>
+<li>Deshacer ya no borra los mapas ni el pronóstico ya buscados.</li>
+<li>Rótulos: dos clics abren el texto también en el tablero vertical y en los diseños de tira, y su texto se ve en el modo oscuro. El borrador de Armar Plan conserva los rótulos de las jornadas fijadas.</li>
+<li>Con otro plan abierto al lado para consulta, Deshacer y los demás menús actúan en la ventana del frente, nunca en su plan por error.</li>
+<li>Cambiar Varias Escenas… ya no se deshace por la hoja que estaba abierta.</li>
+<li>Renombrar una locación lleva consigo su dirección, sus notas, su mapa y sus fechas. Buscar y Reemplazar sigue las mismas reglas de nombres, y no crea dos elementos iguales.</li>
+<li>El nombre de un elemento que usted estaba escribiendo queda guardado al salir del campo.</li>
+<li>Guardar: un guardado automático que falla varias veces ya no elimina las copias buenas, y Guardar Como… pregunta antes de reemplazar un proyecto que alguien tiene abierto.</li>
+<li>Storyboard: al salir de la pantalla, el dibujo de los cuadros que faltan queda en pausa y sigue al volver, y los cuadros por elegir no se pierden. Cancelar cancela de verdad, y la descripción de un plano ya no va a otro.</li>
+<li>Eliminar un plano con cuadro o texto pregunta antes. Con muchos personajes, la ventana de las apariencias se desplaza.</li>
+<li>Conflictos: la lluvia sigue la misma regla del calendario, y el descanso corto cuenta la hora escrita para una jornada nocturna.</li>
+<li>Orden del día: cuando las jornadas cambian de fecha, El Plan pregunta si sus horarios, notas y versiones emitidas van también: Llevar También o Dejar en la Fecha Anterior.</li>
+<li>Hojas de cálculo: páginas como 3/8 salen escritas &quot;0 3/8&quot;, y Excel ya no las convierte en fechas.</li>
+<li>Revisión del guion: el botón rojo, Cancelar y Esc preguntan antes cuando usted ya cambió algo en ella.</li>
+<li>Tablero de Tiras: en la vista de calendario, dos clics en un rótulo, o el botón derecho, también abren su texto.</li>
+<li>Un plan nuevo sugiere el nombre del archivo en el idioma del programa.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.28/the-plan-2026.12.28.dmg" length="34753092" type="application/octet-stream"
-                 sparkle:edSignature="FWHmFSQNQRsFIHnW7ZlBahOnH+LAdwixgUafLX/okdIXvUwp2IWfxDx1CiA0lPPyphKmb+E1SCJWGXrT+8qEDw=="/>
+      <enclosure url="https://github.com/guidelamuta/the-plan-releases/releases/download/v2026.12.28-2/the-plan-2026.12.28-2.dmg" length="54448093" type="application/octet-stream"
+                 sparkle:edSignature="ZuZ0Y/hYztUVPgK9hJOiIFPe8SU8xPScjj7fym3EcdugEv8mUNpq7O+Tp4HRRc9NwZDIVzrhLq6O5Fav1i+TCA=="/>
     </item>
   </channel>
 </rss>

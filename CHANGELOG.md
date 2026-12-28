@@ -1,5 +1,92 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.28-2 — 2026-12-28
+
+- Publishing: the plan kept in Archive/ no longer holds contacts, phones, rates or call sheets. If you have already published to a shared folder, delete the schedule.json files of the older versions.
+  - *Publicar: o plano guardado em Archive/ não leva mais contatos, telefones, cachês nem ordens do dia. Se você já publicou numa pasta compartilhada, apague os arquivos schedule.json das versões antigas.*
+  - *Publicar: el plan guardado en Archive/ ya no lleva contactos, teléfonos, tarifas ni órdenes del día. Si ya publicó en una carpeta compartida, elimine los archivos schedule.json de las versiones antiguas.*
+- The review understands better what each word means in its sentence: a verb ("she scrolls through the log"), a drawing ("a tattoo of a swallow") or a character's trade no longer become elements. Fewer wrong suggestions come, and more of the right ones are already ticked.
+  - *A revisão entende melhor o sentido de cada palavra na frase: um verbo ("ela guarda a carta"), um desenho ("a tatuagem de uma andorinha") ou a profissão de um personagem não viram mais elementos. Vêm menos sugestões erradas, e mais das certas já marcadas.*
+  - *La revisión entiende mejor el sentido de cada palabra en la frase: un verbo ("ella guarda la carta"), un dibujo ("el tatuaje de una golondrina") o el oficio de un personaje ya no se vuelven elementos. Llegan menos sugerencias equivocadas, y más de las correctas ya marcadas.*
+- Suggestions that stopped coming, after being left unticked in three reviews, are listed in Settings ▸ Dictionary, where a click brings one back.
+  - *As sugestões que pararam de aparecer, depois de desmarcadas em três revisões, ficam listadas em Ajustes ▸ Dicionário, onde um clique traz uma de volta.*
+  - *Las sugerencias que dejaron de aparecer, después de quedar sin marcar en tres revisiones, están en la lista de Ajustes ▸ Diccionario, donde un clic trae una de vuelta.*
+- Goes with…: in the review, say once that something goes with a character or stays on a set, and it goes on every scene of theirs, or only from the first one on. What goes with a character is linked to them, and follows onto the sheets you make later.
+  - *Acompanha…: na revisão, diga uma vez que algo acompanha um personagem ou fica num cenário, e entra em todas as cenas dele, ou só da primeira em diante. O que acompanha o personagem fica vinculado a ele, e vai junto nas folhas que você fizer depois.*
+  - *Va con…: en la revisión, indique una vez que algo va con un personaje o se queda en un decorado, y entra en todas sus escenas, o solo desde la primera en adelante. Lo que va con el personaje queda vinculado a él y lo sigue en las hojas que usted haga después.*
+- Add an Element…: in the review, type what the script doesn't say (a medal the character always wears) and choose whose it is, or which set's.
+  - *Acrescentar Elemento…: na revisão, digite o que o roteiro não diz (uma medalha que o personagem sempre usa) e escolha de quem ou de qual cenário é.*
+  - *Añadir un Elemento…: en la revisión, escriba lo que el guion no dice (una medalla que el personaje siempre lleva) y elija de quién o de qué decorado es.*
+- Scanned scripts: when the Mac refuses a page, The Plan tries another way by itself, and no longer waits without end. If some are still missing, it says which and offers Read Them Again, without reading the others again.
+  - *Roteiro escaneado: quando o Mac recusa uma página, O Plano tenta de outro jeito sozinho e não fica mais esperando sem fim. Se ainda faltar alguma, ele diz quais são e oferece Ler Essas Páginas de Novo, sem reler as outras.*
+  - *Guion escaneado: cuando el Mac rechaza una página, El Plan lo intenta de otra forma por su cuenta y ya no espera sin fin. Si aún falta alguna, dice cuáles son y ofrece Leer Esas Páginas de Nuevo, sin releer las demás.*
+- Script marks (LETTERING, REENACTMENT, ARCHIVE, PAUSE) no longer become characters, and a line by "RUI AND/OR ANA" belongs to each of them.
+  - *Marcas do roteiro (LETTERING, ENCENAÇÃO, ARQUIVO, PAUSA) não viram mais personagens, e uma fala de "RUI E/OU ANA" é de cada um dos dois.*
+  - *Las marcas del guion (RÓTULO, RECREACIÓN, ARCHIVO, PAUSA) ya no se vuelven personajes, y una línea de "RUI Y/O ANA" es de cada uno de los dos.*
+- Music cues go under Music, and sound cues ("sound of footsteps") under Sound, as a doubt.
+  - *As indicações de trilha entram em Música, e as de som ("som de passos") em Som, como dúvida.*
+  - *Las indicaciones de música entran en Música, y las de sonido ("sonido de pasos") en Sonido, como duda.*
+- Someone named who never speaks can go from Cast to Background with one click.
+  - *Quem é citado mas nunca fala pode passar de Elenco para Figuração com um clique.*
+  - *Quien aparece nombrado pero nunca habla puede pasar de Reparto a Figuración con un clic.*
+- In the review, a phone that rings, music played in the scene and effects told by the action come already ticked. What falls or is pushed (a leak, a cart) no longer becomes a fall or a fight.
+  - *Na revisão, telefone que toca, música tocada em cena e efeitos ditos pela ação já vêm marcados. O que cai ou é empurrado (uma goteira, um carrinho) não vira mais queda nem luta.*
+  - *En la revisión, un teléfono que suena, la música tocada en escena y los efectos dichos por la acción ya llegan marcados. Lo que cae o se empuja (una gotera, un carrito) ya no se vuelve caída ni pelea.*
+- Printouts: scenes, rows and frames are no longer cut at page breaks, on the call sheet and in the reports.
+  - *Impressos: cenas, linhas e quadros não são mais cortados na quebra de página, na ordem do dia e nos relatórios.*
+  - *Impresos: las escenas, las líneas y los cuadros ya no se cortan en el salto de página, en la orden del día y en los informes.*
+- Call sheet: the version number only goes up when something changes after it was issued, and is the same in the PDF, the message and the site. What you hide on it is hidden from the crew's page too.
+  - *Ordem do dia: o número da versão só sobe quando algo muda depois de emitida, e é o mesmo no PDF, na mensagem e no site. O que você esconde nela também some da página da equipe.*
+  - *Orden del día: el número de versión solo sube cuando algo cambia después de emitida, y es el mismo en el PDF, en el mensaje y en el sitio. Lo que usted oculta en ella tampoco aparece en la página del equipo.*
+- Two stripboards with different calendars each keep their own when you switch between them.
+  - *Dois quadros com calendários diferentes ficam cada um com o seu ao trocar de quadro.*
+  - *Dos tableros con calendarios distintos conservan cada uno el suyo al cambiar de tablero.*
+- Undo no longer clears the maps or the forecast already fetched.
+  - *Desfazer não apaga mais os mapas nem a previsão do tempo já buscados.*
+  - *Deshacer ya no borra los mapas ni el pronóstico ya buscados.*
+- Banners: a double-click opens the text on the vertical board and in the strip layouts too, and their text shows in dark mode. The draft of Build Plan keeps the banners of locked days.
+  - *Faixas: dois cliques abrem o texto também no quadro vertical e nos desenhos de tira, e o texto delas aparece no modo escuro. O rascunho de Montar Plano guarda as faixas das diárias fixadas.*
+  - *Rótulos: dos clics abren el texto también en el tablero vertical y en los diseños de tira, y su texto se ve en el modo oscuro. El borrador de Armar Plan conserva los rótulos de las jornadas fijadas.*
+- With another plan open beside for reference, Undo and the other menus act on the window in front, never on your plan by mistake.
+  - *Com um plano de consulta aberto ao lado, Desfazer e os outros menus agem na janela da frente, nunca no seu plano por engano.*
+  - *Con otro plan abierto al lado para consulta, Deshacer y los demás menús actúan en la ventana del frente, nunca en su plan por error.*
+- Change Several Scenes… is no longer undone by the sheet that was open.
+  - *Mudar Várias Cenas… não é mais desfeito pela folha que estava aberta.*
+  - *Cambiar Varias Escenas… ya no se deshace por la hoja que estaba abierta.*
+- Renaming a location takes its address, notes, map and dates along. Find and Replace follows the same naming rules, and doesn't make two elements alike.
+  - *Renomear uma locação leva junto o endereço, as notas, o mapa e as datas dela. Localizar e Substituir segue as mesmas regras de nome, e não cria dois elementos iguais.*
+  - *Renombrar una locación lleva consigo su dirección, sus notas, su mapa y sus fechas. Buscar y Reemplazar sigue las mismas reglas de nombres, y no crea dos elementos iguales.*
+- An element's name you were typing is kept when you leave the field.
+  - *O nome de um elemento que você estava digitando fica guardado ao sair do campo.*
+  - *El nombre de un elemento que usted estaba escribiendo queda guardado al salir del campo.*
+- Saving: an automatic save that fails again and again no longer pushes out the good backups, and Save As… asks before replacing a project someone has open.
+  - *Salvar: um salvamento automático que falha várias vezes não apaga mais as cópias boas, e Salvar Como… pergunta antes de substituir um projeto que alguém tem aberto.*
+  - *Guardar: un guardado automático que falla varias veces ya no elimina las copias buenas, y Guardar Como… pregunta antes de reemplazar un proyecto que alguien tiene abierto.*
+- Storyboard: when you leave the screen, drawing the missing frames pauses and goes on when you come back, and frames to choose from aren't lost. Cancel really cancels, and one shot's words no longer go into another.
+  - *Storyboard: ao sair da tela, o desenho dos quadros que faltam fica em pausa e continua na volta, e os quadros para escolher não se perdem. Cancelar cancela mesmo, e a descrição de um plano não vai mais para outro.*
+  - *Storyboard: al salir de la pantalla, el dibujo de los cuadros que faltan queda en pausa y sigue al volver, y los cuadros por elegir no se pierden. Cancelar cancela de verdad, y la descripción de un plano ya no va a otro.*
+- Deleting a shot with a frame or text asks first. With many characters, the looks window scrolls.
+  - *Apagar um plano com quadro ou texto pergunta antes. Com muitos personagens, a janela das aparências rola.*
+  - *Eliminar un plano con cuadro o texto pregunta antes. Con muchos personajes, la ventana de las apariencias se desplaza.*
+- Conflicts: rain follows the same rule as the calendar, and short rest counts the crew call typed for a night day.
+  - *Conflitos: a chuva segue a mesma regra do calendário, e o descanso curto conta o horário digitado para uma diária noturna.*
+  - *Conflictos: la lluvia sigue la misma regla del calendario, y el descanso corto cuenta la hora escrita para una jornada nocturna.*
+- Call sheet: when shooting days change date, The Plan asks whether their times, notes and issued versions go along: Take Along or Leave on the Old Date.
+  - *Ordem do dia: quando as diárias mudam de data, O Plano pergunta se os horários, as notas e as versões emitidas vão junto: Levar Junto ou Deixar na Data Antiga.*
+  - *Orden del día: cuando las jornadas cambian de fecha, El Plan pregunta si sus horarios, notas y versiones emitidas van también: Llevar También o Dejar en la Fecha Anterior.*
+- Spreadsheets: page counts such as 3/8 are written "0 3/8", so Excel no longer turns them into dates.
+  - *Planilhas: páginas como 3/8 saem escritas "0 3/8", e o Excel não as transforma mais em data.*
+  - *Hojas de cálculo: páginas como 3/8 salen escritas "0 3/8", y Excel ya no las convierte en fechas.*
+- Script review: the red button, Cancel and Esc ask first when you have changed something in it.
+  - *Revisão do roteiro: o botão vermelho, Cancelar e Esc perguntam antes quando você já mudou algo nela.*
+  - *Revisión del guion: el botón rojo, Cancelar y Esc preguntan antes cuando usted ya cambió algo en ella.*
+- Stripboard: in the calendar view too, two clicks on a banner, or a right-click, open its text.
+  - *Quadro de Tiras: na vista de calendário, dois cliques numa faixa, ou o botão direito, também abrem o texto dela.*
+  - *Tablero de Tiras: en la vista de calendario, dos clics en un rótulo, o el botón derecho, también abren su texto.*
+- A new plan suggests its file name in the app's language.
+  - *Um plano novo sugere o nome do arquivo na língua do programa.*
+  - *Un plan nuevo sugiere el nombre del archivo en el idioma del programa.*
+
 ## 2026.12.28 — 2026-12-27
 
 - Script breakdown: the dictionary gained more than 15,000 words, by language and by world (farm, hospital, kitchen, police, period, sea, party, school). A word counts in the script's language: "cascos" are hooves in Portuguese and helmets in Spanish.
