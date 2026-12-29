@@ -1,5 +1,32 @@
 # The Plan — version history · histórico de versões · historial de versiones
 
+## 2026.12.28-3 — 2026-12-28
+
+- Estimated times: Breakdown ▸ Estimate Times from Pages… gives each scene a time by its number of pages, so that the call sheet and the conflicts have hours to work with. The window shows how long each day becomes before you confirm.
+  - *Estimar tempos: Decupagem ▸ Estimar Tempos pelas Páginas… dá um tempo a cada cena pelo número de páginas, para a ordem do dia e os conflitos terem horas com que contar. A janela mostra quanto cada diária passa a durar antes de você confirmar.*
+  - *Estimar tiempos: Desglose ▸ Estimar Tiempos por las Páginas… da a cada escena un tiempo por su número de páginas, para que la orden del día y los conflictos tengan horas con que contar. La ventana muestra cuánto pasa a durar cada jornada antes de confirmar.*
+- Cast written "Character - Actor": Breakdown ▸ Separate Character and Actor… puts the actor in the contacts, and the call sheet shows who plays each one.
+  - *Elenco escrito "Personagem - Ator": Decupagem ▸ Separar Personagem e Ator… põe o ator nos contatos, e a ordem do dia mostra quem faz cada um.*
+  - *Reparto escrito "Personaje - Actor": Desglose ▸ Separar Personaje y Actor… pone al actor en los contactos, y la orden del día muestra quién interpreta a cada uno.*
+- Call sheet: a banner with the day's hours ("7am - 7pm", "Day 3 | Lighthouse | 19:00-05:00") sets that day's crew call and wrap. A time typed by hand still wins.
+  - *Ordem do dia: uma faixa com o horário da diária ("08h - 20h", "Diária 3 | Farol | 19h00-05h00") define a chamada geral e o fim daquele dia. Um horário digitado à mão continua valendo.*
+  - *Orden del día: un rótulo con el horario de la jornada ("08:00 a 20:00", "Jornada 3 | Faro | 19:00-05:00") define la citación general y el fin de ese día. Un horario escrito a mano sigue valiendo.*
+- Red flags: a plan opened from a .msd has one flag for each day. Join makes days in a row a single period, without changing any flag.
+  - *Alertas: um plano aberto de um .msd traz um alerta para cada dia. Juntar faz dos dias seguidos um período só, sem mudar nenhum alerta.*
+  - *Alertas: un plan abierto de un .msd trae una alerta por cada día. Unir hace de los días seguidos un solo período, sin cambiar ninguna alerta.*
+- Selecting a strip in a large plan with a strip layout is much faster.
+  - *Selecionar uma tira num plano grande com desenho de tiras ficou bem mais rápido.*
+  - *Seleccionar una tira en un plan grande con diseño de tiras es mucho más rápido.*
+- When you rename an element, the conflicts you had ignored for it stay ignored.
+  - *Renomear um elemento mantém ignorados os conflitos dele que você tinha ignorado.*
+  - *Renombrar un elemento mantiene ignorados los conflictos suyos que usted había ignorado.*
+- Where clocks change at midnight (as in Chile), a flag of several days and the calendar no longer lose the last day, and the conflicts and calendar files count the days around the change right.
+  - *Onde o relógio muda à meia-noite (como no Chile), um alerta de vários dias e o calendário não perdem mais o último dia, e os conflitos e os arquivos de calendário contam certo os dias em volta da mudança.*
+  - *Donde el reloj cambia a medianoche (como en Chile), una alerta de varios días y el calendario ya no pierden el último día, y los conflictos y los archivos de calendario cuentan bien los días alrededor del cambio.*
+- Call sheet in dark mode: the notice of what changed since the issued version can be read.
+  - *Ordem do dia no modo escuro: o aviso do que mudou desde a versão emitida ficou legível.*
+  - *Orden del día en modo oscuro: el aviso de lo que cambió desde la versión emitida se puede leer.*
+
 ## 2026.12.28-2 — 2026-12-28
 
 - Publishing: the plan kept in Archive/ no longer holds contacts, phones, rates or call sheets. If you have already published to a shared folder, delete the schedule.json files of the older versions.
