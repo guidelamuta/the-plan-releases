@@ -41,9 +41,9 @@
 - Goes with…: in the review, say once that something goes with a character or stays on a set, and it goes on every scene of theirs, or only from the first one on. What goes with a character is linked to them, and follows onto the sheets you make later.
   - *Acompanha…: na revisão, diga uma vez que algo acompanha um personagem ou fica num cenário, e entra em todas as cenas dele, ou só da primeira em diante. O que acompanha o personagem fica vinculado a ele, e vai junto nas folhas que você fizer depois.*
   - *Va con…: en la revisión, indique una vez que algo va con un personaje o se queda en un decorado, y entra en todas sus escenas, o solo desde la primera en adelante. Lo que va con el personaje queda vinculado a él y lo sigue en las hojas que usted haga después.*
-- Add an Element…: in the review, type what the script doesn't say (a medal the character always wears) and choose whose it is, or which set's.
-  - *Acrescentar Elemento…: na revisão, digite o que o roteiro não diz (uma medalha que o personagem sempre usa) e escolha de quem ou de qual cenário é.*
-  - *Añadir un Elemento…: en la revisión, escriba lo que el guion no dice (una medalla que el personaje siempre lleva) y elija de quién o de qué decorado es.*
+- Add an Element…: in the review, type what the script doesn't say (a brooch the character always wears) and choose whose it is, or which set's.
+  - *Acrescentar Elemento…: na revisão, digite o que o roteiro não diz (um broche que o personagem sempre usa) e escolha de quem ou de qual cenário é.*
+  - *Añadir un Elemento…: en la revisión, escriba lo que el guion no dice (un broche que el personaje siempre lleva) y elija de quién o de qué decorado es.*
 - Scanned scripts: when the Mac refuses a page, The Plan tries another way by itself, and no longer waits without end. If some are still missing, it says which and offers Read Them Again, without reading the others again.
   - *Roteiro escaneado: quando o Mac recusa uma página, O Plano tenta de outro jeito sozinho e não fica mais esperando sem fim. Se ainda faltar alguma, ele diz quais são e oferece Ler Essas Páginas de Novo, sem reler as outras.*
   - *Guion escaneado: cuando el Mac rechaza una página, El Plan lo intenta de otra forma por su cuenta y ya no espera sin fin. Si aún falta alguna, dice cuáles son y ofrece Leer Esas Páginas de Nuevo, sin releer las demás.*
@@ -56,9 +56,9 @@
 - Someone named who never speaks can go from Cast to Background with one click.
   - *Quem é citado mas nunca fala pode passar de Elenco para Figuração com um clique.*
   - *Quien aparece nombrado pero nunca habla puede pasar de Reparto a Figuración con un clic.*
-- In the review, a phone that rings, music played in the scene and effects told by the action come already ticked. What falls or is pushed (a leak, a cart) no longer becomes a fall or a fight.
-  - *Na revisão, telefone que toca, música tocada em cena e efeitos ditos pela ação já vêm marcados. O que cai ou é empurrado (uma goteira, um carrinho) não vira mais queda nem luta.*
-  - *En la revisión, un teléfono que suena, la música tocada en escena y los efectos dichos por la acción ya llegan marcados. Lo que cae o se empuja (una gotera, un carrito) ya no se vuelve caída ni pelea.*
+- In the review, a phone that rings, music played in the scene and effects told by the action come already ticked. What falls or is pushed (a roof tile, a wardrobe) no longer becomes a fall or a fight.
+  - *Na revisão, telefone que toca, música tocada em cena e efeitos ditos pela ação já vêm marcados. O que cai ou é empurrado (uma telha, um guarda-roupa) não vira mais queda nem luta.*
+  - *En la revisión, un teléfono que suena, la música tocada en escena y los efectos dichos por la acción ya llegan marcados. Lo que cae o se empuja (una teja, un ropero) ya no se vuelve caída ni pelea.*
 - Printouts: scenes, rows and frames are no longer cut at page breaks, on the call sheet and in the reports.
   - *Impressos: cenas, linhas e quadros não são mais cortados na quebra de página, na ordem do dia e nos relatórios.*
   - *Impresos: las escenas, las líneas y los cuadros ya no se cortan en el salto de página, en la orden del día y en los informes.*
